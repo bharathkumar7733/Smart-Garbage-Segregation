@@ -1,0 +1,6519 @@
+[
+  {
+    "filename": "cardboard353.jpg",
+    "relative_path": "Data\\Test\\cardboard\\cardboard353.jpg",
+    "true_label": "cardboard",
+    "true_idx": 0,
+    "pred_label": "plastic",
+    "pred_idx": 4,
+    "confidence": 0.8173637986183167,
+    "is_correct": false,
+    "latency_ms": 237.75060000480153,
+    "probabilities": [
+      0.020894883200526237,
+      0.1341438740491867,
+      0.008785461075603962,
+      0.01842539757490158,
+      0.8173637986183167,
+      0.0003865777689497918
+    ]
+  },
+  {
+    "filename": "cardboard354.jpg",
+    "relative_path": "Data\\Test\\cardboard\\cardboard354.jpg",
+    "true_label": "cardboard",
+    "true_idx": 0,
+    "pred_label": "plastic",
+    "pred_idx": 4,
+    "confidence": 0.766620397567749,
+    "is_correct": false,
+    "latency_ms": 110.2592000097502,
+    "probabilities": [
+      0.03462257981300354,
+      0.14853553473949432,
+      0.01570948399603367,
+      0.0332731232047081,
+      0.766620397567749,
+      0.0012389603070914745
+    ]
+  },
+  {
+    "filename": "cardboard355.jpg",
+    "relative_path": "Data\\Test\\cardboard\\cardboard355.jpg",
+    "true_label": "cardboard",
+    "true_idx": 0,
+    "pred_label": "cardboard",
+    "pred_idx": 0,
+    "confidence": 0.9505193829536438,
+    "is_correct": true,
+    "latency_ms": 103.66580000845715,
+    "probabilities": [
+      0.9505193829536438,
+      0.013067159801721573,
+      0.0008608750067651272,
+      0.00042409691377542913,
+      0.0331716388463974,
+      0.0019569110590964556
+    ]
+  },
+  {
+    "filename": "cardboard356.jpg",
+    "relative_path": "Data\\Test\\cardboard\\cardboard356.jpg",
+    "true_label": "cardboard",
+    "true_idx": 0,
+    "pred_label": "cardboard",
+    "pred_idx": 0,
+    "confidence": 0.9199328422546387,
+    "is_correct": true,
+    "latency_ms": 114.67239999910817,
+    "probabilities": [
+      0.9199328422546387,
+      0.05143524706363678,
+      0.005562147591263056,
+      0.00047101653763093054,
+      0.022475101053714752,
+      0.00012360951222945005
+    ]
+  },
+  {
+    "filename": "cardboard357.jpg",
+    "relative_path": "Data\\Test\\cardboard\\cardboard357.jpg",
+    "true_label": "cardboard",
+    "true_idx": 0,
+    "pred_label": "cardboard",
+    "pred_idx": 0,
+    "confidence": 0.45877528190612793,
+    "is_correct": true,
+    "latency_ms": 141.60699999774806,
+    "probabilities": [
+      0.45877528190612793,
+      0.05935751646757126,
+      0.010377278551459312,
+      0.05638300999999046,
+      0.41504520177841187,
+      6.170463893795386e-05
+    ]
+  },
+  {
+    "filename": "cardboard358.jpg",
+    "relative_path": "Data\\Test\\cardboard\\cardboard358.jpg",
+    "true_label": "cardboard",
+    "true_idx": 0,
+    "pred_label": "cardboard",
+    "pred_idx": 0,
+    "confidence": 0.7977595925331116,
+    "is_correct": true,
+    "latency_ms": 121.52670000796206,
+    "probabilities": [
+      0.7977595925331116,
+      0.01168816164135933,
+      0.008952402509748936,
+      0.08317885547876358,
+      0.08692312985658646,
+      0.011497918516397476
+    ]
+  },
+  {
+    "filename": "cardboard359.jpg",
+    "relative_path": "Data\\Test\\cardboard\\cardboard359.jpg",
+    "true_label": "cardboard",
+    "true_idx": 0,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.308287650346756,
+    "is_correct": false,
+    "latency_ms": 112.84669997985475,
+    "probabilities": [
+      0.1501399427652359,
+      0.308287650346756,
+      0.17251995205879211,
+      0.008952670730650425,
+      0.1692442148923874,
+      0.19085563719272614
+    ]
+  },
+  {
+    "filename": "cardboard360.jpg",
+    "relative_path": "Data\\Test\\cardboard\\cardboard360.jpg",
+    "true_label": "cardboard",
+    "true_idx": 0,
+    "pred_label": "cardboard",
+    "pred_idx": 0,
+    "confidence": 0.7533736824989319,
+    "is_correct": true,
+    "latency_ms": 106.864500005031,
+    "probabilities": [
+      0.7533736824989319,
+      0.1392185091972351,
+      0.007823275402188301,
+      0.003265511244535446,
+      0.0928579568862915,
+      0.003461072687059641
+    ]
+  },
+  {
+    "filename": "cardboard361.jpg",
+    "relative_path": "Data\\Test\\cardboard\\cardboard361.jpg",
+    "true_label": "cardboard",
+    "true_idx": 0,
+    "pred_label": "cardboard",
+    "pred_idx": 0,
+    "confidence": 0.7178807258605957,
+    "is_correct": true,
+    "latency_ms": 105.69060000125319,
+    "probabilities": [
+      0.7178807258605957,
+      0.14864324033260345,
+      0.03389352187514305,
+      0.032538704574108124,
+      0.03466767817735672,
+      0.032376110553741455
+    ]
+  },
+  {
+    "filename": "cardboard362.jpg",
+    "relative_path": "Data\\Test\\cardboard\\cardboard362.jpg",
+    "true_label": "cardboard",
+    "true_idx": 0,
+    "pred_label": "cardboard",
+    "pred_idx": 0,
+    "confidence": 0.9984163045883179,
+    "is_correct": true,
+    "latency_ms": 107.8634999867063,
+    "probabilities": [
+      0.9984163045883179,
+      0.0006748345913365483,
+      3.0745579806534806e-06,
+      1.0028328745192994e-07,
+      0.000904807704500854,
+      9.138490213445039e-07
+    ]
+  },
+  {
+    "filename": "cardboard363.jpg",
+    "relative_path": "Data\\Test\\cardboard\\cardboard363.jpg",
+    "true_label": "cardboard",
+    "true_idx": 0,
+    "pred_label": "plastic",
+    "pred_idx": 4,
+    "confidence": 0.5326662659645081,
+    "is_correct": false,
+    "latency_ms": 105.96200000145473,
+    "probabilities": [
+      0.18050716817378998,
+      0.01140129566192627,
+      0.00019003463967237622,
+      0.27522581815719604,
+      0.5326662659645081,
+      9.412774488737341e-06
+    ]
+  },
+  {
+    "filename": "cardboard364.jpg",
+    "relative_path": "Data\\Test\\cardboard\\cardboard364.jpg",
+    "true_label": "cardboard",
+    "true_idx": 0,
+    "pred_label": "cardboard",
+    "pred_idx": 0,
+    "confidence": 0.9944247007369995,
+    "is_correct": true,
+    "latency_ms": 106.23910001595505,
+    "probabilities": [
+      0.9944247007369995,
+      0.0016851816326379776,
+      2.0745632355101407e-05,
+      3.7700192478951067e-06,
+      0.0038275104016065598,
+      3.81637473765295e-05
+    ]
+  },
+  {
+    "filename": "cardboard365.jpg",
+    "relative_path": "Data\\Test\\cardboard\\cardboard365.jpg",
+    "true_label": "cardboard",
+    "true_idx": 0,
+    "pred_label": "cardboard",
+    "pred_idx": 0,
+    "confidence": 0.96062833070755,
+    "is_correct": true,
+    "latency_ms": 113.14850000781007,
+    "probabilities": [
+      0.96062833070755,
+      0.008774993009865284,
+      0.0005294203292578459,
+      0.001978812739253044,
+      0.025312844663858414,
+      0.002775715198367834
+    ]
+  },
+  {
+    "filename": "cardboard366.jpg",
+    "relative_path": "Data\\Test\\cardboard\\cardboard366.jpg",
+    "true_label": "cardboard",
+    "true_idx": 0,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9986457228660583,
+    "is_correct": false,
+    "latency_ms": 103.57760000624694,
+    "probabilities": [
+      0.0008639524457976222,
+      3.4826135220100696e-07,
+      0.0003940173191949725,
+      0.9986457228660583,
+      9.54120114329271e-05,
+      6.192186674525146e-07
+    ]
+  },
+  {
+    "filename": "cardboard367.jpg",
+    "relative_path": "Data\\Test\\cardboard\\cardboard367.jpg",
+    "true_label": "cardboard",
+    "true_idx": 0,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.5335122346878052,
+    "is_correct": false,
+    "latency_ms": 102.18039999017492,
+    "probabilities": [
+      0.038443513214588165,
+      0.5335122346878052,
+      0.05249173939228058,
+      0.10205292701721191,
+      0.09786185622215271,
+      0.17563779652118683
+    ]
+  },
+  {
+    "filename": "cardboard368.jpg",
+    "relative_path": "Data\\Test\\cardboard\\cardboard368.jpg",
+    "true_label": "cardboard",
+    "true_idx": 0,
+    "pred_label": "cardboard",
+    "pred_idx": 0,
+    "confidence": 0.9985791444778442,
+    "is_correct": true,
+    "latency_ms": 109.36489998130128,
+    "probabilities": [
+      0.9985791444778442,
+      7.484912202926353e-05,
+      2.1701725927414373e-06,
+      4.137457381148124e-07,
+      0.0013423953205347061,
+      9.82331698651251e-07
+    ]
+  },
+  {
+    "filename": "cardboard369.jpg",
+    "relative_path": "Data\\Test\\cardboard\\cardboard369.jpg",
+    "true_label": "cardboard",
+    "true_idx": 0,
+    "pred_label": "cardboard",
+    "pred_idx": 0,
+    "confidence": 0.9703687429428101,
+    "is_correct": true,
+    "latency_ms": 115.05699998815544,
+    "probabilities": [
+      0.9703687429428101,
+      0.011225922033190727,
+      0.000684998172800988,
+      6.141600897535682e-05,
+      0.017566371709108353,
+      9.246580157196149e-05
+    ]
+  },
+  {
+    "filename": "cardboard370.jpg",
+    "relative_path": "Data\\Test\\cardboard\\cardboard370.jpg",
+    "true_label": "cardboard",
+    "true_idx": 0,
+    "pred_label": "cardboard",
+    "pred_idx": 0,
+    "confidence": 0.730138897895813,
+    "is_correct": true,
+    "latency_ms": 109.29089999990538,
+    "probabilities": [
+      0.730138897895813,
+      0.19156517088413239,
+      0.022365985438227654,
+      0.004911573603749275,
+      0.05075938254594803,
+      0.00025893139536492527
+    ]
+  },
+  {
+    "filename": "cardboard371.jpg",
+    "relative_path": "Data\\Test\\cardboard\\cardboard371.jpg",
+    "true_label": "cardboard",
+    "true_idx": 0,
+    "pred_label": "cardboard",
+    "pred_idx": 0,
+    "confidence": 0.9472084641456604,
+    "is_correct": true,
+    "latency_ms": 108.61959998146631,
+    "probabilities": [
+      0.9472084641456604,
+      0.03405508026480675,
+      0.00034608508576638997,
+      4.316064223530702e-05,
+      0.0182859655469656,
+      6.128422683104873e-05
+    ]
+  },
+  {
+    "filename": "cardboard372.jpg",
+    "relative_path": "Data\\Test\\cardboard\\cardboard372.jpg",
+    "true_label": "cardboard",
+    "true_idx": 0,
+    "pred_label": "trash",
+    "pred_idx": 5,
+    "confidence": 0.9173558950424194,
+    "is_correct": false,
+    "latency_ms": 117.7550999855157,
+    "probabilities": [
+      0.0006071212701499462,
+      0.015234856866300106,
+      0.024994533509016037,
+      0.03424505144357681,
+      0.007562497165054083,
+      0.9173558950424194
+    ]
+  },
+  {
+    "filename": "cardboard373.jpg",
+    "relative_path": "Data\\Test\\cardboard\\cardboard373.jpg",
+    "true_label": "cardboard",
+    "true_idx": 0,
+    "pred_label": "cardboard",
+    "pred_idx": 0,
+    "confidence": 0.9806665778160095,
+    "is_correct": true,
+    "latency_ms": 104.8255999921821,
+    "probabilities": [
+      0.9806665778160095,
+      0.0028567046392709017,
+      0.012222599238157272,
+      0.0031766274478286505,
+      0.0010752178495749831,
+      2.3360419163509505e-06
+    ]
+  },
+  {
+    "filename": "cardboard374.jpg",
+    "relative_path": "Data\\Test\\cardboard\\cardboard374.jpg",
+    "true_label": "cardboard",
+    "true_idx": 0,
+    "pred_label": "cardboard",
+    "pred_idx": 0,
+    "confidence": 0.995938777923584,
+    "is_correct": true,
+    "latency_ms": 106.33909999160096,
+    "probabilities": [
+      0.995938777923584,
+      2.3042894099489786e-05,
+      5.481101197801763e-06,
+      2.1343844309740234e-06,
+      0.004027380608022213,
+      3.207493364243419e-06
+    ]
+  },
+  {
+    "filename": "cardboard375.jpg",
+    "relative_path": "Data\\Test\\cardboard\\cardboard375.jpg",
+    "true_label": "cardboard",
+    "true_idx": 0,
+    "pred_label": "cardboard",
+    "pred_idx": 0,
+    "confidence": 0.9999945163726807,
+    "is_correct": true,
+    "latency_ms": 120.03130000084639,
+    "probabilities": [
+      0.9999945163726807,
+      1.1279151834742152e-08,
+      3.494899303291277e-08,
+      2.2591081005884917e-08,
+      5.428727945400169e-06,
+      1.9990515909285023e-08
+    ]
+  },
+  {
+    "filename": "cardboard376.jpg",
+    "relative_path": "Data\\Test\\cardboard\\cardboard376.jpg",
+    "true_label": "cardboard",
+    "true_idx": 0,
+    "pred_label": "cardboard",
+    "pred_idx": 0,
+    "confidence": 0.8266793489456177,
+    "is_correct": true,
+    "latency_ms": 107.44210000848398,
+    "probabilities": [
+      0.8266793489456177,
+      0.09058430045843124,
+      0.01038351096212864,
+      0.0030588945373892784,
+      0.06648477911949158,
+      0.0028091093990951777
+    ]
+  },
+  {
+    "filename": "cardboard377.jpg",
+    "relative_path": "Data\\Test\\cardboard\\cardboard377.jpg",
+    "true_label": "cardboard",
+    "true_idx": 0,
+    "pred_label": "cardboard",
+    "pred_idx": 0,
+    "confidence": 0.9986957907676697,
+    "is_correct": true,
+    "latency_ms": 106.38949999702163,
+    "probabilities": [
+      0.9986957907676697,
+      0.00019243278075009584,
+      7.040996479190653e-07,
+      2.1721398013596627e-07,
+      0.0011065760627388954,
+      4.306252776586916e-06
+    ]
+  },
+  {
+    "filename": "cardboard378.jpg",
+    "relative_path": "Data\\Test\\cardboard\\cardboard378.jpg",
+    "true_label": "cardboard",
+    "true_idx": 0,
+    "pred_label": "cardboard",
+    "pred_idx": 0,
+    "confidence": 0.9992924928665161,
+    "is_correct": true,
+    "latency_ms": 107.33870000694878,
+    "probabilities": [
+      0.9992924928665161,
+      4.936666300636716e-05,
+      1.3387799299380276e-05,
+      2.7419664547778666e-06,
+      0.0006413820083253086,
+      7.028708068901324e-07
+    ]
+  },
+  {
+    "filename": "cardboard379.jpg",
+    "relative_path": "Data\\Test\\cardboard\\cardboard379.jpg",
+    "true_label": "cardboard",
+    "true_idx": 0,
+    "pred_label": "cardboard",
+    "pred_idx": 0,
+    "confidence": 0.9999405145645142,
+    "is_correct": true,
+    "latency_ms": 101.58930000034161,
+    "probabilities": [
+      0.9999405145645142,
+      3.9220699363795575e-06,
+      2.546869604103108e-09,
+      2.0157837898882036e-10,
+      5.5558917665621266e-05,
+      7.071230712085708e-09
+    ]
+  },
+  {
+    "filename": "cardboard380.jpg",
+    "relative_path": "Data\\Test\\cardboard\\cardboard380.jpg",
+    "true_label": "cardboard",
+    "true_idx": 0,
+    "pred_label": "plastic",
+    "pred_idx": 4,
+    "confidence": 0.38404572010040283,
+    "is_correct": false,
+    "latency_ms": 102.97889998764731,
+    "probabilities": [
+      0.08776427060365677,
+      0.23676764965057373,
+      0.019607970491051674,
+      0.2623361647129059,
+      0.38404572010040283,
+      0.009478186257183552
+    ]
+  },
+  {
+    "filename": "cardboard381.jpg",
+    "relative_path": "Data\\Test\\cardboard\\cardboard381.jpg",
+    "true_label": "cardboard",
+    "true_idx": 0,
+    "pred_label": "cardboard",
+    "pred_idx": 0,
+    "confidence": 0.9994730353355408,
+    "is_correct": true,
+    "latency_ms": 102.77460000361316,
+    "probabilities": [
+      0.9994730353355408,
+      3.3221356716239825e-05,
+      1.2816620937883272e-06,
+      6.567825039383024e-07,
+      0.0004886559327133,
+      3.1887193472357467e-06
+    ]
+  },
+  {
+    "filename": "cardboard382.jpg",
+    "relative_path": "Data\\Test\\cardboard\\cardboard382.jpg",
+    "true_label": "cardboard",
+    "true_idx": 0,
+    "pred_label": "cardboard",
+    "pred_idx": 0,
+    "confidence": 0.9998701810836792,
+    "is_correct": true,
+    "latency_ms": 102.50459998496808,
+    "probabilities": [
+      0.9998701810836792,
+      1.7569087503943592e-05,
+      1.5211485404620362e-08,
+      6.508980576747092e-10,
+      0.00011213476682314649,
+      1.5762900318350148e-08
+    ]
+  },
+  {
+    "filename": "cardboard383.jpg",
+    "relative_path": "Data\\Test\\cardboard\\cardboard383.jpg",
+    "true_label": "cardboard",
+    "true_idx": 0,
+    "pred_label": "cardboard",
+    "pred_idx": 0,
+    "confidence": 0.5991852879524231,
+    "is_correct": true,
+    "latency_ms": 107.63990000123158,
+    "probabilities": [
+      0.5991852879524231,
+      0.20170868933200836,
+      0.012488133274018764,
+      0.012678636237978935,
+      0.15131452679634094,
+      0.022624770179390907
+    ]
+  },
+  {
+    "filename": "cardboard384.jpg",
+    "relative_path": "Data\\Test\\cardboard\\cardboard384.jpg",
+    "true_label": "cardboard",
+    "true_idx": 0,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9999994039535522,
+    "is_correct": false,
+    "latency_ms": 117.31880001025274,
+    "probabilities": [
+      2.4016466593224095e-09,
+      9.908474041253612e-10,
+      4.93633478981792e-07,
+      0.9999994039535522,
+      6.14998327819194e-08,
+      5.316526663357024e-10
+    ]
+  },
+  {
+    "filename": "cardboard385.jpg",
+    "relative_path": "Data\\Test\\cardboard\\cardboard385.jpg",
+    "true_label": "cardboard",
+    "true_idx": 0,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.8957824110984802,
+    "is_correct": false,
+    "latency_ms": 106.54330000397749,
+    "probabilities": [
+      0.004106548149138689,
+      0.003947678953409195,
+      0.05601777508854866,
+      0.8957824110984802,
+      0.002649514004588127,
+      0.03749610111117363
+    ]
+  },
+  {
+    "filename": "cardboard386.jpg",
+    "relative_path": "Data\\Test\\cardboard\\cardboard386.jpg",
+    "true_label": "cardboard",
+    "true_idx": 0,
+    "pred_label": "plastic",
+    "pred_idx": 4,
+    "confidence": 0.5923929214477539,
+    "is_correct": false,
+    "latency_ms": 102.26350001175888,
+    "probabilities": [
+      0.055155809968709946,
+      0.25689542293548584,
+      0.03421960771083832,
+      0.05609861761331558,
+      0.5923929214477539,
+      0.005237699020653963
+    ]
+  },
+  {
+    "filename": "cardboard387.jpg",
+    "relative_path": "Data\\Test\\cardboard\\cardboard387.jpg",
+    "true_label": "cardboard",
+    "true_idx": 0,
+    "pred_label": "plastic",
+    "pred_idx": 4,
+    "confidence": 0.7166661620140076,
+    "is_correct": false,
+    "latency_ms": 115.09499998646788,
+    "probabilities": [
+      0.05654225870966911,
+      0.17546695470809937,
+      0.01755502261221409,
+      0.032251037657260895,
+      0.7166661620140076,
+      0.0015185949159786105
+    ]
+  },
+  {
+    "filename": "cardboard388.jpg",
+    "relative_path": "Data\\Test\\cardboard\\cardboard388.jpg",
+    "true_label": "cardboard",
+    "true_idx": 0,
+    "pred_label": "cardboard",
+    "pred_idx": 0,
+    "confidence": 0.997876763343811,
+    "is_correct": true,
+    "latency_ms": 112.13090000092052,
+    "probabilities": [
+      0.997876763343811,
+      0.0002935074153356254,
+      7.651441080724908e-08,
+      1.1543710343175917e-06,
+      0.001644637668505311,
+      0.00018383069254923612
+    ]
+  },
+  {
+    "filename": "cardboard389.jpg",
+    "relative_path": "Data\\Test\\cardboard\\cardboard389.jpg",
+    "true_label": "cardboard",
+    "true_idx": 0,
+    "pred_label": "cardboard",
+    "pred_idx": 0,
+    "confidence": 0.4650278687477112,
+    "is_correct": true,
+    "latency_ms": 107.98819997580722,
+    "probabilities": [
+      0.4650278687477112,
+      0.24141617119312286,
+      0.02810351550579071,
+      0.020173514261841774,
+      0.15573446452617645,
+      0.08954450488090515
+    ]
+  },
+  {
+    "filename": "cardboard390.jpg",
+    "relative_path": "Data\\Test\\cardboard\\cardboard390.jpg",
+    "true_label": "cardboard",
+    "true_idx": 0,
+    "pred_label": "cardboard",
+    "pred_idx": 0,
+    "confidence": 0.9989332556724548,
+    "is_correct": true,
+    "latency_ms": 110.35789997549728,
+    "probabilities": [
+      0.9989332556724548,
+      0.0001936451008077711,
+      6.955133926567214e-07,
+      9.95475630816145e-08,
+      0.0008695770520716906,
+      2.687959977265564e-06
+    ]
+  },
+  {
+    "filename": "cardboard391.jpg",
+    "relative_path": "Data\\Test\\cardboard\\cardboard391.jpg",
+    "true_label": "cardboard",
+    "true_idx": 0,
+    "pred_label": "cardboard",
+    "pred_idx": 0,
+    "confidence": 0.9996040463447571,
+    "is_correct": true,
+    "latency_ms": 111.48229998070747,
+    "probabilities": [
+      0.9996040463447571,
+      5.317404065863229e-05,
+      4.4579329028238135e-07,
+      7.661217438226231e-09,
+      0.0003423057496547699,
+      1.3069358040240786e-08
+    ]
+  },
+  {
+    "filename": "cardboard392.jpg",
+    "relative_path": "Data\\Test\\cardboard\\cardboard392.jpg",
+    "true_label": "cardboard",
+    "true_idx": 0,
+    "pred_label": "plastic",
+    "pred_idx": 4,
+    "confidence": 0.6821407079696655,
+    "is_correct": false,
+    "latency_ms": 109.34930000803433,
+    "probabilities": [
+      0.0028276920784264803,
+      0.18891091644763947,
+      0.005132017191499472,
+      0.12096987664699554,
+      0.6821407079696655,
+      1.886091922642663e-05
+    ]
+  },
+  {
+    "filename": "cardboard393.jpg",
+    "relative_path": "Data\\Test\\cardboard\\cardboard393.jpg",
+    "true_label": "cardboard",
+    "true_idx": 0,
+    "pred_label": "cardboard",
+    "pred_idx": 0,
+    "confidence": 0.9788830876350403,
+    "is_correct": true,
+    "latency_ms": 114.66809999546967,
+    "probabilities": [
+      0.9788830876350403,
+      0.0002956903772428632,
+      0.0010563067626208067,
+      0.0011089472100138664,
+      0.018653441220521927,
+      2.544619292166317e-06
+    ]
+  },
+  {
+    "filename": "cardboard394.jpg",
+    "relative_path": "Data\\Test\\cardboard\\cardboard394.jpg",
+    "true_label": "cardboard",
+    "true_idx": 0,
+    "pred_label": "cardboard",
+    "pred_idx": 0,
+    "confidence": 0.9947539567947388,
+    "is_correct": true,
+    "latency_ms": 125.55610001436435,
+    "probabilities": [
+      0.9947539567947388,
+      0.001478712190873921,
+      9.008556844491977e-06,
+      1.9392984995647566e-06,
+      0.0037449111696332693,
+      1.144130146712996e-05
+    ]
+  },
+  {
+    "filename": "cardboard395.jpg",
+    "relative_path": "Data\\Test\\cardboard\\cardboard395.jpg",
+    "true_label": "cardboard",
+    "true_idx": 0,
+    "pred_label": "cardboard",
+    "pred_idx": 0,
+    "confidence": 0.3498234450817108,
+    "is_correct": true,
+    "latency_ms": 111.17290001129732,
+    "probabilities": [
+      0.3498234450817108,
+      0.12643730640411377,
+      0.25968459248542786,
+      0.03676465526223183,
+      0.10486309230327606,
+      0.12242699414491653
+    ]
+  },
+  {
+    "filename": "cardboard396.jpg",
+    "relative_path": "Data\\Test\\cardboard\\cardboard396.jpg",
+    "true_label": "cardboard",
+    "true_idx": 0,
+    "pred_label": "plastic",
+    "pred_idx": 4,
+    "confidence": 0.7038178443908691,
+    "is_correct": false,
+    "latency_ms": 121.3694000034593,
+    "probabilities": [
+      0.1944303810596466,
+      0.00048783261445350945,
+      0.003001855919137597,
+      0.09821605682373047,
+      0.7038178443908691,
+      4.6078239392954856e-05
+    ]
+  },
+  {
+    "filename": "cardboard397.jpg",
+    "relative_path": "Data\\Test\\cardboard\\cardboard397.jpg",
+    "true_label": "cardboard",
+    "true_idx": 0,
+    "pred_label": "cardboard",
+    "pred_idx": 0,
+    "confidence": 0.996325671672821,
+    "is_correct": true,
+    "latency_ms": 100.5194999743253,
+    "probabilities": [
+      0.996325671672821,
+      0.0016006530495360494,
+      1.3855470569978934e-05,
+      9.49952720930014e-07,
+      0.002050745766609907,
+      8.12513280834537e-06
+    ]
+  },
+  {
+    "filename": "cardboard398.jpg",
+    "relative_path": "Data\\Test\\cardboard\\cardboard398.jpg",
+    "true_label": "cardboard",
+    "true_idx": 0,
+    "pred_label": "cardboard",
+    "pred_idx": 0,
+    "confidence": 0.9878814220428467,
+    "is_correct": true,
+    "latency_ms": 109.37409999314696,
+    "probabilities": [
+      0.9878814220428467,
+      0.002088865963742137,
+      3.169187402818352e-05,
+      2.6593990696710534e-05,
+      0.00962296687066555,
+      0.00034837552811950445
+    ]
+  },
+  {
+    "filename": "cardboard399.jpg",
+    "relative_path": "Data\\Test\\cardboard\\cardboard399.jpg",
+    "true_label": "cardboard",
+    "true_idx": 0,
+    "pred_label": "cardboard",
+    "pred_idx": 0,
+    "confidence": 0.645840585231781,
+    "is_correct": true,
+    "latency_ms": 106.56420001760125,
+    "probabilities": [
+      0.645840585231781,
+      0.04543868079781532,
+      0.10939423739910126,
+      0.01677594520151615,
+      0.10057635605335236,
+      0.08197421580553055
+    ]
+  },
+  {
+    "filename": "cardboard400.jpg",
+    "relative_path": "Data\\Test\\cardboard\\cardboard400.jpg",
+    "true_label": "cardboard",
+    "true_idx": 0,
+    "pred_label": "cardboard",
+    "pred_idx": 0,
+    "confidence": 0.9978333115577698,
+    "is_correct": true,
+    "latency_ms": 107.06420001224615,
+    "probabilities": [
+      0.9978333115577698,
+      0.0002222295297542587,
+      2.6169559532718267e-06,
+      6.566286288034462e-07,
+      0.001938319532200694,
+      2.8634829050133703e-06
+    ]
+  },
+  {
+    "filename": "cardboard401.jpg",
+    "relative_path": "Data\\Test\\cardboard\\cardboard401.jpg",
+    "true_label": "cardboard",
+    "true_idx": 0,
+    "pred_label": "cardboard",
+    "pred_idx": 0,
+    "confidence": 0.9991413354873657,
+    "is_correct": true,
+    "latency_ms": 108.27850000350736,
+    "probabilities": [
+      0.9991413354873657,
+      0.00015891797374933958,
+      5.761079364674515e-07,
+      1.1923620490961184e-07,
+      0.0006930984673090279,
+      5.9273843362461776e-06
+    ]
+  },
+  {
+    "filename": "cardboard402.jpg",
+    "relative_path": "Data\\Test\\cardboard\\cardboard402.jpg",
+    "true_label": "cardboard",
+    "true_idx": 0,
+    "pred_label": "cardboard",
+    "pred_idx": 0,
+    "confidence": 0.9999250173568726,
+    "is_correct": true,
+    "latency_ms": 107.2037999983877,
+    "probabilities": [
+      0.9999250173568726,
+      3.6951082620362286e-06,
+      5.310935247138104e-09,
+      4.2514736176002543e-10,
+      7.133992767194286e-05,
+      9.78947500840377e-09
+    ]
+  },
+  {
+    "filename": "cardboard403.jpg",
+    "relative_path": "Data\\Test\\cardboard\\cardboard403.jpg",
+    "true_label": "cardboard",
+    "true_idx": 0,
+    "pred_label": "cardboard",
+    "pred_idx": 0,
+    "confidence": 0.9875013828277588,
+    "is_correct": true,
+    "latency_ms": 122.31610002345406,
+    "probabilities": [
+      0.9875013828277588,
+      0.003829467808827758,
+      7.720680150669068e-05,
+      1.9117678675684147e-05,
+      0.008478238247334957,
+      9.45413630688563e-05
+    ]
+  },
+  {
+    "filename": "glass417.jpg",
+    "relative_path": "Data\\Test\\glass\\glass417.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.7649505138397217,
+    "is_correct": false,
+    "latency_ms": 105.02599997562356,
+    "probabilities": [
+      0.0004148000734858215,
+      0.008326109498739243,
+      0.22600583732128143,
+      0.7649505138397217,
+      8.864893607096747e-05,
+      0.00021399006072897464
+    ]
+  },
+  {
+    "filename": "glass418.jpg",
+    "relative_path": "Data\\Test\\glass\\glass418.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.8479061722755432,
+    "is_correct": true,
+    "latency_ms": 105.31250000349246,
+    "probabilities": [
+      0.010460641235113144,
+      0.8479061722755432,
+      0.012484504841268063,
+      0.02016490139067173,
+      0.010399979539215565,
+      0.09858379513025284
+    ]
+  },
+  {
+    "filename": "glass419.jpg",
+    "relative_path": "Data\\Test\\glass\\glass419.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.6615105271339417,
+    "is_correct": true,
+    "latency_ms": 101.39510000590235,
+    "probabilities": [
+      0.0004932178999297321,
+      0.6615105271339417,
+      0.06334509700536728,
+      0.27100488543510437,
+      0.002580598695203662,
+      0.0010656091617420316
+    ]
+  },
+  {
+    "filename": "glass420.jpg",
+    "relative_path": "Data\\Test\\glass\\glass420.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.8172122240066528,
+    "is_correct": true,
+    "latency_ms": 104.83739999472164,
+    "probabilities": [
+      0.05635334923863411,
+      0.8172122240066528,
+      0.013264188542962074,
+      0.025131825357675552,
+      0.06385543942451477,
+      0.024182971566915512
+    ]
+  },
+  {
+    "filename": "glass421.jpg",
+    "relative_path": "Data\\Test\\glass\\glass421.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.9883105754852295,
+    "is_correct": true,
+    "latency_ms": 98.34940001019277,
+    "probabilities": [
+      0.0016292331274598837,
+      0.9883105754852295,
+      0.0037962994538247585,
+      0.0020422665402293205,
+      0.004163685254752636,
+      5.799315476906486e-05
+    ]
+  },
+  {
+    "filename": "glass422.jpg",
+    "relative_path": "Data\\Test\\glass\\glass422.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.4209338128566742,
+    "is_correct": false,
+    "latency_ms": 108.22699998971075,
+    "probabilities": [
+      0.10444547235965729,
+      0.25998279452323914,
+      0.09353698790073395,
+      0.4209338128566742,
+      0.11927831918001175,
+      0.0018225781386718154
+    ]
+  },
+  {
+    "filename": "glass423.jpg",
+    "relative_path": "Data\\Test\\glass\\glass423.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "plastic",
+    "pred_idx": 4,
+    "confidence": 0.5559523701667786,
+    "is_correct": false,
+    "latency_ms": 102.42640000069514,
+    "probabilities": [
+      0.22146949172019958,
+      0.10528861731290817,
+      0.008110981434583664,
+      0.10671745985746384,
+      0.5559523701667786,
+      0.0024611272383481264
+    ]
+  },
+  {
+    "filename": "glass424.jpg",
+    "relative_path": "Data\\Test\\glass\\glass424.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "plastic",
+    "pred_idx": 4,
+    "confidence": 0.42769575119018555,
+    "is_correct": false,
+    "latency_ms": 109.68429999775253,
+    "probabilities": [
+      0.123612180352211,
+      0.20611639320850372,
+      0.17557574808597565,
+      0.059284333139657974,
+      0.42769575119018555,
+      0.007715622428804636
+    ]
+  },
+  {
+    "filename": "glass425.jpg",
+    "relative_path": "Data\\Test\\glass\\glass425.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.728834867477417,
+    "is_correct": true,
+    "latency_ms": 111.70649999985471,
+    "probabilities": [
+      0.0008845388074405491,
+      0.728834867477417,
+      0.2598344385623932,
+      0.0018261438235640526,
+      0.006821855437010527,
+      0.0017982625868171453
+    ]
+  },
+  {
+    "filename": "glass426.jpg",
+    "relative_path": "Data\\Test\\glass\\glass426.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.29962220788002014,
+    "is_correct": true,
+    "latency_ms": 107.26670001167804,
+    "probabilities": [
+      0.2004299759864807,
+      0.29962220788002014,
+      0.08756059408187866,
+      0.10003872960805893,
+      0.2995145618915558,
+      0.012833933345973492
+    ]
+  },
+  {
+    "filename": "glass427.jpg",
+    "relative_path": "Data\\Test\\glass\\glass427.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.7282366752624512,
+    "is_correct": false,
+    "latency_ms": 101.51700000278652,
+    "probabilities": [
+      0.00236862082965672,
+      0.12883011996746063,
+      0.08048028498888016,
+      0.7282366752624512,
+      0.009421134367585182,
+      0.050663113594055176
+    ]
+  },
+  {
+    "filename": "glass428.jpg",
+    "relative_path": "Data\\Test\\glass\\glass428.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.5742501020431519,
+    "is_correct": true,
+    "latency_ms": 99.61069998098537,
+    "probabilities": [
+      0.015600975602865219,
+      0.5742501020431519,
+      0.12234875559806824,
+      0.017164291813969612,
+      0.019675539806485176,
+      0.25096023082733154
+    ]
+  },
+  {
+    "filename": "glass429.jpg",
+    "relative_path": "Data\\Test\\glass\\glass429.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.8538472652435303,
+    "is_correct": true,
+    "latency_ms": 121.21550002484582,
+    "probabilities": [
+      9.785075235413387e-05,
+      0.8538472652435303,
+      0.1336517184972763,
+      0.0002918388054240495,
+      0.012096438556909561,
+      1.4819846910540946e-05
+    ]
+  },
+  {
+    "filename": "glass430.jpg",
+    "relative_path": "Data\\Test\\glass\\glass430.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "metal",
+    "pred_idx": 2,
+    "confidence": 0.7665712833404541,
+    "is_correct": false,
+    "latency_ms": 103.3778999990318,
+    "probabilities": [
+      0.0010044397786259651,
+      0.1290772259235382,
+      0.7665712833404541,
+      0.06965067237615585,
+      0.0023899010848253965,
+      0.0313064381480217
+    ]
+  },
+  {
+    "filename": "glass431.jpg",
+    "relative_path": "Data\\Test\\glass\\glass431.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "plastic",
+    "pred_idx": 4,
+    "confidence": 0.6428917050361633,
+    "is_correct": false,
+    "latency_ms": 103.62099998746999,
+    "probabilities": [
+      0.02400163747370243,
+      0.3039533197879791,
+      0.011094920337200165,
+      0.017704403027892113,
+      0.6428917050361633,
+      0.0003540609322953969
+    ]
+  },
+  {
+    "filename": "glass432.jpg",
+    "relative_path": "Data\\Test\\glass\\glass432.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "metal",
+    "pred_idx": 2,
+    "confidence": 0.7623478770256042,
+    "is_correct": false,
+    "latency_ms": 101.13369999453425,
+    "probabilities": [
+      0.06834205985069275,
+      0.08296235650777817,
+      0.7623478770256042,
+      0.011308267712593079,
+      0.07134556025266647,
+      0.003693754319101572
+    ]
+  },
+  {
+    "filename": "glass433.jpg",
+    "relative_path": "Data\\Test\\glass\\glass433.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "cardboard",
+    "pred_idx": 0,
+    "confidence": 0.449363112449646,
+    "is_correct": false,
+    "latency_ms": 135.3428000002168,
+    "probabilities": [
+      0.449363112449646,
+      0.0798485279083252,
+      0.3892335295677185,
+      0.07843222469091415,
+      0.002827518153935671,
+      0.0002951128117274493
+    ]
+  },
+  {
+    "filename": "glass434.jpg",
+    "relative_path": "Data\\Test\\glass\\glass434.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.8739804625511169,
+    "is_correct": true,
+    "latency_ms": 105.14840000541881,
+    "probabilities": [
+      0.03019092231988907,
+      0.8739804625511169,
+      0.04691004380583763,
+      0.0010802632896229625,
+      0.04290610924363136,
+      0.00493208784610033
+    ]
+  },
+  {
+    "filename": "glass435.jpg",
+    "relative_path": "Data\\Test\\glass\\glass435.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.6293573379516602,
+    "is_correct": false,
+    "latency_ms": 105.17059999983758,
+    "probabilities": [
+      0.1045389398932457,
+      0.03325634449720383,
+      0.04452808201313019,
+      0.6293573379516602,
+      0.17685826122760773,
+      0.011461048386991024
+    ]
+  },
+  {
+    "filename": "glass436.jpg",
+    "relative_path": "Data\\Test\\glass\\glass436.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "metal",
+    "pred_idx": 2,
+    "confidence": 0.5455260872840881,
+    "is_correct": false,
+    "latency_ms": 100.44490001746453,
+    "probabilities": [
+      0.12286273390054703,
+      0.17454828321933746,
+      0.5455260872840881,
+      0.08431752026081085,
+      0.07181303203105927,
+      0.0009323233389295638
+    ]
+  },
+  {
+    "filename": "glass437.jpg",
+    "relative_path": "Data\\Test\\glass\\glass437.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "metal",
+    "pred_idx": 2,
+    "confidence": 0.5815399289131165,
+    "is_correct": false,
+    "latency_ms": 105.76550001860596,
+    "probabilities": [
+      0.001643302501179278,
+      0.40732941031455994,
+      0.5815399289131165,
+      0.0007141580572351813,
+      0.008756342343986034,
+      1.6865578800207004e-05
+    ]
+  },
+  {
+    "filename": "glass438.jpg",
+    "relative_path": "Data\\Test\\glass\\glass438.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "metal",
+    "pred_idx": 2,
+    "confidence": 0.33693811297416687,
+    "is_correct": false,
+    "latency_ms": 123.80100000882521,
+    "probabilities": [
+      0.05078703910112381,
+      0.21120519936084747,
+      0.33693811297416687,
+      0.15907731652259827,
+      0.16552604734897614,
+      0.07646632194519043
+    ]
+  },
+  {
+    "filename": "glass439.jpg",
+    "relative_path": "Data\\Test\\glass\\glass439.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "plastic",
+    "pred_idx": 4,
+    "confidence": 0.8266004323959351,
+    "is_correct": false,
+    "latency_ms": 116.75060002016835,
+    "probabilities": [
+      0.008411888033151627,
+      0.1481664925813675,
+      0.001622767187654972,
+      0.015148255974054337,
+      0.8266004323959351,
+      5.016367867938243e-05
+    ]
+  },
+  {
+    "filename": "glass440.jpg",
+    "relative_path": "Data\\Test\\glass\\glass440.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.37645936012268066,
+    "is_correct": true,
+    "latency_ms": 135.26599999750033,
+    "probabilities": [
+      0.031823236495256424,
+      0.37645936012268066,
+      0.06608313322067261,
+      0.29921919107437134,
+      0.12359336018562317,
+      0.10282175987958908
+    ]
+  },
+  {
+    "filename": "glass441.jpg",
+    "relative_path": "Data\\Test\\glass\\glass441.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9370554089546204,
+    "is_correct": false,
+    "latency_ms": 107.11250000167638,
+    "probabilities": [
+      0.0013494363520294428,
+      0.006300019100308418,
+      0.009523511864244938,
+      0.9370554089546204,
+      0.04332565516233444,
+      0.0024459711275994778
+    ]
+  },
+  {
+    "filename": "glass442.jpg",
+    "relative_path": "Data\\Test\\glass\\glass442.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "metal",
+    "pred_idx": 2,
+    "confidence": 0.5267894268035889,
+    "is_correct": false,
+    "latency_ms": 110.82510001142509,
+    "probabilities": [
+      0.0014604248572140932,
+      0.002649122616276145,
+      0.5267894268035889,
+      0.4648335874080658,
+      0.0035395848099142313,
+      0.0007278673001565039
+    ]
+  },
+  {
+    "filename": "glass443.jpg",
+    "relative_path": "Data\\Test\\glass\\glass443.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "metal",
+    "pred_idx": 2,
+    "confidence": 0.9372869729995728,
+    "is_correct": false,
+    "latency_ms": 106.89010002533905,
+    "probabilities": [
+      4.916713442071341e-05,
+      0.044003698974847794,
+      0.9372869729995728,
+      0.015764055773615837,
+      0.00011625365732470527,
+      0.0027799129020422697
+    ]
+  },
+  {
+    "filename": "glass444.jpg",
+    "relative_path": "Data\\Test\\glass\\glass444.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.7684167623519897,
+    "is_correct": true,
+    "latency_ms": 115.82119998638518,
+    "probabilities": [
+      0.004043589811772108,
+      0.7684167623519897,
+      0.1775103658437729,
+      0.004523419309407473,
+      0.02363884262740612,
+      0.02186707779765129
+    ]
+  },
+  {
+    "filename": "glass445.jpg",
+    "relative_path": "Data\\Test\\glass\\glass445.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "metal",
+    "pred_idx": 2,
+    "confidence": 0.5259231328964233,
+    "is_correct": false,
+    "latency_ms": 96.6861000051722,
+    "probabilities": [
+      0.001092124031856656,
+      0.38340020179748535,
+      0.5259231328964233,
+      0.011006304994225502,
+      0.012907871045172215,
+      0.06567031890153885
+    ]
+  },
+  {
+    "filename": "glass446.jpg",
+    "relative_path": "Data\\Test\\glass\\glass446.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "metal",
+    "pred_idx": 2,
+    "confidence": 0.6807724833488464,
+    "is_correct": false,
+    "latency_ms": 100.60179998981766,
+    "probabilities": [
+      0.01316592376679182,
+      0.1991046965122223,
+      0.6807724833488464,
+      0.03225511685013771,
+      0.03908409923315048,
+      0.03561760112643242
+    ]
+  },
+  {
+    "filename": "glass447.jpg",
+    "relative_path": "Data\\Test\\glass\\glass447.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "trash",
+    "pred_idx": 5,
+    "confidence": 0.42117178440093994,
+    "is_correct": false,
+    "latency_ms": 116.83250000351109,
+    "probabilities": [
+      0.019136130809783936,
+      0.20867566764354706,
+      0.24300003051757812,
+      0.03186144307255745,
+      0.07615489512681961,
+      0.42117178440093994
+    ]
+  },
+  {
+    "filename": "glass448.jpg",
+    "relative_path": "Data\\Test\\glass\\glass448.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9957815408706665,
+    "is_correct": false,
+    "latency_ms": 109.9372000026051,
+    "probabilities": [
+      1.4768751498195343e-05,
+      7.354892295552418e-05,
+      0.0001839804754126817,
+      0.9957815408706665,
+      0.003945449832826853,
+      7.382108719866665e-07
+    ]
+  },
+  {
+    "filename": "glass449.jpg",
+    "relative_path": "Data\\Test\\glass\\glass449.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.9406305551528931,
+    "is_correct": true,
+    "latency_ms": 116.77799999597482,
+    "probabilities": [
+      0.014483227394521236,
+      0.9406305551528931,
+      0.017207494005560875,
+      0.00912272185087204,
+      0.01714014634490013,
+      0.0014159305719658732
+    ]
+  },
+  {
+    "filename": "glass450.jpg",
+    "relative_path": "Data\\Test\\glass\\glass450.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.7666286826133728,
+    "is_correct": false,
+    "latency_ms": 102.28670001379214,
+    "probabilities": [
+      0.009109638631343842,
+      0.08866486698389053,
+      0.02898411825299263,
+      0.7666286826133728,
+      0.10484885424375534,
+      0.0017638476565480232
+    ]
+  },
+  {
+    "filename": "glass451.jpg",
+    "relative_path": "Data\\Test\\glass\\glass451.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.9983410835266113,
+    "is_correct": true,
+    "latency_ms": 111.99249999481253,
+    "probabilities": [
+      0.00013810134259983897,
+      0.9983410835266113,
+      0.0009354217909276485,
+      0.00028649671003222466,
+      0.0002948621695395559,
+      4.0901691136241425e-06
+    ]
+  },
+  {
+    "filename": "glass452.jpg",
+    "relative_path": "Data\\Test\\glass\\glass452.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "metal",
+    "pred_idx": 2,
+    "confidence": 0.5501335263252258,
+    "is_correct": false,
+    "latency_ms": 102.21959999762475,
+    "probabilities": [
+      0.05477755144238472,
+      0.06929107010364532,
+      0.5501335263252258,
+      0.0998215600848198,
+      0.1973738819360733,
+      0.028602372854948044
+    ]
+  },
+  {
+    "filename": "glass453.jpg",
+    "relative_path": "Data\\Test\\glass\\glass453.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "metal",
+    "pred_idx": 2,
+    "confidence": 0.9586256146430969,
+    "is_correct": false,
+    "latency_ms": 109.16510000242852,
+    "probabilities": [
+      0.002535562263801694,
+      0.023624712601304054,
+      0.9586256146430969,
+      0.0004905473324470222,
+      0.013417906127870083,
+      0.0013056916650384665
+    ]
+  },
+  {
+    "filename": "glass454.jpg",
+    "relative_path": "Data\\Test\\glass\\glass454.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "metal",
+    "pred_idx": 2,
+    "confidence": 0.9763136506080627,
+    "is_correct": false,
+    "latency_ms": 107.75699999067001,
+    "probabilities": [
+      9.278525503475521e-09,
+      0.02366046793758869,
+      0.9763136506080627,
+      4.870263637712924e-06,
+      3.117098913207883e-06,
+      1.7878370272228494e-05
+    ]
+  },
+  {
+    "filename": "glass455.jpg",
+    "relative_path": "Data\\Test\\glass\\glass455.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.9998733997344971,
+    "is_correct": true,
+    "latency_ms": 101.85679999995045,
+    "probabilities": [
+      3.2494702484342497e-09,
+      0.9998733997344971,
+      6.50800848234212e-06,
+      3.7133858654669893e-08,
+      0.00012012906518066302,
+      7.323936457304114e-10
+    ]
+  },
+  {
+    "filename": "glass456.jpg",
+    "relative_path": "Data\\Test\\glass\\glass456.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.3245120644569397,
+    "is_correct": true,
+    "latency_ms": 108.47110001486726,
+    "probabilities": [
+      0.032743703573942184,
+      0.3245120644569397,
+      0.0872969850897789,
+      0.3068249225616455,
+      0.2472103238105774,
+      0.0014120021369308233
+    ]
+  },
+  {
+    "filename": "glass457.jpg",
+    "relative_path": "Data\\Test\\glass\\glass457.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.9150933623313904,
+    "is_correct": true,
+    "latency_ms": 101.4065999770537,
+    "probabilities": [
+      0.00014607205230277032,
+      0.9150933623313904,
+      0.07955583930015564,
+      0.001579408417455852,
+      0.0033174927812069654,
+      0.000307856680592522
+    ]
+  },
+  {
+    "filename": "glass458.jpg",
+    "relative_path": "Data\\Test\\glass\\glass458.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.45639488101005554,
+    "is_correct": true,
+    "latency_ms": 98.91719999723136,
+    "probabilities": [
+      0.032978784292936325,
+      0.45639488101005554,
+      0.07338720560073853,
+      0.21923425793647766,
+      0.1235072910785675,
+      0.09449765086174011
+    ]
+  },
+  {
+    "filename": "glass459.jpg",
+    "relative_path": "Data\\Test\\glass\\glass459.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.7692787051200867,
+    "is_correct": true,
+    "latency_ms": 101.40870002214797,
+    "probabilities": [
+      8.04409064585343e-05,
+      0.7692787051200867,
+      0.21292947232723236,
+      0.013247757218778133,
+      0.002317595761269331,
+      0.0021460794378072023
+    ]
+  },
+  {
+    "filename": "glass460.jpg",
+    "relative_path": "Data\\Test\\glass\\glass460.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.9297372102737427,
+    "is_correct": true,
+    "latency_ms": 118.27679999987595,
+    "probabilities": [
+      0.005783694796264172,
+      0.9297372102737427,
+      0.007121261674910784,
+      0.006673095282167196,
+      0.04906577989459038,
+      0.0016189167508855462
+    ]
+  },
+  {
+    "filename": "glass461.jpg",
+    "relative_path": "Data\\Test\\glass\\glass461.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.5244375467300415,
+    "is_correct": true,
+    "latency_ms": 116.11070000799373,
+    "probabilities": [
+      0.05280349403619766,
+      0.5244375467300415,
+      0.06001201272010803,
+      0.039621829986572266,
+      0.3163727819919586,
+      0.006752456538379192
+    ]
+  },
+  {
+    "filename": "glass462.jpg",
+    "relative_path": "Data\\Test\\glass\\glass462.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "plastic",
+    "pred_idx": 4,
+    "confidence": 0.5767967104911804,
+    "is_correct": false,
+    "latency_ms": 107.55519999656826,
+    "probabilities": [
+      0.0331258550286293,
+      0.3703143000602722,
+      0.007404902018606663,
+      0.012225308455526829,
+      0.5767967104911804,
+      0.0001329364749835804
+    ]
+  },
+  {
+    "filename": "glass463.jpg",
+    "relative_path": "Data\\Test\\glass\\glass463.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "metal",
+    "pred_idx": 2,
+    "confidence": 0.4966605007648468,
+    "is_correct": false,
+    "latency_ms": 105.26140002184547,
+    "probabilities": [
+      0.06327202171087265,
+      0.11211761832237244,
+      0.4966605007648468,
+      0.2835458219051361,
+      0.034637488424777985,
+      0.00976646225899458
+    ]
+  },
+  {
+    "filename": "glass464.jpg",
+    "relative_path": "Data\\Test\\glass\\glass464.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "plastic",
+    "pred_idx": 4,
+    "confidence": 0.8609426617622375,
+    "is_correct": false,
+    "latency_ms": 116.31889999262057,
+    "probabilities": [
+      0.011469007469713688,
+      0.10993359237909317,
+      0.007328794803470373,
+      0.010165166109800339,
+      0.8609426617622375,
+      0.00016081242938525975
+    ]
+  },
+  {
+    "filename": "glass465.jpg",
+    "relative_path": "Data\\Test\\glass\\glass465.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.7609167695045471,
+    "is_correct": true,
+    "latency_ms": 101.00280001643114,
+    "probabilities": [
+      0.0015762434341013432,
+      0.7609167695045471,
+      0.1047135591506958,
+      0.11148037761449814,
+      0.02100536972284317,
+      0.00030763857648707926
+    ]
+  },
+  {
+    "filename": "glass466.jpg",
+    "relative_path": "Data\\Test\\glass\\glass466.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.8157814741134644,
+    "is_correct": false,
+    "latency_ms": 117.32660001143813,
+    "probabilities": [
+      0.0018828377360478044,
+      0.0927959755063057,
+      0.015424773097038269,
+      0.8157814741134644,
+      0.0701318085193634,
+      0.003983125556260347
+    ]
+  },
+  {
+    "filename": "glass467.jpg",
+    "relative_path": "Data\\Test\\glass\\glass467.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.9012544751167297,
+    "is_correct": true,
+    "latency_ms": 101.79650000645779,
+    "probabilities": [
+      0.00029967876616865396,
+      0.9012544751167297,
+      0.09794323891401291,
+      0.0004615291254594922,
+      3.2995936635416e-05,
+      8.027683179534506e-06
+    ]
+  },
+  {
+    "filename": "glass468.jpg",
+    "relative_path": "Data\\Test\\glass\\glass468.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "cardboard",
+    "pred_idx": 0,
+    "confidence": 0.4427557587623596,
+    "is_correct": false,
+    "latency_ms": 112.0111999916844,
+    "probabilities": [
+      0.4427557587623596,
+      0.31029874086380005,
+      0.0867781862616539,
+      0.03560785576701164,
+      0.12219748646020889,
+      0.0023620103020220995
+    ]
+  },
+  {
+    "filename": "glass469.jpg",
+    "relative_path": "Data\\Test\\glass\\glass469.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "trash",
+    "pred_idx": 5,
+    "confidence": 0.5833141207695007,
+    "is_correct": false,
+    "latency_ms": 100.3459999919869,
+    "probabilities": [
+      0.01557193137705326,
+      0.23572686314582825,
+      0.10775793343782425,
+      0.010149183683097363,
+      0.04747997969388962,
+      0.5833141207695007
+    ]
+  },
+  {
+    "filename": "glass470.jpg",
+    "relative_path": "Data\\Test\\glass\\glass470.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.7032063603401184,
+    "is_correct": false,
+    "latency_ms": 120.95439998665825,
+    "probabilities": [
+      0.03251219913363457,
+      0.12434374541044235,
+      0.05351349711418152,
+      0.7032063603401184,
+      0.07772020250558853,
+      0.008704042062163353
+    ]
+  },
+  {
+    "filename": "glass471.jpg",
+    "relative_path": "Data\\Test\\glass\\glass471.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "trash",
+    "pred_idx": 5,
+    "confidence": 0.4254209101200104,
+    "is_correct": false,
+    "latency_ms": 115.78240001108497,
+    "probabilities": [
+      0.008845895528793335,
+      0.33370503783226013,
+      0.12016303837299347,
+      0.0793919637799263,
+      0.0324731208384037,
+      0.4254209101200104
+    ]
+  },
+  {
+    "filename": "glass472.jpg",
+    "relative_path": "Data\\Test\\glass\\glass472.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.8213005065917969,
+    "is_correct": true,
+    "latency_ms": 114.68750002677552,
+    "probabilities": [
+      0.010620406828820705,
+      0.8213005065917969,
+      0.15634791553020477,
+      0.006843599025160074,
+      0.0048194522969424725,
+      6.812977517256513e-05
+    ]
+  },
+  {
+    "filename": "glass473.jpg",
+    "relative_path": "Data\\Test\\glass\\glass473.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.5209277272224426,
+    "is_correct": true,
+    "latency_ms": 103.59059998882003,
+    "probabilities": [
+      0.021022800356149673,
+      0.5209277272224426,
+      0.1271716058254242,
+      0.19149044156074524,
+      0.09463439881801605,
+      0.04475301876664162
+    ]
+  },
+  {
+    "filename": "glass474.jpg",
+    "relative_path": "Data\\Test\\glass\\glass474.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9347009062767029,
+    "is_correct": false,
+    "latency_ms": 112.81960000633262,
+    "probabilities": [
+      0.0006821075803600252,
+      0.03482058271765709,
+      0.006831110455095768,
+      0.9347009062767029,
+      0.022292492911219597,
+      0.0006727215368300676
+    ]
+  },
+  {
+    "filename": "glass475.jpg",
+    "relative_path": "Data\\Test\\glass\\glass475.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.5132306814193726,
+    "is_correct": false,
+    "latency_ms": 96.50099999271333,
+    "probabilities": [
+      0.008016904816031456,
+      0.2493031769990921,
+      0.06827926635742188,
+      0.5132306814193726,
+      0.15929003059864044,
+      0.001879889634437859
+    ]
+  },
+  {
+    "filename": "glass476.jpg",
+    "relative_path": "Data\\Test\\glass\\glass476.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "trash",
+    "pred_idx": 5,
+    "confidence": 0.6852768063545227,
+    "is_correct": false,
+    "latency_ms": 118.47000001580454,
+    "probabilities": [
+      0.0028211676981300116,
+      0.06749100983142853,
+      0.0799667090177536,
+      0.15124987065792084,
+      0.013194425031542778,
+      0.6852768063545227
+    ]
+  },
+  {
+    "filename": "glass477.jpg",
+    "relative_path": "Data\\Test\\glass\\glass477.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.3691522479057312,
+    "is_correct": false,
+    "latency_ms": 104.6716999844648,
+    "probabilities": [
+      0.05051754042506218,
+      0.1743907481431961,
+      0.23353362083435059,
+      0.3691522479057312,
+      0.07592219114303589,
+      0.09648363292217255
+    ]
+  },
+  {
+    "filename": "glass478.jpg",
+    "relative_path": "Data\\Test\\glass\\glass478.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "metal",
+    "pred_idx": 2,
+    "confidence": 0.42519286274909973,
+    "is_correct": false,
+    "latency_ms": 103.92859997227788,
+    "probabilities": [
+      0.13595493137836456,
+      0.15553337335586548,
+      0.42519286274909973,
+      0.2505197525024414,
+      0.0230528824031353,
+      0.009746149182319641
+    ]
+  },
+  {
+    "filename": "glass479.jpg",
+    "relative_path": "Data\\Test\\glass\\glass479.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "plastic",
+    "pred_idx": 4,
+    "confidence": 0.8542330861091614,
+    "is_correct": false,
+    "latency_ms": 106.02480001398362,
+    "probabilities": [
+      0.026462003588676453,
+      0.0193445086479187,
+      0.01848863624036312,
+      0.07956003397703171,
+      0.8542330861091614,
+      0.0019118096679449081
+    ]
+  },
+  {
+    "filename": "glass480.jpg",
+    "relative_path": "Data\\Test\\glass\\glass480.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "metal",
+    "pred_idx": 2,
+    "confidence": 0.7966768145561218,
+    "is_correct": false,
+    "latency_ms": 106.72330000670627,
+    "probabilities": [
+      0.0013738434063270688,
+      0.009559688158333302,
+      0.7966768145561218,
+      0.19151809811592102,
+      0.0002395391493337229,
+      0.0006319905514828861
+    ]
+  },
+  {
+    "filename": "glass481.jpg",
+    "relative_path": "Data\\Test\\glass\\glass481.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.31387364864349365,
+    "is_correct": true,
+    "latency_ms": 113.09639998944476,
+    "probabilities": [
+      0.25136104226112366,
+      0.31387364864349365,
+      0.034653306007385254,
+      0.05198827013373375,
+      0.2259283810853958,
+      0.12219531834125519
+    ]
+  },
+  {
+    "filename": "glass482.jpg",
+    "relative_path": "Data\\Test\\glass\\glass482.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.8062547445297241,
+    "is_correct": false,
+    "latency_ms": 125.86939998436719,
+    "probabilities": [
+      0.00035334136919118464,
+      0.018692124634981155,
+      0.17182812094688416,
+      0.8062547445297241,
+      0.0021151320543140173,
+      0.0007565272389911115
+    ]
+  },
+  {
+    "filename": "glass483.jpg",
+    "relative_path": "Data\\Test\\glass\\glass483.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.42750266194343567,
+    "is_correct": false,
+    "latency_ms": 110.7925999967847,
+    "probabilities": [
+      0.07299091666936874,
+      0.11932339519262314,
+      0.07603075355291367,
+      0.42750266194343567,
+      0.29135289788246155,
+      0.012799321673810482
+    ]
+  },
+  {
+    "filename": "glass484.jpg",
+    "relative_path": "Data\\Test\\glass\\glass484.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.3318990170955658,
+    "is_correct": true,
+    "latency_ms": 103.86810000636615,
+    "probabilities": [
+      0.044028203934431076,
+      0.3318990170955658,
+      0.1004587933421135,
+      0.2463138997554779,
+      0.08789585530757904,
+      0.1894041746854782
+    ]
+  },
+  {
+    "filename": "glass485.jpg",
+    "relative_path": "Data\\Test\\glass\\glass485.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.5982188582420349,
+    "is_correct": true,
+    "latency_ms": 122.14939997647889,
+    "probabilities": [
+      0.03468739613890648,
+      0.5982188582420349,
+      0.061166297644376755,
+      0.0633034035563469,
+      0.05333875119686127,
+      0.1892853081226349
+    ]
+  },
+  {
+    "filename": "glass486.jpg",
+    "relative_path": "Data\\Test\\glass\\glass486.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.9889777302742004,
+    "is_correct": true,
+    "latency_ms": 118.91170000308193,
+    "probabilities": [
+      0.002633231459185481,
+      0.9889777302742004,
+      0.0037057690788060427,
+      0.004260540474206209,
+      0.00038711490924470127,
+      3.5569897590903565e-05
+    ]
+  },
+  {
+    "filename": "glass487.jpg",
+    "relative_path": "Data\\Test\\glass\\glass487.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.5113928318023682,
+    "is_correct": false,
+    "latency_ms": 97.92080000624992,
+    "probabilities": [
+      0.10607537627220154,
+      0.08808315545320511,
+      0.21991387009620667,
+      0.5113928318023682,
+      0.054802022874355316,
+      0.019732728600502014
+    ]
+  },
+  {
+    "filename": "glass488.jpg",
+    "relative_path": "Data\\Test\\glass\\glass488.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.9326940178871155,
+    "is_correct": true,
+    "latency_ms": 101.01470001973212,
+    "probabilities": [
+      0.00133906165137887,
+      0.9326940178871155,
+      0.040734805166721344,
+      0.011348260566592216,
+      0.005682672839611769,
+      0.008201227523386478
+    ]
+  },
+  {
+    "filename": "glass489.jpg",
+    "relative_path": "Data\\Test\\glass\\glass489.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9991839528083801,
+    "is_correct": false,
+    "latency_ms": 101.37910000048578,
+    "probabilities": [
+      3.2159596230485477e-06,
+      0.00011258955055382103,
+      0.0006406805478036404,
+      0.9991839528083801,
+      5.2172581490594894e-05,
+      7.339128842431819e-06
+    ]
+  },
+  {
+    "filename": "glass490.jpg",
+    "relative_path": "Data\\Test\\glass\\glass490.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.3307581841945648,
+    "is_correct": true,
+    "latency_ms": 104.71479999250732,
+    "probabilities": [
+      0.16737857460975647,
+      0.3307581841945648,
+      0.18401123583316803,
+      0.05650721490383148,
+      0.24930360913276672,
+      0.012041103094816208
+    ]
+  },
+  {
+    "filename": "glass491.jpg",
+    "relative_path": "Data\\Test\\glass\\glass491.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "metal",
+    "pred_idx": 2,
+    "confidence": 0.5133793950080872,
+    "is_correct": false,
+    "latency_ms": 108.53070000302978,
+    "probabilities": [
+      0.05060863494873047,
+      0.13423895835876465,
+      0.5133793950080872,
+      0.006313527002930641,
+      0.29220038652420044,
+      0.003259102813899517
+    ]
+  },
+  {
+    "filename": "glass492.jpg",
+    "relative_path": "Data\\Test\\glass\\glass492.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9549129009246826,
+    "is_correct": false,
+    "latency_ms": 108.90819999622181,
+    "probabilities": [
+      0.00022600639204028994,
+      0.013855863362550735,
+      0.0005630545201711357,
+      0.9549129009246826,
+      0.030422808602452278,
+      1.945730036823079e-05
+    ]
+  },
+  {
+    "filename": "glass493.jpg",
+    "relative_path": "Data\\Test\\glass\\glass493.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.40344735980033875,
+    "is_correct": true,
+    "latency_ms": 105.12669998570345,
+    "probabilities": [
+      0.03487540781497955,
+      0.40344735980033875,
+      0.10618885606527328,
+      0.3691416382789612,
+      0.02832883782684803,
+      0.05801792070269585
+    ]
+  },
+  {
+    "filename": "glass494.jpg",
+    "relative_path": "Data\\Test\\glass\\glass494.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.8369801044464111,
+    "is_correct": true,
+    "latency_ms": 106.72710000653751,
+    "probabilities": [
+      0.002773736836388707,
+      0.8369801044464111,
+      0.09369173645973206,
+      0.002213353058323264,
+      0.06334894895553589,
+      0.0009921521414071321
+    ]
+  },
+  {
+    "filename": "glass495.jpg",
+    "relative_path": "Data\\Test\\glass\\glass495.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.649463951587677,
+    "is_correct": true,
+    "latency_ms": 105.45680002542213,
+    "probabilities": [
+      0.006406818982213736,
+      0.649463951587677,
+      0.3022010028362274,
+      0.0015273481840267777,
+      0.03998558968305588,
+      0.0004152632609475404
+    ]
+  },
+  {
+    "filename": "glass496.jpg",
+    "relative_path": "Data\\Test\\glass\\glass496.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.6167597770690918,
+    "is_correct": true,
+    "latency_ms": 106.0838999983389,
+    "probabilities": [
+      0.0030644831713289022,
+      0.6167597770690918,
+      0.061461057513952255,
+      0.2954392433166504,
+      0.018530596047639847,
+      0.004744916222989559
+    ]
+  },
+  {
+    "filename": "glass497.jpg",
+    "relative_path": "Data\\Test\\glass\\glass497.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.630050778388977,
+    "is_correct": true,
+    "latency_ms": 108.53489997680299,
+    "probabilities": [
+      0.15559056401252747,
+      0.630050778388977,
+      0.015007049776613712,
+      0.012080851010978222,
+      0.18405872583389282,
+      0.003212069859728217
+    ]
+  },
+  {
+    "filename": "glass498.jpg",
+    "relative_path": "Data\\Test\\glass\\glass498.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "plastic",
+    "pred_idx": 4,
+    "confidence": 0.5168619155883789,
+    "is_correct": false,
+    "latency_ms": 143.258700001752,
+    "probabilities": [
+      0.0316142737865448,
+      0.3031361401081085,
+      0.03578507900238037,
+      0.1121140643954277,
+      0.5168619155883789,
+      0.0004885271191596985
+    ]
+  },
+  {
+    "filename": "glass499.jpg",
+    "relative_path": "Data\\Test\\glass\\glass499.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "plastic",
+    "pred_idx": 4,
+    "confidence": 0.8168111443519592,
+    "is_correct": false,
+    "latency_ms": 110.8327999827452,
+    "probabilities": [
+      0.04754912108182907,
+      0.04872385784983635,
+      0.04760347679257393,
+      0.03581087291240692,
+      0.8168111443519592,
+      0.0035015710163861513
+    ]
+  },
+  {
+    "filename": "glass500.jpg",
+    "relative_path": "Data\\Test\\glass\\glass500.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.3772768974304199,
+    "is_correct": true,
+    "latency_ms": 106.76249998505227,
+    "probabilities": [
+      0.03294539824128151,
+      0.3772768974304199,
+      0.15170712769031525,
+      0.0878208577632904,
+      0.12074721604585648,
+      0.22950245440006256
+    ]
+  },
+  {
+    "filename": "glass501.jpg",
+    "relative_path": "Data\\Test\\glass\\glass501.jpg",
+    "true_label": "glass",
+    "true_idx": 1,
+    "pred_label": "plastic",
+    "pred_idx": 4,
+    "confidence": 0.4545304775238037,
+    "is_correct": false,
+    "latency_ms": 110.15380002208985,
+    "probabilities": [
+      0.2982228398323059,
+      0.09176395833492279,
+      0.06470528990030289,
+      0.08918741345405579,
+      0.4545304775238037,
+      0.0015899287536740303
+    ]
+  },
+  {
+    "filename": "metal361.jpg",
+    "relative_path": "Data\\Test\\metal\\metal361.jpg",
+    "true_label": "metal",
+    "true_idx": 2,
+    "pred_label": "metal",
+    "pred_idx": 2,
+    "confidence": 0.8151469230651855,
+    "is_correct": true,
+    "latency_ms": 110.25229998631403,
+    "probabilities": [
+      0.0024434055667370558,
+      0.0002758548071142286,
+      0.8151469230651855,
+      0.1820312738418579,
+      3.195334647898562e-05,
+      7.0532965764869e-05
+    ]
+  },
+  {
+    "filename": "metal362.jpg",
+    "relative_path": "Data\\Test\\metal\\metal362.jpg",
+    "true_label": "metal",
+    "true_idx": 2,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.31475821137428284,
+    "is_correct": false,
+    "latency_ms": 101.60840000025928,
+    "probabilities": [
+      0.15469714999198914,
+      0.13555702567100525,
+      0.24510341882705688,
+      0.31475821137428284,
+      0.10046761482954025,
+      0.04941655695438385
+    ]
+  },
+  {
+    "filename": "metal363.jpg",
+    "relative_path": "Data\\Test\\metal\\metal363.jpg",
+    "true_label": "metal",
+    "true_idx": 2,
+    "pred_label": "metal",
+    "pred_idx": 2,
+    "confidence": 0.6484726071357727,
+    "is_correct": true,
+    "latency_ms": 108.84589998750016,
+    "probabilities": [
+      0.29840946197509766,
+      0.001536331488750875,
+      0.6484726071357727,
+      0.045697495341300964,
+      0.005059490446001291,
+      0.0008245827630162239
+    ]
+  },
+  {
+    "filename": "metal364.jpg",
+    "relative_path": "Data\\Test\\metal\\metal364.jpg",
+    "true_label": "metal",
+    "true_idx": 2,
+    "pred_label": "metal",
+    "pred_idx": 2,
+    "confidence": 0.9861276149749756,
+    "is_correct": true,
+    "latency_ms": 108.40640001697466,
+    "probabilities": [
+      0.0012219190830364823,
+      0.009064757265150547,
+      0.9861276149749756,
+      0.0004915317986160517,
+      0.0015112238470464945,
+      0.0015829689800739288
+    ]
+  },
+  {
+    "filename": "metal365.jpg",
+    "relative_path": "Data\\Test\\metal\\metal365.jpg",
+    "true_label": "metal",
+    "true_idx": 2,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.9941473007202148,
+    "is_correct": false,
+    "latency_ms": 108.66920000989921,
+    "probabilities": [
+      0.0011731249978765845,
+      0.9941473007202148,
+      0.0020383456721901894,
+      0.0005969512276351452,
+      0.0020397640764713287,
+      4.4614662328967825e-06
+    ]
+  },
+  {
+    "filename": "metal366.jpg",
+    "relative_path": "Data\\Test\\metal\\metal366.jpg",
+    "true_label": "metal",
+    "true_idx": 2,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.8690662384033203,
+    "is_correct": false,
+    "latency_ms": 107.1382999944035,
+    "probabilities": [
+      0.007731499616056681,
+      0.02272450365126133,
+      0.08405937254428864,
+      0.8690662384033203,
+      0.002246410120278597,
+      0.01417197659611702
+    ]
+  },
+  {
+    "filename": "metal367.jpg",
+    "relative_path": "Data\\Test\\metal\\metal367.jpg",
+    "true_label": "metal",
+    "true_idx": 2,
+    "pred_label": "metal",
+    "pred_idx": 2,
+    "confidence": 0.8861416578292847,
+    "is_correct": true,
+    "latency_ms": 146.38029999332502,
+    "probabilities": [
+      0.00270083243958652,
+      0.07615060359239578,
+      0.8861416578292847,
+      0.025982458144426346,
+      0.008575527928769588,
+      0.00044888354022987187
+    ]
+  },
+  {
+    "filename": "metal368.jpg",
+    "relative_path": "Data\\Test\\metal\\metal368.jpg",
+    "true_label": "metal",
+    "true_idx": 2,
+    "pred_label": "metal",
+    "pred_idx": 2,
+    "confidence": 0.6802568435668945,
+    "is_correct": true,
+    "latency_ms": 105.4813000082504,
+    "probabilities": [
+      0.053367093205451965,
+      0.10120996087789536,
+      0.6802568435668945,
+      0.12566542625427246,
+      0.012405527755618095,
+      0.027095068246126175
+    ]
+  },
+  {
+    "filename": "metal369.jpg",
+    "relative_path": "Data\\Test\\metal\\metal369.jpg",
+    "true_label": "metal",
+    "true_idx": 2,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.5953815579414368,
+    "is_correct": false,
+    "latency_ms": 111.56060002394952,
+    "probabilities": [
+      0.04736156761646271,
+      0.5953815579414368,
+      0.1268482506275177,
+      0.055717624723911285,
+      0.05253126099705696,
+      0.12215976417064667
+    ]
+  },
+  {
+    "filename": "metal370.jpg",
+    "relative_path": "Data\\Test\\metal\\metal370.jpg",
+    "true_label": "metal",
+    "true_idx": 2,
+    "pred_label": "metal",
+    "pred_idx": 2,
+    "confidence": 0.40699127316474915,
+    "is_correct": true,
+    "latency_ms": 98.83770000305958,
+    "probabilities": [
+      0.027059292420744896,
+      0.3345053493976593,
+      0.40699127316474915,
+      0.002706108847633004,
+      0.2241741269826889,
+      0.0045638601295650005
+    ]
+  },
+  {
+    "filename": "metal371.jpg",
+    "relative_path": "Data\\Test\\metal\\metal371.jpg",
+    "true_label": "metal",
+    "true_idx": 2,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.7161268591880798,
+    "is_correct": false,
+    "latency_ms": 102.06110001308843,
+    "probabilities": [
+      0.0063780066557228565,
+      0.03184646740555763,
+      0.16429774463176727,
+      0.7161268591880798,
+      0.036649588495492935,
+      0.044701363891363144
+    ]
+  },
+  {
+    "filename": "metal372.jpg",
+    "relative_path": "Data\\Test\\metal\\metal372.jpg",
+    "true_label": "metal",
+    "true_idx": 2,
+    "pred_label": "cardboard",
+    "pred_idx": 0,
+    "confidence": 0.9380139112472534,
+    "is_correct": false,
+    "latency_ms": 106.08110000612214,
+    "probabilities": [
+      0.9380139112472534,
+      0.00790935754776001,
+      0.04485485702753067,
+      0.004900194704532623,
+      0.004080497659742832,
+      0.00024107296485453844
+    ]
+  },
+  {
+    "filename": "metal373.jpg",
+    "relative_path": "Data\\Test\\metal\\metal373.jpg",
+    "true_label": "metal",
+    "true_idx": 2,
+    "pred_label": "metal",
+    "pred_idx": 2,
+    "confidence": 0.9996707439422607,
+    "is_correct": true,
+    "latency_ms": 98.93489998648874,
+    "probabilities": [
+      8.900764782993065e-07,
+      0.00017308212409261614,
+      0.9996707439422607,
+      0.0001548138534417376,
+      2.255086997138278e-07,
+      2.710673356887128e-07
+    ]
+  },
+  {
+    "filename": "metal374.jpg",
+    "relative_path": "Data\\Test\\metal\\metal374.jpg",
+    "true_label": "metal",
+    "true_idx": 2,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9363473057746887,
+    "is_correct": false,
+    "latency_ms": 104.59559998707846,
+    "probabilities": [
+      1.890362533174539e-08,
+      8.914481597344093e-09,
+      0.06365266442298889,
+      0.9363473057746887,
+      5.698727893656969e-14,
+      4.45048858876973e-11
+    ]
+  },
+  {
+    "filename": "metal375.jpg",
+    "relative_path": "Data\\Test\\metal\\metal375.jpg",
+    "true_label": "metal",
+    "true_idx": 2,
+    "pred_label": "metal",
+    "pred_idx": 2,
+    "confidence": 0.6371419429779053,
+    "is_correct": true,
+    "latency_ms": 101.5379999880679,
+    "probabilities": [
+      0.04446485638618469,
+      0.11082170903682709,
+      0.6371419429779053,
+      0.09228568524122238,
+      0.10815108567476273,
+      0.007134650833904743
+    ]
+  },
+  {
+    "filename": "metal376.jpg",
+    "relative_path": "Data\\Test\\metal\\metal376.jpg",
+    "true_label": "metal",
+    "true_idx": 2,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.7542393803596497,
+    "is_correct": false,
+    "latency_ms": 111.51860002428293,
+    "probabilities": [
+      0.03529076650738716,
+      0.08925647288560867,
+      0.09599810093641281,
+      0.7542393803596497,
+      0.012411229312419891,
+      0.012804091908037663
+    ]
+  },
+  {
+    "filename": "metal377.jpg",
+    "relative_path": "Data\\Test\\metal\\metal377.jpg",
+    "true_label": "metal",
+    "true_idx": 2,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.8776321411132812,
+    "is_correct": false,
+    "latency_ms": 150.26080000097863,
+    "probabilities": [
+      8.836674680878787e-08,
+      0.8776321411132812,
+      0.058709319680929184,
+      0.06365838646888733,
+      1.5001388931068504e-07,
+      1.4281610560828994e-08
+    ]
+  },
+  {
+    "filename": "metal378.jpg",
+    "relative_path": "Data\\Test\\metal\\metal378.jpg",
+    "true_label": "metal",
+    "true_idx": 2,
+    "pred_label": "trash",
+    "pred_idx": 5,
+    "confidence": 0.9898936152458191,
+    "is_correct": false,
+    "latency_ms": 108.13440001220442,
+    "probabilities": [
+      2.3100275939214043e-05,
+      0.0035440761130303144,
+      0.005493739154189825,
+      2.062020757875871e-05,
+      0.001024900353513658,
+      0.9898936152458191
+    ]
+  },
+  {
+    "filename": "metal379.jpg",
+    "relative_path": "Data\\Test\\metal\\metal379.jpg",
+    "true_label": "metal",
+    "true_idx": 2,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.8708930015563965,
+    "is_correct": false,
+    "latency_ms": 106.22089999378659,
+    "probabilities": [
+      0.008021071553230286,
+      0.8708930015563965,
+      0.04383372142910957,
+      0.0639142096042633,
+      0.011181792244315147,
+      0.002156189177185297
+    ]
+  },
+  {
+    "filename": "metal380.jpg",
+    "relative_path": "Data\\Test\\metal\\metal380.jpg",
+    "true_label": "metal",
+    "true_idx": 2,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9999258518218994,
+    "is_correct": false,
+    "latency_ms": 107.57580000790767,
+    "probabilities": [
+      2.9383925848058823e-10,
+      4.803097919392485e-09,
+      7.419119356200099e-05,
+      0.9999258518218994,
+      6.311246664170156e-11,
+      5.947062842182049e-09
+    ]
+  },
+  {
+    "filename": "metal381.jpg",
+    "relative_path": "Data\\Test\\metal\\metal381.jpg",
+    "true_label": "metal",
+    "true_idx": 2,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.7165917754173279,
+    "is_correct": false,
+    "latency_ms": 105.56120000546798,
+    "probabilities": [
+      0.016576195135712624,
+      0.04117413982748985,
+      0.20067548751831055,
+      0.7165917754173279,
+      0.007457119878381491,
+      0.01752530410885811
+    ]
+  },
+  {
+    "filename": "metal382.jpg",
+    "relative_path": "Data\\Test\\metal\\metal382.jpg",
+    "true_label": "metal",
+    "true_idx": 2,
+    "pred_label": "metal",
+    "pred_idx": 2,
+    "confidence": 0.8662154674530029,
+    "is_correct": true,
+    "latency_ms": 116.20889999903738,
+    "probabilities": [
+      0.04850536584854126,
+      0.04677225276827812,
+      0.8662154674530029,
+      0.0031368890777230263,
+      0.034947339445352554,
+      0.00042271221172995865
+    ]
+  },
+  {
+    "filename": "metal383.jpg",
+    "relative_path": "Data\\Test\\metal\\metal383.jpg",
+    "true_label": "metal",
+    "true_idx": 2,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9781347513198853,
+    "is_correct": false,
+    "latency_ms": 106.61290001007728,
+    "probabilities": [
+      1.7799187617129064e-06,
+      7.346823258558288e-05,
+      0.02178909443318844,
+      0.9781347513198853,
+      7.209588481771334e-09,
+      8.872438002072158e-07
+    ]
+  },
+  {
+    "filename": "metal384.jpg",
+    "relative_path": "Data\\Test\\metal\\metal384.jpg",
+    "true_label": "metal",
+    "true_idx": 2,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.5337638854980469,
+    "is_correct": false,
+    "latency_ms": 105.69079997367226,
+    "probabilities": [
+      0.08315134048461914,
+      0.05209437012672424,
+      0.3042605221271515,
+      0.5337638854980469,
+      0.007724660914391279,
+      0.01900523714721203
+    ]
+  },
+  {
+    "filename": "metal385.jpg",
+    "relative_path": "Data\\Test\\metal\\metal385.jpg",
+    "true_label": "metal",
+    "true_idx": 2,
+    "pred_label": "trash",
+    "pred_idx": 5,
+    "confidence": 0.929423987865448,
+    "is_correct": false,
+    "latency_ms": 104.97779998695478,
+    "probabilities": [
+      2.0167404727544636e-05,
+      0.014116535894572735,
+      0.051312025636434555,
+      3.9719874621368945e-05,
+      0.005087628494948149,
+      0.929423987865448
+    ]
+  },
+  {
+    "filename": "metal386.jpg",
+    "relative_path": "Data\\Test\\metal\\metal386.jpg",
+    "true_label": "metal",
+    "true_idx": 2,
+    "pred_label": "metal",
+    "pred_idx": 2,
+    "confidence": 0.475759893655777,
+    "is_correct": true,
+    "latency_ms": 126.69810000807047,
+    "probabilities": [
+      0.07141121476888657,
+      0.23549231886863708,
+      0.475759893655777,
+      0.08793274313211441,
+      0.11934471875429153,
+      0.010059108957648277
+    ]
+  },
+  {
+    "filename": "metal387.jpg",
+    "relative_path": "Data\\Test\\metal\\metal387.jpg",
+    "true_label": "metal",
+    "true_idx": 2,
+    "pred_label": "metal",
+    "pred_idx": 2,
+    "confidence": 0.9969956874847412,
+    "is_correct": true,
+    "latency_ms": 126.98749999981374,
+    "probabilities": [
+      1.8795866481013945e-06,
+      0.0003692597383633256,
+      0.9969956874847412,
+      0.0026231026276946068,
+      5.322095603332855e-06,
+      4.674443971453002e-06
+    ]
+  },
+  {
+    "filename": "metal388.jpg",
+    "relative_path": "Data\\Test\\metal\\metal388.jpg",
+    "true_label": "metal",
+    "true_idx": 2,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9999978542327881,
+    "is_correct": false,
+    "latency_ms": 101.91069997381419,
+    "probabilities": [
+      1.4937558839595716e-13,
+      8.216868158106294e-12,
+      2.1357627701945603e-06,
+      0.9999978542327881,
+      4.467017982725738e-15,
+      4.604023867878226e-13
+    ]
+  },
+  {
+    "filename": "metal389.jpg",
+    "relative_path": "Data\\Test\\metal\\metal389.jpg",
+    "true_label": "metal",
+    "true_idx": 2,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.9865649938583374,
+    "is_correct": false,
+    "latency_ms": 110.3657000057865,
+    "probabilities": [
+      0.0008651722455397248,
+      0.9865649938583374,
+      0.008394366130232811,
+      0.0019511039135977626,
+      0.0013735902030020952,
+      0.0008507490856572986
+    ]
+  },
+  {
+    "filename": "metal390.jpg",
+    "relative_path": "Data\\Test\\metal\\metal390.jpg",
+    "true_label": "metal",
+    "true_idx": 2,
+    "pred_label": "metal",
+    "pred_idx": 2,
+    "confidence": 0.9891175627708435,
+    "is_correct": true,
+    "latency_ms": 124.57220000214875,
+    "probabilities": [
+      5.846811745868763e-07,
+      3.708617271058756e-07,
+      0.9891175627708435,
+      0.010881460271775723,
+      2.6884166004492727e-09,
+      3.4760393674559964e-08
+    ]
+  },
+  {
+    "filename": "metal391.jpg",
+    "relative_path": "Data\\Test\\metal\\metal391.jpg",
+    "true_label": "metal",
+    "true_idx": 2,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.5347506403923035,
+    "is_correct": false,
+    "latency_ms": 103.03569998359308,
+    "probabilities": [
+      0.10372800379991531,
+      0.5347506403923035,
+      0.20454423129558563,
+      0.15371942520141602,
+      0.00308811548165977,
+      0.00016956974286586046
+    ]
+  },
+  {
+    "filename": "metal392.jpg",
+    "relative_path": "Data\\Test\\metal\\metal392.jpg",
+    "true_label": "metal",
+    "true_idx": 2,
+    "pred_label": "metal",
+    "pred_idx": 2,
+    "confidence": 0.999849796295166,
+    "is_correct": true,
+    "latency_ms": 106.78909998387098,
+    "probabilities": [
+      5.7207093050237745e-05,
+      7.2524321694800165e-06,
+      0.999849796295166,
+      7.385229400824755e-05,
+      7.859201105020475e-06,
+      3.97756139136618e-06
+    ]
+  },
+  {
+    "filename": "metal393.jpg",
+    "relative_path": "Data\\Test\\metal\\metal393.jpg",
+    "true_label": "metal",
+    "true_idx": 2,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.8232918381690979,
+    "is_correct": false,
+    "latency_ms": 123.66410001413897,
+    "probabilities": [
+      0.025828149169683456,
+      0.8232918381690979,
+      0.07527361810207367,
+      0.01996200531721115,
+      0.025637857615947723,
+      0.030006594955921173
+    ]
+  },
+  {
+    "filename": "metal394.jpg",
+    "relative_path": "Data\\Test\\metal\\metal394.jpg",
+    "true_label": "metal",
+    "true_idx": 2,
+    "pred_label": "metal",
+    "pred_idx": 2,
+    "confidence": 0.9978665709495544,
+    "is_correct": true,
+    "latency_ms": 95.87409999221563,
+    "probabilities": [
+      2.6502426408114843e-05,
+      0.002048312220722437,
+      0.9978665709495544,
+      4.76990026072599e-05,
+      8.252111911133397e-06,
+      2.7039693577535218e-06
+    ]
+  },
+  {
+    "filename": "metal395.jpg",
+    "relative_path": "Data\\Test\\metal\\metal395.jpg",
+    "true_label": "metal",
+    "true_idx": 2,
+    "pred_label": "metal",
+    "pred_idx": 2,
+    "confidence": 0.3954080045223236,
+    "is_correct": true,
+    "latency_ms": 97.43740002159029,
+    "probabilities": [
+      0.006084907799959183,
+      0.22863660752773285,
+      0.3954080045223236,
+      0.06983648240566254,
+      0.0617690272629261,
+      0.23826493322849274
+    ]
+  },
+  {
+    "filename": "metal396.jpg",
+    "relative_path": "Data\\Test\\metal\\metal396.jpg",
+    "true_label": "metal",
+    "true_idx": 2,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9984046816825867,
+    "is_correct": false,
+    "latency_ms": 99.04999998980202,
+    "probabilities": [
+      3.1449058468524527e-08,
+      7.906477321739658e-07,
+      0.0015943333273753524,
+      0.9984046816825867,
+      6.6308070145737474e-09,
+      1.6674403013894334e-07
+    ]
+  },
+  {
+    "filename": "metal397.jpg",
+    "relative_path": "Data\\Test\\metal\\metal397.jpg",
+    "true_label": "metal",
+    "true_idx": 2,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.41067466139793396,
+    "is_correct": false,
+    "latency_ms": 102.57879999699071,
+    "probabilities": [
+      0.01361472625285387,
+      0.41067466139793396,
+      0.11797162890434265,
+      0.08762768656015396,
+      0.04993614926934242,
+      0.3201751410961151
+    ]
+  },
+  {
+    "filename": "metal398.jpg",
+    "relative_path": "Data\\Test\\metal\\metal398.jpg",
+    "true_label": "metal",
+    "true_idx": 2,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.5093063116073608,
+    "is_correct": false,
+    "latency_ms": 101.52579998248257,
+    "probabilities": [
+      0.0010700674029067159,
+      0.5093063116073608,
+      0.18238195776939392,
+      0.24616095423698425,
+      0.012361866421997547,
+      0.04871874302625656
+    ]
+  },
+  {
+    "filename": "metal399.jpg",
+    "relative_path": "Data\\Test\\metal\\metal399.jpg",
+    "true_label": "metal",
+    "true_idx": 2,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.7272751331329346,
+    "is_correct": false,
+    "latency_ms": 101.20500001357868,
+    "probabilities": [
+      0.00031797346309758723,
+      0.7272751331329346,
+      0.26945269107818604,
+      0.000785693759098649,
+      0.0021572886034846306,
+      1.1285938853689004e-05
+    ]
+  },
+  {
+    "filename": "metal400.jpg",
+    "relative_path": "Data\\Test\\metal\\metal400.jpg",
+    "true_label": "metal",
+    "true_idx": 2,
+    "pred_label": "metal",
+    "pred_idx": 2,
+    "confidence": 0.701587975025177,
+    "is_correct": true,
+    "latency_ms": 98.80540001904592,
+    "probabilities": [
+      0.019809966906905174,
+      0.10116088390350342,
+      0.701587975025177,
+      0.16167297959327698,
+      0.013329489156603813,
+      0.0024387782905250788
+    ]
+  },
+  {
+    "filename": "metal401.jpg",
+    "relative_path": "Data\\Test\\metal\\metal401.jpg",
+    "true_label": "metal",
+    "true_idx": 2,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.9718451499938965,
+    "is_correct": false,
+    "latency_ms": 111.00309999892488,
+    "probabilities": [
+      0.000369875953765586,
+      0.9718451499938965,
+      0.020271988585591316,
+      0.003949812147766352,
+      0.0033779216464608908,
+      0.00018520458252169192
+    ]
+  },
+  {
+    "filename": "metal402.jpg",
+    "relative_path": "Data\\Test\\metal\\metal402.jpg",
+    "true_label": "metal",
+    "true_idx": 2,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.995934009552002,
+    "is_correct": false,
+    "latency_ms": 103.7713999976404,
+    "probabilities": [
+      2.1502519587102142e-07,
+      4.215261924400693e-06,
+      0.00405986187979579,
+      0.995934009552002,
+      3.3419371447962476e-07,
+      1.359697307634633e-06
+    ]
+  },
+  {
+    "filename": "metal403.jpg",
+    "relative_path": "Data\\Test\\metal\\metal403.jpg",
+    "true_label": "metal",
+    "true_idx": 2,
+    "pred_label": "metal",
+    "pred_idx": 2,
+    "confidence": 0.7932400107383728,
+    "is_correct": true,
+    "latency_ms": 98.48719998262823,
+    "probabilities": [
+      0.14212894439697266,
+      0.017588714137673378,
+      0.7932400107383728,
+      0.02761905826628208,
+      0.013706544414162636,
+      0.005716774147003889
+    ]
+  },
+  {
+    "filename": "metal404.jpg",
+    "relative_path": "Data\\Test\\metal\\metal404.jpg",
+    "true_label": "metal",
+    "true_idx": 2,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.2975936830043793,
+    "is_correct": false,
+    "latency_ms": 103.82960000424646,
+    "probabilities": [
+      0.22682151198387146,
+      0.2975936830043793,
+      0.08487354218959808,
+      0.2553761601448059,
+      0.11554784327745438,
+      0.019787216559052467
+    ]
+  },
+  {
+    "filename": "metal405.jpg",
+    "relative_path": "Data\\Test\\metal\\metal405.jpg",
+    "true_label": "metal",
+    "true_idx": 2,
+    "pred_label": "trash",
+    "pred_idx": 5,
+    "confidence": 0.71119225025177,
+    "is_correct": false,
+    "latency_ms": 105.16999999526888,
+    "probabilities": [
+      0.05044502764940262,
+      0.023265937343239784,
+      0.1436477154493332,
+      0.01365827489644289,
+      0.05779081583023071,
+      0.71119225025177
+    ]
+  },
+  {
+    "filename": "metal406.jpg",
+    "relative_path": "Data\\Test\\metal\\metal406.jpg",
+    "true_label": "metal",
+    "true_idx": 2,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9972169399261475,
+    "is_correct": false,
+    "latency_ms": 101.24409999116324,
+    "probabilities": [
+      1.1656754672628722e-08,
+      1.1650620024283853e-08,
+      0.002783016301691532,
+      0.9972169399261475,
+      7.33504992855849e-11,
+      1.3102510187934513e-09
+    ]
+  },
+  {
+    "filename": "metal407.jpg",
+    "relative_path": "Data\\Test\\metal\\metal407.jpg",
+    "true_label": "metal",
+    "true_idx": 2,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.5811686515808105,
+    "is_correct": false,
+    "latency_ms": 110.53440000978298,
+    "probabilities": [
+      0.00041734863771125674,
+      0.005918636452406645,
+      0.4096085727214813,
+      0.5811686515808105,
+      3.093523264396936e-05,
+      0.0028558734338730574
+    ]
+  },
+  {
+    "filename": "metal408.jpg",
+    "relative_path": "Data\\Test\\metal\\metal408.jpg",
+    "true_label": "metal",
+    "true_idx": 2,
+    "pred_label": "trash",
+    "pred_idx": 5,
+    "confidence": 0.6927767395973206,
+    "is_correct": false,
+    "latency_ms": 114.22550000133924,
+    "probabilities": [
+      0.0009665363468229771,
+      0.118014395236969,
+      0.16234035789966583,
+      0.002879188861697912,
+      0.023022716864943504,
+      0.6927767395973206
+    ]
+  },
+  {
+    "filename": "metal409.jpg",
+    "relative_path": "Data\\Test\\metal\\metal409.jpg",
+    "true_label": "metal",
+    "true_idx": 2,
+    "pred_label": "metal",
+    "pred_idx": 2,
+    "confidence": 0.7409474849700928,
+    "is_correct": true,
+    "latency_ms": 95.97500000381842,
+    "probabilities": [
+      0.0022588204592466354,
+      0.02603703923523426,
+      0.7409474849700928,
+      0.22106698155403137,
+      0.0019570195581763983,
+      0.007732669822871685
+    ]
+  },
+  {
+    "filename": "metal410.jpg",
+    "relative_path": "Data\\Test\\metal\\metal410.jpg",
+    "true_label": "metal",
+    "true_idx": 2,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.4705190658569336,
+    "is_correct": false,
+    "latency_ms": 113.80479999934323,
+    "probabilities": [
+      0.0650036484003067,
+      0.4705190658569336,
+      0.1542019546031952,
+      0.18430009484291077,
+      0.12116637080907822,
+      0.0048088012263178825
+    ]
+  },
+  {
+    "filename": "paper505.jpg",
+    "relative_path": "Data\\Test\\paper\\paper505.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.48078885674476624,
+    "is_correct": true,
+    "latency_ms": 115.79099998925813,
+    "probabilities": [
+      0.011895022355020046,
+      0.24765218794345856,
+      0.03368658199906349,
+      0.48078885674476624,
+      0.20545697212219238,
+      0.020520349964499474
+    ]
+  },
+  {
+    "filename": "paper506.jpg",
+    "relative_path": "Data\\Test\\paper\\paper506.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9904013276100159,
+    "is_correct": true,
+    "latency_ms": 118.14229999436066,
+    "probabilities": [
+      1.4887511497363448e-05,
+      0.0005301255732774734,
+      0.008929470553994179,
+      0.9904013276100159,
+      4.1266386688221246e-05,
+      8.300879562739283e-05
+    ]
+  },
+  {
+    "filename": "paper507.jpg",
+    "relative_path": "Data\\Test\\paper\\paper507.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.4022027552127838,
+    "is_correct": true,
+    "latency_ms": 107.09050000878051,
+    "probabilities": [
+      0.020245181396603584,
+      0.3248067796230316,
+      0.009193392470479012,
+      0.4022027552127838,
+      0.24195913970470428,
+      0.0015926538035273552
+    ]
+  },
+  {
+    "filename": "paper508.jpg",
+    "relative_path": "Data\\Test\\paper\\paper508.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.6316834092140198,
+    "is_correct": true,
+    "latency_ms": 94.44960000109859,
+    "probabilities": [
+      0.019188925623893738,
+      0.08923683315515518,
+      0.02593763917684555,
+      0.6316834092140198,
+      0.2329660952091217,
+      0.0009870848152786493
+    ]
+  },
+  {
+    "filename": "paper509.jpg",
+    "relative_path": "Data\\Test\\paper\\paper509.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "metal",
+    "pred_idx": 2,
+    "confidence": 0.3791158199310303,
+    "is_correct": false,
+    "latency_ms": 107.22219999297522,
+    "probabilities": [
+      0.0019635555800050497,
+      0.2802562415599823,
+      0.3791158199310303,
+      0.33515915274620056,
+      0.0025970174465328455,
+      0.0009082389296963811
+    ]
+  },
+  {
+    "filename": "paper510.jpg",
+    "relative_path": "Data\\Test\\paper\\paper510.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.999734103679657,
+    "is_correct": true,
+    "latency_ms": 109.47419999865815,
+    "probabilities": [
+      7.046925816212024e-07,
+      2.3802612658663236e-10,
+      0.0002649861271493137,
+      0.999734103679657,
+      5.957850879312332e-10,
+      1.884764486703716e-07
+    ]
+  },
+  {
+    "filename": "paper511.jpg",
+    "relative_path": "Data\\Test\\paper\\paper511.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.5706797242164612,
+    "is_correct": true,
+    "latency_ms": 99.83170000487007,
+    "probabilities": [
+      0.03679804131388664,
+      0.09580674767494202,
+      0.06348572671413422,
+      0.5706797242164612,
+      0.1530098021030426,
+      0.08021990209817886
+    ]
+  },
+  {
+    "filename": "paper512.jpg",
+    "relative_path": "Data\\Test\\paper\\paper512.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9998353719711304,
+    "is_correct": true,
+    "latency_ms": 99.01499998522922,
+    "probabilities": [
+      1.9296750863873058e-08,
+      6.802916345804988e-07,
+      0.00016373021935578436,
+      0.9998353719711304,
+      1.4622096422556297e-08,
+      1.2983431929569633e-07
+    ]
+  },
+  {
+    "filename": "paper513.jpg",
+    "relative_path": "Data\\Test\\paper\\paper513.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 1.0,
+    "is_correct": true,
+    "latency_ms": 108.69719999027438,
+    "probabilities": [
+      4.0812668457464174e-13,
+      1.8911916371583577e-15,
+      1.0967359465041682e-08,
+      1.0,
+      4.685605337973256e-14,
+      2.843374678502403e-13
+    ]
+  },
+  {
+    "filename": "paper514.jpg",
+    "relative_path": "Data\\Test\\paper\\paper514.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9999973773956299,
+    "is_correct": true,
+    "latency_ms": 102.4772000091616,
+    "probabilities": [
+      4.508204226594259e-11,
+      3.0691998421927824e-12,
+      2.6651132429833524e-06,
+      0.9999973773956299,
+      1.754390903385694e-11,
+      1.8483803376767582e-09
+    ]
+  },
+  {
+    "filename": "paper515.jpg",
+    "relative_path": "Data\\Test\\paper\\paper515.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.7022982239723206,
+    "is_correct": true,
+    "latency_ms": 102.58460001205094,
+    "probabilities": [
+      0.022921424359083176,
+      0.0852522924542427,
+      0.049127522855997086,
+      0.7022982239723206,
+      0.1343936324119568,
+      0.006006879732012749
+    ]
+  },
+  {
+    "filename": "paper516.jpg",
+    "relative_path": "Data\\Test\\paper\\paper516.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.876594603061676,
+    "is_correct": true,
+    "latency_ms": 116.110499977367,
+    "probabilities": [
+      0.0018675560131669044,
+      0.030172577127814293,
+      0.005673575680702925,
+      0.876594603061676,
+      0.08479306101799011,
+      0.0008986314060166478
+    ]
+  },
+  {
+    "filename": "paper517.jpg",
+    "relative_path": "Data\\Test\\paper\\paper517.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.5558018088340759,
+    "is_correct": true,
+    "latency_ms": 95.90480002225377,
+    "probabilities": [
+      0.022132301703095436,
+      0.1504870057106018,
+      0.04384784400463104,
+      0.5558018088340759,
+      0.16821013391017914,
+      0.05952093005180359
+    ]
+  },
+  {
+    "filename": "paper518.jpg",
+    "relative_path": "Data\\Test\\paper\\paper518.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.6190627813339233,
+    "is_correct": true,
+    "latency_ms": 98.6865000159014,
+    "probabilities": [
+      0.0001219299083459191,
+      0.004618044476956129,
+      0.3709588348865509,
+      0.6190627813339233,
+      0.00021329826267901808,
+      0.005025112070143223
+    ]
+  },
+  {
+    "filename": "paper519.jpg",
+    "relative_path": "Data\\Test\\paper\\paper519.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9693188071250916,
+    "is_correct": true,
+    "latency_ms": 104.6370999829378,
+    "probabilities": [
+      0.001049252925440669,
+      0.011484815739095211,
+      0.0059671769849956036,
+      0.9693188071250916,
+      0.01009463146328926,
+      0.0020853676833212376
+    ]
+  },
+  {
+    "filename": "paper520.jpg",
+    "relative_path": "Data\\Test\\paper\\paper520.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.7924311757087708,
+    "is_correct": true,
+    "latency_ms": 105.2925999974832,
+    "probabilities": [
+      0.003841338912025094,
+      0.058823537081480026,
+      0.038666125386953354,
+      0.7924311757087708,
+      0.05715020373463631,
+      0.04908763989806175
+    ]
+  },
+  {
+    "filename": "paper521.jpg",
+    "relative_path": "Data\\Test\\paper\\paper521.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.6381133198738098,
+    "is_correct": true,
+    "latency_ms": 109.03270001290366,
+    "probabilities": [
+      0.011491089127957821,
+      0.19317500293254852,
+      0.06829696893692017,
+      0.6381133198738098,
+      0.07146923243999481,
+      0.017454365268349648
+    ]
+  },
+  {
+    "filename": "paper522.jpg",
+    "relative_path": "Data\\Test\\paper\\paper522.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9937547445297241,
+    "is_correct": true,
+    "latency_ms": 101.2668999901507,
+    "probabilities": [
+      6.247749115573242e-05,
+      0.0008912407211028039,
+      0.004841857589781284,
+      0.9937547445297241,
+      0.00019027564849238843,
+      0.0002593828830868006
+    ]
+  },
+  {
+    "filename": "paper523.jpg",
+    "relative_path": "Data\\Test\\paper\\paper523.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.7166880965232849,
+    "is_correct": true,
+    "latency_ms": 108.33289998117834,
+    "probabilities": [
+      0.0036206278018653393,
+      0.03493153676390648,
+      0.017358066514134407,
+      0.7166880965232849,
+      0.04382854700088501,
+      0.18357312679290771
+    ]
+  },
+  {
+    "filename": "paper524.jpg",
+    "relative_path": "Data\\Test\\paper\\paper524.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.8132242560386658,
+    "is_correct": false,
+    "latency_ms": 114.59829998784699,
+    "probabilities": [
+      0.00037283796700648963,
+      0.8132242560386658,
+      0.03541463986039162,
+      0.14935418963432312,
+      0.0011814837343990803,
+      0.0004526534758042544
+    ]
+  },
+  {
+    "filename": "paper525.jpg",
+    "relative_path": "Data\\Test\\paper\\paper525.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9810421466827393,
+    "is_correct": true,
+    "latency_ms": 111.87100000097416,
+    "probabilities": [
+      0.0006944513297639787,
+      0.004016198683530092,
+      0.010658026672899723,
+      0.9810421466827393,
+      0.0009186255047097802,
+      0.0026705076452344656
+    ]
+  },
+  {
+    "filename": "paper526.jpg",
+    "relative_path": "Data\\Test\\paper\\paper526.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.8932268619537354,
+    "is_correct": true,
+    "latency_ms": 113.48749999888241,
+    "probabilities": [
+      0.00011855878256028518,
+      0.0006874477840028703,
+      0.06807401776313782,
+      0.8932268619537354,
+      0.00018057669512927532,
+      0.037712547928094864
+    ]
+  },
+  {
+    "filename": "paper527.jpg",
+    "relative_path": "Data\\Test\\paper\\paper527.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9983888864517212,
+    "is_correct": true,
+    "latency_ms": 104.43860001396388,
+    "probabilities": [
+      0.00014142545114737004,
+      7.777105929562822e-05,
+      0.0005477390950545669,
+      0.9983888864517212,
+      0.000765371136367321,
+      7.884224760346115e-05
+    ]
+  },
+  {
+    "filename": "paper528.jpg",
+    "relative_path": "Data\\Test\\paper\\paper528.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9226410388946533,
+    "is_correct": true,
+    "latency_ms": 99.6607999841217,
+    "probabilities": [
+      0.00016348222561646253,
+      0.0031259830575436354,
+      0.00040418613934889436,
+      0.9226410388946533,
+      0.07357007265090942,
+      9.525934001430869e-05
+    ]
+  },
+  {
+    "filename": "paper529.jpg",
+    "relative_path": "Data\\Test\\paper\\paper529.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.8634805083274841,
+    "is_correct": true,
+    "latency_ms": 98.59010000946,
+    "probabilities": [
+      0.0034640440717339516,
+      0.05027300864458084,
+      0.06194939836859703,
+      0.8634805083274841,
+      0.009153218008577824,
+      0.011679803021252155
+    ]
+  },
+  {
+    "filename": "paper530.jpg",
+    "relative_path": "Data\\Test\\paper\\paper530.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.7283628582954407,
+    "is_correct": true,
+    "latency_ms": 108.88749998412095,
+    "probabilities": [
+      0.0008148913620971143,
+      0.0976894199848175,
+      0.16158097982406616,
+      0.7283628582954407,
+      0.007975813001394272,
+      0.0035760358441621065
+    ]
+  },
+  {
+    "filename": "paper531.jpg",
+    "relative_path": "Data\\Test\\paper\\paper531.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.6388860940933228,
+    "is_correct": true,
+    "latency_ms": 101.77439998369664,
+    "probabilities": [
+      0.07163964956998825,
+      0.12166385352611542,
+      0.025582516565918922,
+      0.6388860940933228,
+      0.11100739985704422,
+      0.03122054599225521
+    ]
+  },
+  {
+    "filename": "paper532.jpg",
+    "relative_path": "Data\\Test\\paper\\paper532.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9986874461174011,
+    "is_correct": true,
+    "latency_ms": 113.31149999750778,
+    "probabilities": [
+      4.18285999330692e-05,
+      0.0001527660060673952,
+      0.0006056380225345492,
+      0.9986874461174011,
+      0.00023805606178939342,
+      0.0002743103832472116
+    ]
+  },
+  {
+    "filename": "paper533.jpg",
+    "relative_path": "Data\\Test\\paper\\paper533.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.99978107213974,
+    "is_correct": true,
+    "latency_ms": 99.57990000839345,
+    "probabilities": [
+      6.973548352107173e-07,
+      3.551632232756674e-07,
+      0.00020491860050242394,
+      0.99978107213974,
+      1.914730489716021e-07,
+      1.2706946108664852e-05
+    ]
+  },
+  {
+    "filename": "paper534.jpg",
+    "relative_path": "Data\\Test\\paper\\paper534.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9956964254379272,
+    "is_correct": true,
+    "latency_ms": 118.03740001050755,
+    "probabilities": [
+      2.950465841422556e-06,
+      0.0001978486980078742,
+      0.004079801496118307,
+      0.9956964254379272,
+      7.072158496157499e-06,
+      1.588455052115023e-05
+    ]
+  },
+  {
+    "filename": "paper535.jpg",
+    "relative_path": "Data\\Test\\paper\\paper535.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.4674123227596283,
+    "is_correct": false,
+    "latency_ms": 109.3739999923855,
+    "probabilities": [
+      0.024896608665585518,
+      0.4674123227596283,
+      0.04774729534983635,
+      0.18787367641925812,
+      0.19073408842086792,
+      0.08133594691753387
+    ]
+  },
+  {
+    "filename": "paper536.jpg",
+    "relative_path": "Data\\Test\\paper\\paper536.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.6707824468612671,
+    "is_correct": false,
+    "latency_ms": 120.55600000894628,
+    "probabilities": [
+      0.01892116107046604,
+      0.6707824468612671,
+      0.07781896740198135,
+      0.1681126058101654,
+      0.01554833259433508,
+      0.0488164909183979
+    ]
+  },
+  {
+    "filename": "paper537.jpg",
+    "relative_path": "Data\\Test\\paper\\paper537.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9999997615814209,
+    "is_correct": true,
+    "latency_ms": 111.32630001520738,
+    "probabilities": [
+      3.110811955253645e-11,
+      6.93113552663327e-11,
+      2.591656311778934e-07,
+      0.9999997615814209,
+      7.294450460326729e-11,
+      2.3777112223566377e-11
+    ]
+  },
+  {
+    "filename": "paper538.jpg",
+    "relative_path": "Data\\Test\\paper\\paper538.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.4651346802711487,
+    "is_correct": false,
+    "latency_ms": 108.43220000970177,
+    "probabilities": [
+      0.10149042308330536,
+      0.4651346802711487,
+      0.027935408055782318,
+      0.18815988302230835,
+      0.15213178098201752,
+      0.06514783948659897
+    ]
+  },
+  {
+    "filename": "paper539.jpg",
+    "relative_path": "Data\\Test\\paper\\paper539.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.3659639060497284,
+    "is_correct": true,
+    "latency_ms": 107.45229999884032,
+    "probabilities": [
+      0.010780522599816322,
+      0.3135973811149597,
+      0.026520537212491035,
+      0.3659639060497284,
+      0.26800644397735596,
+      0.015131188556551933
+    ]
+  },
+  {
+    "filename": "paper540.jpg",
+    "relative_path": "Data\\Test\\paper\\paper540.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.999994158744812,
+    "is_correct": true,
+    "latency_ms": 99.82529998524114,
+    "probabilities": [
+      1.5245810169872698e-09,
+      8.376639937246466e-10,
+      4.9588466026762035e-06,
+      0.999994158744812,
+      1.6250824019792276e-09,
+      8.162311928572308e-07
+    ]
+  },
+  {
+    "filename": "paper541.jpg",
+    "relative_path": "Data\\Test\\paper\\paper541.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9880515336990356,
+    "is_correct": true,
+    "latency_ms": 103.88119998970069,
+    "probabilities": [
+      0.0013714850647374988,
+      0.0008031923207454383,
+      0.00953947938978672,
+      0.9880515336990356,
+      8.662400068715215e-05,
+      0.0001477118639741093
+    ]
+  },
+  {
+    "filename": "paper542.jpg",
+    "relative_path": "Data\\Test\\paper\\paper542.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9999915361404419,
+    "is_correct": true,
+    "latency_ms": 103.63060000236146,
+    "probabilities": [
+      3.777771873103575e-09,
+      6.354779369388552e-09,
+      8.310131306643598e-06,
+      0.9999915361404419,
+      5.5523035058513415e-09,
+      9.994006688884838e-08
+    ]
+  },
+  {
+    "filename": "paper543.jpg",
+    "relative_path": "Data\\Test\\paper\\paper543.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9934366345405579,
+    "is_correct": true,
+    "latency_ms": 107.26200000499375,
+    "probabilities": [
+      2.9674804409296485e-06,
+      1.4832633496553171e-05,
+      0.006535682827234268,
+      0.9934366345405579,
+      1.6174086567843915e-06,
+      8.216997230192646e-06
+    ]
+  },
+  {
+    "filename": "paper544.jpg",
+    "relative_path": "Data\\Test\\paper\\paper544.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.999783456325531,
+    "is_correct": true,
+    "latency_ms": 100.41909999563359,
+    "probabilities": [
+      9.088826118386351e-07,
+      3.1433801268576644e-06,
+      0.0002105327876051888,
+      0.999783456325531,
+      6.104929752837052e-07,
+      1.345967575616669e-06
+    ]
+  },
+  {
+    "filename": "paper545.jpg",
+    "relative_path": "Data\\Test\\paper\\paper545.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9158700108528137,
+    "is_correct": true,
+    "latency_ms": 108.63179998705164,
+    "probabilities": [
+      0.001908934093080461,
+      0.04061383754014969,
+      0.008931394666433334,
+      0.9158700108528137,
+      0.028656264767050743,
+      0.004019548650830984
+    ]
+  },
+  {
+    "filename": "paper546.jpg",
+    "relative_path": "Data\\Test\\paper\\paper546.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.8629775643348694,
+    "is_correct": true,
+    "latency_ms": 123.81369998911396,
+    "probabilities": [
+      0.0021397615782916546,
+      0.05361317843198776,
+      0.010525994934141636,
+      0.8629775643348694,
+      0.06976982951164246,
+      0.0009737398358993232
+    ]
+  },
+  {
+    "filename": "paper547.jpg",
+    "relative_path": "Data\\Test\\paper\\paper547.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.999804675579071,
+    "is_correct": true,
+    "latency_ms": 121.60990000120364,
+    "probabilities": [
+      5.378151968216116e-07,
+      3.2565544643148314e-06,
+      0.00018811185145750642,
+      0.999804675579071,
+      1.4603045883632149e-06,
+      2.0054558262927458e-06
+    ]
+  },
+  {
+    "filename": "paper548.jpg",
+    "relative_path": "Data\\Test\\paper\\paper548.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "metal",
+    "pred_idx": 2,
+    "confidence": 0.39766839146614075,
+    "is_correct": false,
+    "latency_ms": 133.07219999842346,
+    "probabilities": [
+      0.006913910154253244,
+      0.21152964234352112,
+      0.39766839146614075,
+      0.04334511235356331,
+      0.05202430859208107,
+      0.2885185778141022
+    ]
+  },
+  {
+    "filename": "paper549.jpg",
+    "relative_path": "Data\\Test\\paper\\paper549.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9963705539703369,
+    "is_correct": true,
+    "latency_ms": 109.94680001749657,
+    "probabilities": [
+      1.0177589047088986e-06,
+      1.7799196939449757e-05,
+      0.0033193393610417843,
+      0.9963705539703369,
+      3.462116637820145e-07,
+      0.00029094572528265417
+    ]
+  },
+  {
+    "filename": "paper550.jpg",
+    "relative_path": "Data\\Test\\paper\\paper550.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "trash",
+    "pred_idx": 5,
+    "confidence": 0.9108328819274902,
+    "is_correct": false,
+    "latency_ms": 98.38109998963773,
+    "probabilities": [
+      0.0028574191965162754,
+      0.021446801722049713,
+      0.040257908403873444,
+      0.006798597518354654,
+      0.017806347459554672,
+      0.9108328819274902
+    ]
+  },
+  {
+    "filename": "paper551.jpg",
+    "relative_path": "Data\\Test\\paper\\paper551.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9627701044082642,
+    "is_correct": true,
+    "latency_ms": 102.39159999764524,
+    "probabilities": [
+      0.001138552324846387,
+      0.00796376820653677,
+      0.022576356306672096,
+      0.9627701044082642,
+      0.004428190644830465,
+      0.0011230589589104056
+    ]
+  },
+  {
+    "filename": "paper552.jpg",
+    "relative_path": "Data\\Test\\paper\\paper552.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.6789740324020386,
+    "is_correct": true,
+    "latency_ms": 109.0404000133276,
+    "probabilities": [
+      0.01683330163359642,
+      0.08760114014148712,
+      0.04589220881462097,
+      0.6789740324020386,
+      0.1578625738620758,
+      0.01283674780279398
+    ]
+  },
+  {
+    "filename": "paper553.jpg",
+    "relative_path": "Data\\Test\\paper\\paper553.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.999774158000946,
+    "is_correct": true,
+    "latency_ms": 108.47720000310801,
+    "probabilities": [
+      1.0572519215656939e-07,
+      1.4136031722955522e-06,
+      0.00022394121333491057,
+      0.999774158000946,
+      4.8992195189612175e-08,
+      4.066698409133096e-07
+    ]
+  },
+  {
+    "filename": "paper554.jpg",
+    "relative_path": "Data\\Test\\paper\\paper554.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9219456315040588,
+    "is_correct": true,
+    "latency_ms": 100.2829999779351,
+    "probabilities": [
+      0.0025438705924898386,
+      0.008533410727977753,
+      0.009003739804029465,
+      0.9219456315040588,
+      0.03905202075839043,
+      0.018921440467238426
+    ]
+  },
+  {
+    "filename": "paper555.jpg",
+    "relative_path": "Data\\Test\\paper\\paper555.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.8666467666625977,
+    "is_correct": true,
+    "latency_ms": 101.05939998175018,
+    "probabilities": [
+      0.0026256574783474207,
+      0.04169585555791855,
+      0.008356442674994469,
+      0.8666467666625977,
+      0.07808467745780945,
+      0.002590503077954054
+    ]
+  },
+  {
+    "filename": "paper556.jpg",
+    "relative_path": "Data\\Test\\paper\\paper556.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9467056393623352,
+    "is_correct": true,
+    "latency_ms": 105.20629998063669,
+    "probabilities": [
+      7.413641922582315e-10,
+      3.6139208532404155e-06,
+      0.053290773183107376,
+      0.9467056393623352,
+      6.129820206979275e-09,
+      5.0885606839301545e-09
+    ]
+  },
+  {
+    "filename": "paper557.jpg",
+    "relative_path": "Data\\Test\\paper\\paper557.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.39630773663520813,
+    "is_correct": true,
+    "latency_ms": 115.14540002099238,
+    "probabilities": [
+      0.06526435911655426,
+      0.17773966491222382,
+      0.06737224757671356,
+      0.39630773663520813,
+      0.2473660409450531,
+      0.04594992473721504
+    ]
+  },
+  {
+    "filename": "paper558.jpg",
+    "relative_path": "Data\\Test\\paper\\paper558.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9921253323554993,
+    "is_correct": true,
+    "latency_ms": 113.56490000616759,
+    "probabilities": [
+      7.874262337281834e-06,
+      2.953901912405854e-06,
+      0.007860645651817322,
+      0.9921253323554993,
+      3.2664452476183214e-08,
+      3.1989407034416217e-06
+    ]
+  },
+  {
+    "filename": "paper559.jpg",
+    "relative_path": "Data\\Test\\paper\\paper559.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "plastic",
+    "pred_idx": 4,
+    "confidence": 0.482444167137146,
+    "is_correct": false,
+    "latency_ms": 103.54320000624284,
+    "probabilities": [
+      0.06619778275489807,
+      0.30809512734413147,
+      0.02922787331044674,
+      0.10975304245948792,
+      0.482444167137146,
+      0.004281969740986824
+    ]
+  },
+  {
+    "filename": "paper560.jpg",
+    "relative_path": "Data\\Test\\paper\\paper560.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.3528471887111664,
+    "is_correct": true,
+    "latency_ms": 103.90439999173395,
+    "probabilities": [
+      0.01436958834528923,
+      0.322016179561615,
+      0.0336805060505867,
+      0.3528471887111664,
+      0.2563342750072479,
+      0.02075226418673992
+    ]
+  },
+  {
+    "filename": "paper561.jpg",
+    "relative_path": "Data\\Test\\paper\\paper561.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.988667905330658,
+    "is_correct": true,
+    "latency_ms": 101.87849999056198,
+    "probabilities": [
+      0.0002238736196886748,
+      0.0005868527223356068,
+      0.008371775038540363,
+      0.988667905330658,
+      0.00015778810484334826,
+      0.0019917134195566177
+    ]
+  },
+  {
+    "filename": "paper562.jpg",
+    "relative_path": "Data\\Test\\paper\\paper562.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9986769556999207,
+    "is_correct": true,
+    "latency_ms": 97.12390002096072,
+    "probabilities": [
+      6.696570409303604e-08,
+      1.4344408555189148e-05,
+      0.0013073831796646118,
+      0.9986769556999207,
+      2.4297625600411266e-07,
+      1.0559854217717657e-06
+    ]
+  },
+  {
+    "filename": "paper563.jpg",
+    "relative_path": "Data\\Test\\paper\\paper563.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9969045519828796,
+    "is_correct": true,
+    "latency_ms": 96.22269999817945,
+    "probabilities": [
+      0.0001709258067421615,
+      2.713868070713943e-06,
+      0.002880025189369917,
+      0.9969045519828796,
+      1.3519376807380468e-05,
+      2.8347873012535274e-05
+    ]
+  },
+  {
+    "filename": "paper564.jpg",
+    "relative_path": "Data\\Test\\paper\\paper564.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.5424970984458923,
+    "is_correct": true,
+    "latency_ms": 102.4592999892775,
+    "probabilities": [
+      0.01020739320665598,
+      0.21497556567192078,
+      0.026936722919344902,
+      0.5424970984458923,
+      0.19218650460243225,
+      0.013196679763495922
+    ]
+  },
+  {
+    "filename": "paper565.jpg",
+    "relative_path": "Data\\Test\\paper\\paper565.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9990081191062927,
+    "is_correct": true,
+    "latency_ms": 104.97720001148991,
+    "probabilities": [
+      1.0754548362967853e-08,
+      2.237539042937442e-09,
+      0.000991877750493586,
+      0.9990081191062927,
+      1.5538214812038653e-11,
+      8.367646020523978e-10
+    ]
+  },
+  {
+    "filename": "paper566.jpg",
+    "relative_path": "Data\\Test\\paper\\paper566.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9987289309501648,
+    "is_correct": true,
+    "latency_ms": 104.41299999365583,
+    "probabilities": [
+      1.4900151654728688e-05,
+      1.5479763533221558e-05,
+      0.00115130003541708,
+      0.9987289309501648,
+      6.0500474319269415e-06,
+      8.3344173617661e-05
+    ]
+  },
+  {
+    "filename": "paper567.jpg",
+    "relative_path": "Data\\Test\\paper\\paper567.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.8097931146621704,
+    "is_correct": true,
+    "latency_ms": 113.83749998640269,
+    "probabilities": [
+      0.0030840926337987185,
+      0.1048639640212059,
+      0.018018189817667007,
+      0.8097931146621704,
+      0.059815533459186554,
+      0.00442511448636651
+    ]
+  },
+  {
+    "filename": "paper568.jpg",
+    "relative_path": "Data\\Test\\paper\\paper568.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "cardboard",
+    "pred_idx": 0,
+    "confidence": 0.9997232556343079,
+    "is_correct": false,
+    "latency_ms": 96.01700000348501,
+    "probabilities": [
+      0.9997232556343079,
+      1.2424176020431332e-05,
+      1.2721027076167957e-07,
+      1.2416624173283708e-08,
+      0.0002640695311129093,
+      4.7706674166647645e-08
+    ]
+  },
+  {
+    "filename": "paper569.jpg",
+    "relative_path": "Data\\Test\\paper\\paper569.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9990924596786499,
+    "is_correct": true,
+    "latency_ms": 97.09769999608397,
+    "probabilities": [
+      4.5428918959977693e-10,
+      1.961567619446214e-08,
+      0.0009075077250599861,
+      0.9990924596786499,
+      4.1416392537740876e-10,
+      1.0298943919906378e-09
+    ]
+  },
+  {
+    "filename": "paper570.jpg",
+    "relative_path": "Data\\Test\\paper\\paper570.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.751317024230957,
+    "is_correct": true,
+    "latency_ms": 98.80259999772534,
+    "probabilities": [
+      1.1164667739649303e-05,
+      0.243277907371521,
+      0.005221702624112368,
+      0.751317024230957,
+      0.00015588238602504134,
+      1.6290010535158217e-05
+    ]
+  },
+  {
+    "filename": "paper571.jpg",
+    "relative_path": "Data\\Test\\paper\\paper571.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.2764565646648407,
+    "is_correct": false,
+    "latency_ms": 104.05449999962002,
+    "probabilities": [
+      0.029968319460749626,
+      0.2764565646648407,
+      0.1418810486793518,
+      0.24175025522708893,
+      0.1478971689939499,
+      0.16204659640789032
+    ]
+  },
+  {
+    "filename": "paper572.jpg",
+    "relative_path": "Data\\Test\\paper\\paper572.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9999988079071045,
+    "is_correct": true,
+    "latency_ms": 109.3059999984689,
+    "probabilities": [
+      6.144945885466768e-09,
+      8.214918523208325e-08,
+      9.035673542712175e-07,
+      0.9999988079071045,
+      2.1700365948618128e-07,
+      5.250219370367404e-09
+    ]
+  },
+  {
+    "filename": "paper573.jpg",
+    "relative_path": "Data\\Test\\paper\\paper573.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9414339661598206,
+    "is_correct": true,
+    "latency_ms": 105.09220001404174,
+    "probabilities": [
+      0.0009152540005743504,
+      0.0066451625898480415,
+      0.049798522144556046,
+      0.9414339661598206,
+      0.0001372728293063119,
+      0.0010697683319449425
+    ]
+  },
+  {
+    "filename": "paper574.jpg",
+    "relative_path": "Data\\Test\\paper\\paper574.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.975641667842865,
+    "is_correct": true,
+    "latency_ms": 99.06470001442358,
+    "probabilities": [
+      0.0011596260592341423,
+      0.005411120131611824,
+      0.007640591356903315,
+      0.975641667842865,
+      0.004994323011487722,
+      0.005152670666575432
+    ]
+  },
+  {
+    "filename": "paper575.jpg",
+    "relative_path": "Data\\Test\\paper\\paper575.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9921433925628662,
+    "is_correct": true,
+    "latency_ms": 108.82500000298023,
+    "probabilities": [
+      0.0015673123998567462,
+      0.0011517232051119208,
+      0.004799942951649427,
+      0.9921433925628662,
+      0.00024996628053486347,
+      8.769665146246552e-05
+    ]
+  },
+  {
+    "filename": "paper576.jpg",
+    "relative_path": "Data\\Test\\paper\\paper576.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.42023488879203796,
+    "is_correct": true,
+    "latency_ms": 94.34339997824281,
+    "probabilities": [
+      0.050748467445373535,
+      0.2489294409751892,
+      0.06497612595558167,
+      0.42023488879203796,
+      0.1977957934141159,
+      0.017315203323960304
+    ]
+  },
+  {
+    "filename": "paper577.jpg",
+    "relative_path": "Data\\Test\\paper\\paper577.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9995993971824646,
+    "is_correct": true,
+    "latency_ms": 105.48270001891069,
+    "probabilities": [
+      5.293081812851597e-06,
+      4.571282261167653e-05,
+      0.00029190638451837003,
+      0.9995993971824646,
+      3.6945162719348446e-05,
+      2.0782608771696687e-05
+    ]
+  },
+  {
+    "filename": "paper578.jpg",
+    "relative_path": "Data\\Test\\paper\\paper578.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 1.0,
+    "is_correct": true,
+    "latency_ms": 114.21989998780191,
+    "probabilities": [
+      6.327694516805431e-16,
+      1.644061982093801e-14,
+      5.839952166297735e-08,
+      1.0,
+      6.584879792324744e-17,
+      2.0476379448898692e-14
+    ]
+  },
+  {
+    "filename": "paper579.jpg",
+    "relative_path": "Data\\Test\\paper\\paper579.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9972934126853943,
+    "is_correct": true,
+    "latency_ms": 107.07540001021698,
+    "probabilities": [
+      0.0001032558357110247,
+      0.00048614441766403615,
+      0.0010166930733248591,
+      0.9972934126853943,
+      0.0009464907343499362,
+      0.00015396582602988929
+    ]
+  },
+  {
+    "filename": "paper580.jpg",
+    "relative_path": "Data\\Test\\paper\\paper580.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9149205088615417,
+    "is_correct": true,
+    "latency_ms": 107.5291000015568,
+    "probabilities": [
+      0.004686834756284952,
+      0.039357952773571014,
+      0.01657632179558277,
+      0.9149205088615417,
+      0.024297509342432022,
+      0.00016089652490336448
+    ]
+  },
+  {
+    "filename": "paper581.jpg",
+    "relative_path": "Data\\Test\\paper\\paper581.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9999771118164062,
+    "is_correct": true,
+    "latency_ms": 113.18290000781417,
+    "probabilities": [
+      3.71729114156949e-09,
+      5.844498573992496e-08,
+      2.27235650527291e-05,
+      0.9999771118164062,
+      3.4266982584796324e-09,
+      4.206614168111855e-09
+    ]
+  },
+  {
+    "filename": "paper582.jpg",
+    "relative_path": "Data\\Test\\paper\\paper582.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.882022500038147,
+    "is_correct": true,
+    "latency_ms": 103.20589999901131,
+    "probabilities": [
+      0.00599004328250885,
+      0.03484124317765236,
+      0.01949198916554451,
+      0.882022500038147,
+      0.03605109453201294,
+      0.021603113040328026
+    ]
+  },
+  {
+    "filename": "paper583.jpg",
+    "relative_path": "Data\\Test\\paper\\paper583.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.6431818604469299,
+    "is_correct": true,
+    "latency_ms": 121.3393000070937,
+    "probabilities": [
+      0.010140487924218178,
+      0.14697334170341492,
+      0.08855216950178146,
+      0.6431818604469299,
+      0.05356160178780556,
+      0.05759062245488167
+    ]
+  },
+  {
+    "filename": "paper584.jpg",
+    "relative_path": "Data\\Test\\paper\\paper584.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.689317524433136,
+    "is_correct": true,
+    "latency_ms": 111.98899999726564,
+    "probabilities": [
+      0.011630190536379814,
+      0.04450774937868118,
+      0.07088758051395416,
+      0.689317524433136,
+      0.1576513648033142,
+      0.02600562758743763
+    ]
+  },
+  {
+    "filename": "paper585.jpg",
+    "relative_path": "Data\\Test\\paper\\paper585.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.5679254531860352,
+    "is_correct": true,
+    "latency_ms": 111.73929998767562,
+    "probabilities": [
+      0.05337994545698166,
+      0.0002123983285855502,
+      0.37838202714920044,
+      0.5679254531860352,
+      1.396907009620918e-05,
+      8.621764573035762e-05
+    ]
+  },
+  {
+    "filename": "paper586.jpg",
+    "relative_path": "Data\\Test\\paper\\paper586.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9984865188598633,
+    "is_correct": true,
+    "latency_ms": 105.36570000112988,
+    "probabilities": [
+      9.433530863134365e-07,
+      8.248822996392846e-05,
+      0.0014187139458954334,
+      0.9984865188598633,
+      2.985083028761437e-06,
+      8.34029106044909e-06
+    ]
+  },
+  {
+    "filename": "paper587.jpg",
+    "relative_path": "Data\\Test\\paper\\paper587.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "plastic",
+    "pred_idx": 4,
+    "confidence": 0.6370956897735596,
+    "is_correct": false,
+    "latency_ms": 99.29129999363795,
+    "probabilities": [
+      0.006990199908614159,
+      0.09726416319608688,
+      0.1484917551279068,
+      0.03441967815160751,
+      0.6370956897735596,
+      0.07573848962783813
+    ]
+  },
+  {
+    "filename": "paper588.jpg",
+    "relative_path": "Data\\Test\\paper\\paper588.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.6660922169685364,
+    "is_correct": false,
+    "latency_ms": 99.11159999319352,
+    "probabilities": [
+      0.03153591603040695,
+      0.6660922169685364,
+      0.1745186150074005,
+      0.05139822140336037,
+      0.04421597346663475,
+      0.032239120453596115
+    ]
+  },
+  {
+    "filename": "paper589.jpg",
+    "relative_path": "Data\\Test\\paper\\paper589.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.5434643030166626,
+    "is_correct": true,
+    "latency_ms": 101.167799992254,
+    "probabilities": [
+      0.0352228507399559,
+      0.06287241727113724,
+      0.05036253109574318,
+      0.5434643030166626,
+      0.30097341537475586,
+      0.0071045211516320705
+    ]
+  },
+  {
+    "filename": "paper590.jpg",
+    "relative_path": "Data\\Test\\paper\\paper590.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "metal",
+    "pred_idx": 2,
+    "confidence": 0.6333847641944885,
+    "is_correct": false,
+    "latency_ms": 111.25480002374388,
+    "probabilities": [
+      0.018132638186216354,
+      0.1702052801847458,
+      0.6333847641944885,
+      0.026607267558574677,
+      0.12154713273048401,
+      0.03012290969491005
+    ]
+  },
+  {
+    "filename": "paper591.jpg",
+    "relative_path": "Data\\Test\\paper\\paper591.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.8588292598724365,
+    "is_correct": true,
+    "latency_ms": 109.76500000106171,
+    "probabilities": [
+      0.005609059240669012,
+      0.04779479652643204,
+      0.02548922225832939,
+      0.8588292598724365,
+      0.054649174213409424,
+      0.0076284767128527164
+    ]
+  },
+  {
+    "filename": "paper592.jpg",
+    "relative_path": "Data\\Test\\paper\\paper592.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9638659358024597,
+    "is_correct": true,
+    "latency_ms": 106.04260000400245,
+    "probabilities": [
+      5.648691512760706e-05,
+      0.0037505871150642633,
+      0.02977636642754078,
+      0.9638659358024597,
+      0.0005527780740521848,
+      0.0019977956544607878
+    ]
+  },
+  {
+    "filename": "paper593.jpg",
+    "relative_path": "Data\\Test\\paper\\paper593.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "metal",
+    "pred_idx": 2,
+    "confidence": 0.4809386134147644,
+    "is_correct": false,
+    "latency_ms": 132.95539998216555,
+    "probabilities": [
+      0.06342343986034393,
+      0.38227105140686035,
+      0.4809386134147644,
+      0.018367381766438484,
+      0.024715619161725044,
+      0.030283872038125992
+    ]
+  },
+  {
+    "filename": "paper594.jpg",
+    "relative_path": "Data\\Test\\paper\\paper594.jpg",
+    "true_label": "paper",
+    "true_idx": 3,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.7249212861061096,
+    "is_correct": false,
+    "latency_ms": 119.49390001245774,
+    "probabilities": [
+      0.006704363971948624,
+      0.7249212861061096,
+      0.054427534341812134,
+      0.1588108390569687,
+      0.020220980048179626,
+      0.03491505607962608
+    ]
+  },
+  {
+    "filename": "plastic425.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic425.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "plastic",
+    "pred_idx": 4,
+    "confidence": 0.8224343061447144,
+    "is_correct": true,
+    "latency_ms": 101.41549998661503,
+    "probabilities": [
+      0.029934769496321678,
+      0.07314334064722061,
+      0.03457941487431526,
+      0.03827810660004616,
+      0.8224343061447144,
+      0.0016299969283863902
+    ]
+  },
+  {
+    "filename": "plastic426.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic426.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "plastic",
+    "pred_idx": 4,
+    "confidence": 0.8105149269104004,
+    "is_correct": true,
+    "latency_ms": 100.40409999783151,
+    "probabilities": [
+      0.024719012901186943,
+      0.07868335396051407,
+      0.05523708462715149,
+      0.02910330519080162,
+      0.8105149269104004,
+      0.001742333173751831
+    ]
+  },
+  {
+    "filename": "plastic427.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic427.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "plastic",
+    "pred_idx": 4,
+    "confidence": 0.8528254628181458,
+    "is_correct": true,
+    "latency_ms": 106.76530000637285,
+    "probabilities": [
+      0.04034119471907616,
+      0.044196173548698425,
+      0.04769778624176979,
+      0.013511061668395996,
+      0.8528254628181458,
+      0.001428320538252592
+    ]
+  },
+  {
+    "filename": "plastic428.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic428.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.315032422542572,
+    "is_correct": false,
+    "latency_ms": 107.59450000477955,
+    "probabilities": [
+      0.07973913848400116,
+      0.315032422542572,
+      0.03264589607715607,
+      0.2593151330947876,
+      0.29936060309410095,
+      0.01390687096863985
+    ]
+  },
+  {
+    "filename": "plastic429.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic429.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9396964311599731,
+    "is_correct": false,
+    "latency_ms": 110.76969999703579,
+    "probabilities": [
+      0.0023871443700045347,
+      0.007071107625961304,
+      0.026624036952853203,
+      0.9396964311599731,
+      0.021093327552080154,
+      0.003127868752926588
+    ]
+  },
+  {
+    "filename": "plastic430.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic430.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "plastic",
+    "pred_idx": 4,
+    "confidence": 0.7952957153320312,
+    "is_correct": true,
+    "latency_ms": 101.13219998311251,
+    "probabilities": [
+      0.020597536116838455,
+      0.10583319514989853,
+      0.04860985279083252,
+      0.02880886383354664,
+      0.7952957153320312,
+      0.0008549589547328651
+    ]
+  },
+  {
+    "filename": "plastic431.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic431.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "plastic",
+    "pred_idx": 4,
+    "confidence": 0.8592307567596436,
+    "is_correct": true,
+    "latency_ms": 104.77790000732057,
+    "probabilities": [
+      0.021684784442186356,
+      0.09602907299995422,
+      0.012162529863417149,
+      0.010447093285620213,
+      0.8592307567596436,
+      0.0004456994356587529
+    ]
+  },
+  {
+    "filename": "plastic432.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic432.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.3218715190887451,
+    "is_correct": false,
+    "latency_ms": 98.7672999908682,
+    "probabilities": [
+      0.10227601230144501,
+      0.3218715190887451,
+      0.2541503608226776,
+      0.2760255038738251,
+      0.03703435882925987,
+      0.008642230182886124
+    ]
+  },
+  {
+    "filename": "plastic433.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic433.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "plastic",
+    "pred_idx": 4,
+    "confidence": 0.9999451637268066,
+    "is_correct": true,
+    "latency_ms": 100.52969999378547,
+    "probabilities": [
+      2.4005764771573013e-06,
+      9.164898983726744e-06,
+      2.9265793273225427e-05,
+      1.3728784324484877e-05,
+      0.9999451637268066,
+      2.471949471782864e-07
+    ]
+  },
+  {
+    "filename": "plastic434.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic434.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.5976779460906982,
+    "is_correct": false,
+    "latency_ms": 99.54150000703521,
+    "probabilities": [
+      0.03297135606408119,
+      0.05056464672088623,
+      0.01593317836523056,
+      0.5976779460906982,
+      0.3010288178920746,
+      0.0018241102807223797
+    ]
+  },
+  {
+    "filename": "plastic435.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic435.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "cardboard",
+    "pred_idx": 0,
+    "confidence": 0.3580002188682556,
+    "is_correct": false,
+    "latency_ms": 104.70860000350513,
+    "probabilities": [
+      0.3580002188682556,
+      0.2615911364555359,
+      0.04282922297716141,
+      0.01975979097187519,
+      0.1708376407623291,
+      0.14698196947574615
+    ]
+  },
+  {
+    "filename": "plastic436.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic436.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "plastic",
+    "pred_idx": 4,
+    "confidence": 0.8976475596427917,
+    "is_correct": true,
+    "latency_ms": 106.64340000948869,
+    "probabilities": [
+      0.06523848325014114,
+      0.013764939270913601,
+      0.004812109749764204,
+      0.01852240227162838,
+      0.8976475596427917,
+      1.4536245544150006e-05
+    ]
+  },
+  {
+    "filename": "plastic437.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic437.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9486149549484253,
+    "is_correct": false,
+    "latency_ms": 116.13010001019575,
+    "probabilities": [
+      0.00751111377030611,
+      0.005760824773460627,
+      0.014512174762785435,
+      0.9486149549484253,
+      0.02151445858180523,
+      0.0020863953977823257
+    ]
+  },
+  {
+    "filename": "plastic438.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic438.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.4458198547363281,
+    "is_correct": false,
+    "latency_ms": 103.40540000470355,
+    "probabilities": [
+      0.009049574844539165,
+      0.1493384689092636,
+      0.024591533467173576,
+      0.4458198547363281,
+      0.3662797212600708,
+      0.0049208225682377815
+    ]
+  },
+  {
+    "filename": "plastic439.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic439.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "plastic",
+    "pred_idx": 4,
+    "confidence": 0.9513936638832092,
+    "is_correct": true,
+    "latency_ms": 103.00159998587333,
+    "probabilities": [
+      0.010546615347266197,
+      0.011957635171711445,
+      0.01250459160655737,
+      0.012696689926087856,
+      0.9513936638832092,
+      0.0009009275818243623
+    ]
+  },
+  {
+    "filename": "plastic440.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic440.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "plastic",
+    "pred_idx": 4,
+    "confidence": 0.9847539663314819,
+    "is_correct": true,
+    "latency_ms": 100.92729999450967,
+    "probabilities": [
+      0.0007536111515946686,
+      0.007584668695926666,
+      0.00525447353720665,
+      0.001646246062591672,
+      0.9847539663314819,
+      6.972831670282176e-06
+    ]
+  },
+  {
+    "filename": "plastic441.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic441.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "plastic",
+    "pred_idx": 4,
+    "confidence": 0.9925684928894043,
+    "is_correct": true,
+    "latency_ms": 104.03889999724925,
+    "probabilities": [
+      0.00025646801805123687,
+      0.006008370779454708,
+      0.0003278052608948201,
+      0.0007855314761400223,
+      0.9925684928894043,
+      5.338855771697126e-05
+    ]
+  },
+  {
+    "filename": "plastic442.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic442.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "plastic",
+    "pred_idx": 4,
+    "confidence": 0.3156529664993286,
+    "is_correct": true,
+    "latency_ms": 99.43840000778437,
+    "probabilities": [
+      0.20547130703926086,
+      0.13740698993206024,
+      0.031141789630055428,
+      0.30557000637054443,
+      0.3156529664993286,
+      0.004756899084895849
+    ]
+  },
+  {
+    "filename": "plastic443.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic443.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "trash",
+    "pred_idx": 5,
+    "confidence": 0.9381741285324097,
+    "is_correct": false,
+    "latency_ms": 102.6154000137467,
+    "probabilities": [
+      0.00012793464702554047,
+      0.009917601943016052,
+      0.045765575021505356,
+      0.00015648207045160234,
+      0.0058583784848451614,
+      0.9381741285324097
+    ]
+  },
+  {
+    "filename": "plastic444.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic444.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.7282984256744385,
+    "is_correct": false,
+    "latency_ms": 103.95849999622442,
+    "probabilities": [
+      0.000865727721247822,
+      0.016202755272388458,
+      0.24474869668483734,
+      0.7282984256744385,
+      0.0025643547996878624,
+      0.007320084609091282
+    ]
+  },
+  {
+    "filename": "plastic445.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic445.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "plastic",
+    "pred_idx": 4,
+    "confidence": 0.9655209183692932,
+    "is_correct": true,
+    "latency_ms": 102.73270000470802,
+    "probabilities": [
+      0.0022501489147543907,
+      0.0240097064524889,
+      0.004223699681460857,
+      0.003960512112826109,
+      0.9655209183692932,
+      3.5008019040105864e-05
+    ]
+  },
+  {
+    "filename": "plastic446.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic446.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "plastic",
+    "pred_idx": 4,
+    "confidence": 0.5578497648239136,
+    "is_correct": true,
+    "latency_ms": 110.6912000104785,
+    "probabilities": [
+      0.04380645602941513,
+      0.31299614906311035,
+      0.0322616808116436,
+      0.05252222716808319,
+      0.5578497648239136,
+      0.000563700043130666
+    ]
+  },
+  {
+    "filename": "plastic447.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic447.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "plastic",
+    "pred_idx": 4,
+    "confidence": 0.8877096772193909,
+    "is_correct": true,
+    "latency_ms": 98.02730000228621,
+    "probabilities": [
+      0.013088791631162167,
+      0.05854309722781181,
+      0.02126724272966385,
+      0.017917633056640625,
+      0.8877096772193909,
+      0.0014736184384673834
+    ]
+  },
+  {
+    "filename": "plastic448.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic448.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "trash",
+    "pred_idx": 5,
+    "confidence": 0.9500340819358826,
+    "is_correct": false,
+    "latency_ms": 108.79759999806993,
+    "probabilities": [
+      0.0004788741352967918,
+      0.010519985109567642,
+      0.02756032533943653,
+      0.0034403703175485134,
+      0.007966379635035992,
+      0.9500340819358826
+    ]
+  },
+  {
+    "filename": "plastic449.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic449.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "metal",
+    "pred_idx": 2,
+    "confidence": 0.37618643045425415,
+    "is_correct": false,
+    "latency_ms": 108.71840000618249,
+    "probabilities": [
+      0.0016122038941830397,
+      0.3232806622982025,
+      0.37618643045425415,
+      0.2626754343509674,
+      0.009447931312024593,
+      0.026797348633408546
+    ]
+  },
+  {
+    "filename": "plastic450.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic450.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.5348785519599915,
+    "is_correct": false,
+    "latency_ms": 103.744199994253,
+    "probabilities": [
+      0.003975118510425091,
+      0.030736295506358147,
+      0.1394866555929184,
+      0.5348785519599915,
+      0.020528657361865044,
+      0.2703946530818939
+    ]
+  },
+  {
+    "filename": "plastic451.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic451.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.373444139957428,
+    "is_correct": false,
+    "latency_ms": 94.40849997918122,
+    "probabilities": [
+      0.0111736711114645,
+      0.3085349500179291,
+      0.028885168954730034,
+      0.373444139957428,
+      0.26270148158073425,
+      0.015260555781424046
+    ]
+  },
+  {
+    "filename": "plastic452.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic452.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "metal",
+    "pred_idx": 2,
+    "confidence": 0.9608334302902222,
+    "is_correct": false,
+    "latency_ms": 101.35310000623576,
+    "probabilities": [
+      0.0006952797411940992,
+      0.020176075398921967,
+      0.9608334302902222,
+      0.0025106885004788637,
+      0.002809738740324974,
+      0.012974763289093971
+    ]
+  },
+  {
+    "filename": "plastic453.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic453.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.989869236946106,
+    "is_correct": false,
+    "latency_ms": 97.44109999155626,
+    "probabilities": [
+      1.9119233911624178e-05,
+      0.00034856388811022043,
+      0.009418843314051628,
+      0.989869236946106,
+      3.116829611826688e-05,
+      0.00031308422330766916
+    ]
+  },
+  {
+    "filename": "plastic454.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic454.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.5464056134223938,
+    "is_correct": false,
+    "latency_ms": 115.31600001035258,
+    "probabilities": [
+      0.00024940731236711144,
+      0.5464056134223938,
+      0.04236246272921562,
+      0.37468308210372925,
+      0.027607381343841553,
+      0.008692064322531223
+    ]
+  },
+  {
+    "filename": "plastic455.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic455.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.3435070216655731,
+    "is_correct": false,
+    "latency_ms": 104.80349999852479,
+    "probabilities": [
+      0.04540955647826195,
+      0.3272429406642914,
+      0.024193352088332176,
+      0.3435070216655731,
+      0.25401484966278076,
+      0.005632181651890278
+    ]
+  },
+  {
+    "filename": "plastic456.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic456.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9892565011978149,
+    "is_correct": false,
+    "latency_ms": 103.05679999873973,
+    "probabilities": [
+      0.0001597717491677031,
+      0.0003969049721490592,
+      0.006126762367784977,
+      0.9892565011978149,
+      0.0005132858059369028,
+      0.003546826308593154
+    ]
+  },
+  {
+    "filename": "plastic457.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic457.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9462613463401794,
+    "is_correct": false,
+    "latency_ms": 101.8908999976702,
+    "probabilities": [
+      0.00020837600459344685,
+      0.015425775200128555,
+      0.0338386707007885,
+      0.9462613463401794,
+      0.0012445686152204871,
+      0.0030212642159312963
+    ]
+  },
+  {
+    "filename": "plastic458.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic458.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.387441486120224,
+    "is_correct": false,
+    "latency_ms": 104.02079997584224,
+    "probabilities": [
+      0.012862788513302803,
+      0.30970996618270874,
+      0.033196184784173965,
+      0.387441486120224,
+      0.23946450650691986,
+      0.01732506975531578
+    ]
+  },
+  {
+    "filename": "plastic459.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic459.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9996570348739624,
+    "is_correct": false,
+    "latency_ms": 102.77100000530481,
+    "probabilities": [
+      6.246371953011476e-08,
+      1.0365541129431222e-05,
+      0.000324592663673684,
+      0.9996570348739624,
+      2.158311644961941e-06,
+      5.818779300170718e-06
+    ]
+  },
+  {
+    "filename": "plastic460.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic460.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9977586269378662,
+    "is_correct": false,
+    "latency_ms": 109.68769999453798,
+    "probabilities": [
+      6.0591381043195724e-05,
+      9.247977141058072e-05,
+      0.0015383652644231915,
+      0.9977586269378662,
+      0.00018577334412839264,
+      0.00036411770270206034
+    ]
+  },
+  {
+    "filename": "plastic461.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic461.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.9823518395423889,
+    "is_correct": false,
+    "latency_ms": 109.1296000231523,
+    "probabilities": [
+      0.00010102691885549575,
+      0.0023297357838600874,
+      0.013908853754401207,
+      0.9823518395423889,
+      0.00036713003646582365,
+      0.0009413607185706496
+    ]
+  },
+  {
+    "filename": "plastic462.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic462.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.43354350328445435,
+    "is_correct": false,
+    "latency_ms": 98.71919997385703,
+    "probabilities": [
+      0.02531825378537178,
+      0.43354350328445435,
+      0.3467532992362976,
+      0.06182776764035225,
+      0.06624916940927505,
+      0.06630802899599075
+    ]
+  },
+  {
+    "filename": "plastic463.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic463.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "metal",
+    "pred_idx": 2,
+    "confidence": 0.6237595081329346,
+    "is_correct": false,
+    "latency_ms": 108.64639998180792,
+    "probabilities": [
+      0.016272688284516335,
+      0.3108850419521332,
+      0.6237595081329346,
+      0.021569062024354935,
+      0.014377923682332039,
+      0.013135726563632488
+    ]
+  },
+  {
+    "filename": "plastic464.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic464.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.875789225101471,
+    "is_correct": false,
+    "latency_ms": 104.53800001414493,
+    "probabilities": [
+      0.0003709029988385737,
+      0.04319564998149872,
+      0.06325790286064148,
+      0.875789225101471,
+      0.002212596358731389,
+      0.015173781663179398
+    ]
+  },
+  {
+    "filename": "plastic465.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic465.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "metal",
+    "pred_idx": 2,
+    "confidence": 0.7757673263549805,
+    "is_correct": false,
+    "latency_ms": 96.01219999603927,
+    "probabilities": [
+      0.004177758935838938,
+      0.1949053406715393,
+      0.7757673263549805,
+      0.001422363449819386,
+      0.013934423215687275,
+      0.009792785160243511
+    ]
+  },
+  {
+    "filename": "plastic466.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic466.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "metal",
+    "pred_idx": 2,
+    "confidence": 0.4560428857803345,
+    "is_correct": false,
+    "latency_ms": 94.81999999843538,
+    "probabilities": [
+      0.004143966361880302,
+      0.08953417837619781,
+      0.4560428857803345,
+      0.1114756241440773,
+      0.12196694314479828,
+      0.21683642268180847
+    ]
+  },
+  {
+    "filename": "plastic467.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic467.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "trash",
+    "pred_idx": 5,
+    "confidence": 0.7256624102592468,
+    "is_correct": false,
+    "latency_ms": 100.56149997399189,
+    "probabilities": [
+      0.0006405880558304489,
+      0.06997980922460556,
+      0.17532679438591003,
+      0.001144983689300716,
+      0.027245420962572098,
+      0.7256624102592468
+    ]
+  },
+  {
+    "filename": "plastic468.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic468.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "plastic",
+    "pred_idx": 4,
+    "confidence": 0.5881760716438293,
+    "is_correct": true,
+    "latency_ms": 97.89209999144077,
+    "probabilities": [
+      0.013323290273547173,
+      0.15668122470378876,
+      0.03473082557320595,
+      0.20282194018363953,
+      0.5881760716438293,
+      0.00426665972918272
+    ]
+  },
+  {
+    "filename": "plastic469.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic469.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.9710677862167358,
+    "is_correct": false,
+    "latency_ms": 99.57990000839345,
+    "probabilities": [
+      0.0009030114742927253,
+      0.9710677862167358,
+      0.0017960771219804883,
+      0.017948027700185776,
+      0.007530828472226858,
+      0.0007541504455730319
+    ]
+  },
+  {
+    "filename": "plastic470.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic470.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "plastic",
+    "pred_idx": 4,
+    "confidence": 0.69130939245224,
+    "is_correct": true,
+    "latency_ms": 95.08110000751913,
+    "probabilities": [
+      0.006541971582919359,
+      0.059518057852983475,
+      0.015298286452889442,
+      0.22332993149757385,
+      0.69130939245224,
+      0.004002316389232874
+    ]
+  },
+  {
+    "filename": "plastic471.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic471.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.858989953994751,
+    "is_correct": false,
+    "latency_ms": 94.79719999944791,
+    "probabilities": [
+      0.0027229501865804195,
+      0.022354215383529663,
+      0.03292018920183182,
+      0.858989953994751,
+      0.061643294990062714,
+      0.021369433030486107
+    ]
+  },
+  {
+    "filename": "plastic472.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic472.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.31529244780540466,
+    "is_correct": false,
+    "latency_ms": 101.76039999350905,
+    "probabilities": [
+      0.015363951213657856,
+      0.31529244780540466,
+      0.3023790419101715,
+      0.08359923958778381,
+      0.182148739695549,
+      0.10121658444404602
+    ]
+  },
+  {
+    "filename": "plastic473.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic473.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.4461801052093506,
+    "is_correct": false,
+    "latency_ms": 104.93739999947138,
+    "probabilities": [
+      0.014035884290933609,
+      0.16342751681804657,
+      0.02961685135960579,
+      0.4461801052093506,
+      0.3362976908683777,
+      0.010441955178976059
+    ]
+  },
+  {
+    "filename": "plastic474.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic474.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.5242230296134949,
+    "is_correct": false,
+    "latency_ms": 95.63840000191703,
+    "probabilities": [
+      0.033854976296424866,
+      0.5242230296134949,
+      0.030387304723262787,
+      0.1060476005077362,
+      0.3020896017551422,
+      0.0033975448459386826
+    ]
+  },
+  {
+    "filename": "plastic475.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic475.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.3593575954437256,
+    "is_correct": false,
+    "latency_ms": 102.3501000017859,
+    "probabilities": [
+      0.02745836228132248,
+      0.24836932122707367,
+      0.04676923528313637,
+      0.3593575954437256,
+      0.3130912184715271,
+      0.004954321775585413
+    ]
+  },
+  {
+    "filename": "plastic476.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic476.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.5951494574546814,
+    "is_correct": false,
+    "latency_ms": 96.40939999371767,
+    "probabilities": [
+      0.07119189202785492,
+      0.5951494574546814,
+      0.07810631394386292,
+      0.05697135254740715,
+      0.10411486029624939,
+      0.09446610510349274
+    ]
+  },
+  {
+    "filename": "plastic477.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic477.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.5862979888916016,
+    "is_correct": false,
+    "latency_ms": 99.66710000298917,
+    "probabilities": [
+      0.010722125880420208,
+      0.010315041057765484,
+      0.2387167513370514,
+      0.5862979888916016,
+      0.03343471884727478,
+      0.12051338702440262
+    ]
+  },
+  {
+    "filename": "plastic478.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic478.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "metal",
+    "pred_idx": 2,
+    "confidence": 0.8898600339889526,
+    "is_correct": false,
+    "latency_ms": 106.31140001351014,
+    "probabilities": [
+      0.008401274681091309,
+      0.030084948986768723,
+      0.8898600339889526,
+      0.02525406889617443,
+      0.040655046701431274,
+      0.005744693335145712
+    ]
+  },
+  {
+    "filename": "plastic479.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic479.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.3789677023887634,
+    "is_correct": false,
+    "latency_ms": 105.62799999024719,
+    "probabilities": [
+      0.02934912033379078,
+      0.21458588540554047,
+      0.06560064852237701,
+      0.3789677023887634,
+      0.2125629484653473,
+      0.09893371164798737
+    ]
+  },
+  {
+    "filename": "plastic480.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic480.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.3615695536136627,
+    "is_correct": false,
+    "latency_ms": 112.67669999506325,
+    "probabilities": [
+      0.03766297176480293,
+      0.3615695536136627,
+      0.07637692987918854,
+      0.23574621975421906,
+      0.23602528870105743,
+      0.052619099617004395
+    ]
+  },
+  {
+    "filename": "plastic481.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic481.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.2979908585548401,
+    "is_correct": false,
+    "latency_ms": 102.35880000982434,
+    "probabilities": [
+      0.049710627645254135,
+      0.2979908585548401,
+      0.13497106730937958,
+      0.10382293909788132,
+      0.23822246491909027,
+      0.1752820909023285
+    ]
+  },
+  {
+    "filename": "plastic482.jpg",
+    "relative_path": "Data\\Test\\plastic\\plastic482.jpg",
+    "true_label": "plastic",
+    "true_idx": 4,
+    "pred_label": "plastic",
+    "pred_idx": 4,
+    "confidence": 0.3304014801979065,
+    "is_correct": true,
+    "latency_ms": 110.18730001524091,
+    "probabilities": [
+      0.07078233361244202,
+      0.25127169489860535,
+      0.10962311178445816,
+      0.12111285328865051,
+      0.3304014801979065,
+      0.11680850386619568
+    ]
+  },
+  {
+    "filename": "trash129.jpg",
+    "relative_path": "Data\\Test\\trash\\trash129.jpg",
+    "true_label": "trash",
+    "true_idx": 5,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.3302057981491089,
+    "is_correct": false,
+    "latency_ms": 109.98779998044483,
+    "probabilities": [
+      0.03652580454945564,
+      0.3302057981491089,
+      0.206300750374794,
+      0.018086524680256844,
+      0.09237047284841537,
+      0.3165106773376465
+    ]
+  },
+  {
+    "filename": "trash130.jpg",
+    "relative_path": "Data\\Test\\trash\\trash130.jpg",
+    "true_label": "trash",
+    "true_idx": 5,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.413737416267395,
+    "is_correct": false,
+    "latency_ms": 111.0562999965623,
+    "probabilities": [
+      0.006895698606967926,
+      0.1846977174282074,
+      0.05151724815368652,
+      0.413737416267395,
+      0.18114154040813446,
+      0.16201035678386688
+    ]
+  },
+  {
+    "filename": "trash131.jpg",
+    "relative_path": "Data\\Test\\trash\\trash131.jpg",
+    "true_label": "trash",
+    "true_idx": 5,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.6869938373565674,
+    "is_correct": false,
+    "latency_ms": 106.83889998472296,
+    "probabilities": [
+      0.011711969040334225,
+      0.06244372949004173,
+      0.02096559852361679,
+      0.6869938373565674,
+      0.18230779469013214,
+      0.03557717800140381
+    ]
+  },
+  {
+    "filename": "trash132.jpg",
+    "relative_path": "Data\\Test\\trash\\trash132.jpg",
+    "true_label": "trash",
+    "true_idx": 5,
+    "pred_label": "plastic",
+    "pred_idx": 4,
+    "confidence": 0.9231400489807129,
+    "is_correct": false,
+    "latency_ms": 100.51880002720281,
+    "probabilities": [
+      0.0015569409588351846,
+      0.009387140162289143,
+      0.003236524760723114,
+      0.058891892433166504,
+      0.9231400489807129,
+      0.003787438850849867
+    ]
+  },
+  {
+    "filename": "trash133.jpg",
+    "relative_path": "Data\\Test\\trash\\trash133.jpg",
+    "true_label": "trash",
+    "true_idx": 5,
+    "pred_label": "plastic",
+    "pred_idx": 4,
+    "confidence": 0.5586605668067932,
+    "is_correct": false,
+    "latency_ms": 94.89929999108426,
+    "probabilities": [
+      0.021254612132906914,
+      0.15186578035354614,
+      0.025949697941541672,
+      0.19032105803489685,
+      0.5586605668067932,
+      0.05194825679063797
+    ]
+  },
+  {
+    "filename": "trash134.jpg",
+    "relative_path": "Data\\Test\\trash\\trash134.jpg",
+    "true_label": "trash",
+    "true_idx": 5,
+    "pred_label": "paper",
+    "pred_idx": 3,
+    "confidence": 0.38338375091552734,
+    "is_correct": false,
+    "latency_ms": 107.17730000033043,
+    "probabilities": [
+      0.02344958297908306,
+      0.1162034198641777,
+      0.09003347158432007,
+      0.38338375091552734,
+      0.07216069847345352,
+      0.3147691488265991
+    ]
+  },
+  {
+    "filename": "trash135.jpg",
+    "relative_path": "Data\\Test\\trash\\trash135.jpg",
+    "true_label": "trash",
+    "true_idx": 5,
+    "pred_label": "cardboard",
+    "pred_idx": 0,
+    "confidence": 0.6313457489013672,
+    "is_correct": false,
+    "latency_ms": 95.28129998943768,
+    "probabilities": [
+      0.6313457489013672,
+      0.11413662880659103,
+      0.10085509717464447,
+      0.08510110527276993,
+      0.05034864321351051,
+      0.0182128194719553
+    ]
+  },
+  {
+    "filename": "trash136.jpg",
+    "relative_path": "Data\\Test\\trash\\trash136.jpg",
+    "true_label": "trash",
+    "true_idx": 5,
+    "pred_label": "cardboard",
+    "pred_idx": 0,
+    "confidence": 0.4360445737838745,
+    "is_correct": false,
+    "latency_ms": 101.17010000976734,
+    "probabilities": [
+      0.4360445737838745,
+      0.13501223921775818,
+      0.11406725645065308,
+      0.15967895090579987,
+      0.11089438945055008,
+      0.04430267587304115
+    ]
+  },
+  {
+    "filename": "trash137.jpg",
+    "relative_path": "Data\\Test\\trash\\trash137.jpg",
+    "true_label": "trash",
+    "true_idx": 5,
+    "pred_label": "glass",
+    "pred_idx": 1,
+    "confidence": 0.3327746093273163,
+    "is_correct": false,
+    "latency_ms": 111.92459997255355,
+    "probabilities": [
+      0.062538743019104,
+      0.3327746093273163,
+      0.21144162118434906,
+      0.034367237240076065,
+      0.07689695060253143,
+      0.28198081254959106
+    ]
+  }
+]

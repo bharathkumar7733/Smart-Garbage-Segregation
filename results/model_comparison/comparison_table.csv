@@ -1,0 +1,10 @@
+Metric,Baseline Custom CNN,MobileNetV2 Transfer Learning,Delta (Absolute)
+Accuracy,53.35%,76.09%,+22.74%
+Macro Precision,46.07%,70.33%,+24.26%
+Macro Recall,43.92%,75.46%,+31.54%
+Macro F1-Score,44.16%,69.78%,+25.62%
+Weighted F1-Score,52.25%,76.80%,+24.54%
+Mean CPU Latency,101.12 ms,113.68 ms,+12.56 ms
+Median CPU Latency,100.18 ms,113.04 ms,+12.86 ms
+Model File Size,32.60 MB,22.62 MB,-9.99 MB
+Parameter Count,2,843,910,2,422,726,-421,184

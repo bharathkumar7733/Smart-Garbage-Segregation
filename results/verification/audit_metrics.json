@@ -1,0 +1,295 @@
+{
+  "audit_timestamp": "2026-10-12T12:50:24Z",
+  "environment": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python_version": "3.12.4 (tags/v3.12.4:8e8a4ba, Jun  6 2024, 19:30:16) [MSC v.1940 64 bit (AMD64)]",
+    "tensorflow_version": "2.21.0",
+    "keras_version": "3.15.1",
+    "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "cpu_count": 12
+  },
+  "checkpoints": {
+    "baseline_cnn": {
+      "file": "weights/modelnew.h5",
+      "sha256": "2b15bc27c370c2a6c38a8c69b60a22eea4d8a86b3b2df28f797db9a3e64ffcae",
+      "size_mb": 32.6,
+      "parameters": 2843910
+    },
+    "mobilenetv2": {
+      "file": "models/mobilenetv2_best.keras",
+      "sha256": "46d4a056d90c31b038424b3d414f66328f96d760dec7ee8b064012e407e63a3f",
+      "size_mb": 22.62,
+      "parameters": 2422726
+    }
+  },
+  "labels": [
+    "cardboard",
+    "glass",
+    "metal",
+    "paper",
+    "plastic",
+    "trash"
+  ],
+  "results": {
+    "baseline_cnn": {
+      "model_name": "Baseline Custom CNN",
+      "sample_count": 343,
+      "accuracy": 0.5335,
+      "macro_precision": 0.4607,
+      "macro_recall": 0.4392,
+      "macro_f1": 0.4416,
+      "weighted_precision": 0.5338,
+      "weighted_recall": 0.5335,
+      "weighted_f1": 0.5225,
+      "confusion_matrix": [
+        [
+          37,
+          2,
+          0,
+          3,
+          8,
+          1
+        ],
+        [
+          2,
+          36,
+          16,
+          17,
+          10,
+          4
+        ],
+        [
+          1,
+          13,
+          18,
+          14,
+          0,
+          4
+        ],
+        [
+          1,
+          7,
+          4,
+          75,
+          2,
+          1
+        ],
+        [
+          1,
+          10,
+          6,
+          21,
+          17,
+          3
+        ],
+        [
+          2,
+          2,
+          0,
+          3,
+          2,
+          0
+        ]
+      ],
+      "per_class": {
+        "cardboard": {
+          "TP": 37,
+          "FP": 7,
+          "FN": 14,
+          "TN": 285,
+          "precision": 0.8409,
+          "recall": 0.7255,
+          "f1_score": 0.7789,
+          "support": 51
+        },
+        "glass": {
+          "TP": 36,
+          "FP": 34,
+          "FN": 49,
+          "TN": 224,
+          "precision": 0.5143,
+          "recall": 0.4235,
+          "f1_score": 0.4645,
+          "support": 85
+        },
+        "metal": {
+          "TP": 18,
+          "FP": 26,
+          "FN": 32,
+          "TN": 267,
+          "precision": 0.4091,
+          "recall": 0.36,
+          "f1_score": 0.383,
+          "support": 50
+        },
+        "paper": {
+          "TP": 75,
+          "FP": 58,
+          "FN": 15,
+          "TN": 195,
+          "precision": 0.5639,
+          "recall": 0.8333,
+          "f1_score": 0.6726,
+          "support": 90
+        },
+        "plastic": {
+          "TP": 17,
+          "FP": 22,
+          "FN": 41,
+          "TN": 263,
+          "precision": 0.4359,
+          "recall": 0.2931,
+          "f1_score": 0.3505,
+          "support": 58
+        },
+        "trash": {
+          "TP": 0,
+          "FP": 13,
+          "FN": 9,
+          "TN": 321,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "support": 9
+        }
+      },
+      "latency": {
+        "mean_ms": 103.61,
+        "median_ms": 102.03,
+        "p95_ms": 115.53,
+        "min_ms": 93.14,
+        "max_ms": 170.32
+      }
+    },
+    "mobilenetv2": {
+      "model_name": "MobileNetV2 Transfer Learning",
+      "sample_count": 343,
+      "accuracy": 0.7609,
+      "macro_precision": 0.7033,
+      "macro_recall": 0.7546,
+      "macro_f1": 0.6978,
+      "weighted_precision": 0.8041,
+      "weighted_recall": 0.7609,
+      "weighted_f1": 0.768,
+      "confusion_matrix": [
+        [
+          49,
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          62,
+          14,
+          0,
+          8,
+          1
+        ],
+        [
+          0,
+          1,
+          47,
+          0,
+          2,
+          0
+        ],
+        [
+          4,
+          0,
+          3,
+          72,
+          1,
+          10
+        ],
+        [
+          0,
+          7,
+          9,
+          5,
+          25,
+          12
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1,
+          6
+        ]
+      ],
+      "per_class": {
+        "cardboard": {
+          "TP": 49,
+          "FP": 5,
+          "FN": 2,
+          "TN": 287,
+          "precision": 0.9074,
+          "recall": 0.9608,
+          "f1_score": 0.9333,
+          "support": 51
+        },
+        "glass": {
+          "TP": 62,
+          "FP": 8,
+          "FN": 23,
+          "TN": 250,
+          "precision": 0.8857,
+          "recall": 0.7294,
+          "f1_score": 0.8,
+          "support": 85
+        },
+        "metal": {
+          "TP": 47,
+          "FP": 26,
+          "FN": 3,
+          "TN": 267,
+          "precision": 0.6438,
+          "recall": 0.94,
+          "f1_score": 0.7642,
+          "support": 50
+        },
+        "paper": {
+          "TP": 72,
+          "FP": 8,
+          "FN": 18,
+          "TN": 245,
+          "precision": 0.9,
+          "recall": 0.8,
+          "f1_score": 0.8471,
+          "support": 90
+        },
+        "plastic": {
+          "TP": 25,
+          "FP": 12,
+          "FN": 33,
+          "TN": 273,
+          "precision": 0.6757,
+          "recall": 0.431,
+          "f1_score": 0.5263,
+          "support": 58
+        },
+        "trash": {
+          "TP": 6,
+          "FP": 23,
+          "FN": 3,
+          "TN": 311,
+          "precision": 0.2069,
+          "recall": 0.6667,
+          "f1_score": 0.3158,
+          "support": 9
+        }
+      },
+      "latency": {
+        "mean_ms": 115.49,
+        "median_ms": 114.86,
+        "p95_ms": 125.47,
+        "min_ms": 106.25,
+        "max_ms": 144.76
+      }
+    }
+  }
+}

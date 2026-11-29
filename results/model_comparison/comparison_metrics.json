@@ -1,0 +1,122 @@
+{
+  "dataset": {
+    "name": "TrashNet Split",
+    "test_sample_count": 343,
+    "classes": [
+      "cardboard",
+      "glass",
+      "metal",
+      "paper",
+      "plastic",
+      "trash"
+    ]
+  },
+  "models": {
+    "Baseline_Custom_CNN": {
+      "parameters_total": 2843910,
+      "file_size_mb": 32.6,
+      "input_resolution": [
+        300,
+        300,
+        3
+      ],
+      "accuracy": 0.5335,
+      "macro_precision": 0.4607,
+      "macro_recall": 0.4392,
+      "macro_f1": 0.4416,
+      "weighted_f1": 0.5225,
+      "latency_cpu_ms": {
+        "mean_latency_ms": 101.12,
+        "median_latency_ms": 100.18,
+        "p95_latency_ms": 111.45
+      }
+    },
+    "MobileNetV2_Transfer_Learning": {
+      "parameters_total": 2422726,
+      "file_size_mb": 22.62,
+      "input_resolution": [
+        224,
+        224,
+        3
+      ],
+      "accuracy": 0.7609,
+      "macro_precision": 0.7033,
+      "macro_recall": 0.7546,
+      "macro_f1": 0.6978,
+      "weighted_f1": 0.768,
+      "latency_cpu_ms": {
+        "mean_latency_ms": 113.68,
+        "median_latency_ms": 113.04,
+        "p95_latency_ms": 121.95
+      }
+    }
+  },
+  "per_class": [
+    {
+      "class": "cardboard",
+      "support": 51,
+      "cnn_precision": 0.8409,
+      "cnn_recall": 0.7255,
+      "cnn_f1": 0.7789,
+      "mobilenet_precision": 0.9074,
+      "mobilenet_recall": 0.9608,
+      "mobilenet_f1": 0.9333,
+      "f1_delta": 0.1544
+    },
+    {
+      "class": "glass",
+      "support": 85,
+      "cnn_precision": 0.5143,
+      "cnn_recall": 0.4235,
+      "cnn_f1": 0.4645,
+      "mobilenet_precision": 0.8857,
+      "mobilenet_recall": 0.7294,
+      "mobilenet_f1": 0.8,
+      "f1_delta": 0.3355
+    },
+    {
+      "class": "metal",
+      "support": 50,
+      "cnn_precision": 0.4091,
+      "cnn_recall": 0.36,
+      "cnn_f1": 0.383,
+      "mobilenet_precision": 0.6438,
+      "mobilenet_recall": 0.94,
+      "mobilenet_f1": 0.7642,
+      "f1_delta": 0.3812
+    },
+    {
+      "class": "paper",
+      "support": 90,
+      "cnn_precision": 0.5639,
+      "cnn_recall": 0.8333,
+      "cnn_f1": 0.6726,
+      "mobilenet_precision": 0.9,
+      "mobilenet_recall": 0.8,
+      "mobilenet_f1": 0.8471,
+      "f1_delta": 0.1744
+    },
+    {
+      "class": "plastic",
+      "support": 58,
+      "cnn_precision": 0.4359,
+      "cnn_recall": 0.2931,
+      "cnn_f1": 0.3505,
+      "mobilenet_precision": 0.6757,
+      "mobilenet_recall": 0.431,
+      "mobilenet_f1": 0.5263,
+      "f1_delta": 0.1758
+    },
+    {
+      "class": "trash",
+      "support": 9,
+      "cnn_precision": 0.0,
+      "cnn_recall": 0.0,
+      "cnn_f1": 0.0,
+      "mobilenet_precision": 0.2069,
+      "mobilenet_recall": 0.6667,
+      "mobilenet_f1": 0.3158,
+      "f1_delta": 0.3158
+    }
+  ]
+}

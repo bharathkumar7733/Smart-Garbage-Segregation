@@ -1,0 +1,65 @@
+{
+  "model_name": "Baseline Custom CNN",
+  "weights_file": "weights/modelnew.h5",
+  "model_file_size_bytes": 34186712,
+  "model_file_size_mb": 32.6,
+  "total_parameters": 2843910,
+  "input_shape": [
+    300,
+    300,
+    3
+  ],
+  "test_samples_count": 343,
+  "accuracy": 0.5335,
+  "macro_precision": 0.4607,
+  "macro_recall": 0.4392,
+  "macro_f1": 0.4416,
+  "weighted_precision": 0.5338,
+  "weighted_recall": 0.5335,
+  "weighted_f1": 0.5225,
+  "per_class": {
+    "cardboard": {
+      "precision": 0.8409090909090909,
+      "recall": 0.7254901960784313,
+      "f1_score": 0.7789473684210526,
+      "support": 51
+    },
+    "glass": {
+      "precision": 0.5142857142857142,
+      "recall": 0.4235294117647059,
+      "f1_score": 0.4645161290322581,
+      "support": 85
+    },
+    "metal": {
+      "precision": 0.4090909090909091,
+      "recall": 0.36,
+      "f1_score": 0.3829787234042553,
+      "support": 50
+    },
+    "paper": {
+      "precision": 0.5639097744360902,
+      "recall": 0.8333333333333334,
+      "f1_score": 0.672645739910314,
+      "support": 90
+    },
+    "plastic": {
+      "precision": 0.4358974358974359,
+      "recall": 0.29310344827586204,
+      "f1_score": 0.35051546391752575,
+      "support": 58
+    },
+    "trash": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support": 9
+    }
+  },
+  "latency_ms": {
+    "mean": 107.83,
+    "median": 106.22,
+    "p95": 122.3,
+    "min": 94.34,
+    "max": 237.75
+  }
+}
