@@ -1,0 +1,418 @@
+{
+  "started_at": "2026-11-30T16:51:37+05:30",
+  "completed_at": "2026-11-30T17:26:57+05:30",
+  "duration_seconds": {
+    "stage1": 730.67,
+    "stage2": 1389.59,
+    "total": 2120.25
+  },
+  "checkpoint": {
+    "path": "models\\mobilenetv2_trashnet_v2.keras",
+    "sha256": "180c433b1a24c0b68a675931b088381888ad7b5449edba3b559b11ef6f8cd4ba",
+    "size_mb": 22.62,
+    "total_parameters": 2422726
+  },
+  "stage1": {
+    "accuracy": [
+      0.5538373589515686,
+      0.7296677827835083,
+      0.7760595679283142,
+      0.7909507155418396,
+      0.8293241858482361,
+      0.8241695165634155,
+      0.8367697596549988,
+      0.8585337996482849,
+      0.8717067837715149,
+      0.8757159113883972,
+      0.8751431703567505,
+      0.8837342262268066
+    ],
+    "loss": [
+      1.1981799602508545,
+      0.7238518595695496,
+      0.5923351645469666,
+      0.5601074695587158,
+      0.46410486102104187,
+      0.4530070424079895,
+      0.4314720928668976,
+      0.3780597746372223,
+      0.34743043780326843,
+      0.3318272531032562,
+      0.32086998224258423,
+      0.30620434880256653
+    ],
+    "val_accuracy": [
+      0.7414187788963318,
+      0.7734553813934326,
+      0.8077803254127502,
+      0.7734553813934326,
+      0.8054919838905334,
+      0.7871853709220886,
+      0.7894737124443054,
+      0.8283752799034119,
+      0.823798656463623,
+      0.8375285863876343,
+      0.8398169279098511,
+      0.8375285863876343
+    ],
+    "val_loss": [
+      0.6841028928756714,
+      0.5806041359901428,
+      0.5449895858764648,
+      0.5740326046943665,
+      0.51225745677948,
+      0.5598995089530945,
+      0.5779169797897339,
+      0.47796982526779175,
+      0.503231942653656,
+      0.5108606815338135,
+      0.5099512934684753,
+      0.4994742274284363
+    ],
+    "learning_rate": [
+      0.0010000000474974513,
+      0.0010000000474974513,
+      0.0010000000474974513,
+      0.0010000000474974513,
+      0.0010000000474974513,
+      0.0010000000474974513,
+      0.0010000000474974513,
+      0.0005000000237487257,
+      0.0005000000237487257,
+      0.0005000000237487257,
+      0.0002500000118743628,
+      0.0002500000118743628
+    ]
+  },
+  "stage2": {
+    "accuracy": [
+      0.8717067837715149,
+      0.876288652420044,
+      0.8785796165466309,
+      0.8917526006698608,
+      0.8997709155082703,
+      0.8963344693183899,
+      0.8860251903533936,
+      0.894043505191803
+    ],
+    "loss": [
+      0.3417525291442871,
+      0.3271721303462982,
+      0.314138263463974,
+      0.2919771075248718,
+      0.2567201554775238,
+      0.25520846247673035,
+      0.26901867985725403,
+      0.25815126299858093
+    ],
+    "val_accuracy": [
+      0.8421052694320679,
+      0.8352402448654175,
+      0.8352402448654175,
+      0.8489702343940735,
+      0.8512585759162903,
+      0.8489702343940735,
+      0.8558352589607239,
+      0.8558352589607239
+    ],
+    "val_loss": [
+      0.47036564350128174,
+      0.4993816912174225,
+      0.4794114828109741,
+      0.4661405682563782,
+      0.45786216855049133,
+      0.4626905024051666,
+      0.47655007243156433,
+      0.46713656187057495
+    ],
+    "learning_rate": [
+      9.999999747378752e-06,
+      9.999999747378752e-06,
+      9.999999747378752e-06,
+      4.999999873689376e-06,
+      4.999999873689376e-06,
+      4.999999873689376e-06,
+      4.999999873689376e-06,
+      2.499999936844688e-06
+    ]
+  },
+  "validation": {
+    "accuracy": 0.851258581235698,
+    "metrics": {
+      "accuracy": 0.851258581235698,
+      "macro_precision": 0.8482010907832417,
+      "macro_recall": 0.856103376515485,
+      "macro_f1": 0.8505985533614311,
+      "weighted_f1": 0.8527308793057661,
+      "per_class": [
+        {
+          "class": "cardboard",
+          "precision": 0.9402985074626866,
+          "recall": 0.9,
+          "f1": 0.9197080291970803,
+          "support": 70
+        },
+        {
+          "class": "glass",
+          "precision": 0.7473684210526316,
+          "recall": 0.8554216867469879,
+          "f1": 0.797752808988764,
+          "support": 83
+        },
+        {
+          "class": "metal",
+          "precision": 0.821917808219178,
+          "recall": 0.8333333333333334,
+          "f1": 0.8275862068965517,
+          "support": 72
+        },
+        {
+          "class": "paper",
+          "precision": 0.945054945054945,
+          "recall": 0.8514851485148515,
+          "f1": 0.8958333333333334,
+          "support": 101
+        },
+        {
+          "class": "plastic",
+          "precision": 0.8414634146341463,
+          "recall": 0.8117647058823529,
+          "f1": 0.8263473053892215,
+          "support": 85
+        },
+        {
+          "class": "trash",
+          "precision": 0.7931034482758621,
+          "recall": 0.8846153846153846,
+          "f1": 0.8363636363636363,
+          "support": 26
+        }
+      ],
+      "confusion_matrix": [
+        [
+          63,
+          1,
+          1,
+          4,
+          0,
+          1
+        ],
+        [
+          0,
+          71,
+          3,
+          0,
+          9,
+          0
+        ],
+        [
+          0,
+          9,
+          60,
+          0,
+          3,
+          0
+        ],
+        [
+          4,
+          2,
+          6,
+          86,
+          1,
+          2
+        ],
+        [
+          0,
+          11,
+          2,
+          0,
+          69,
+          3
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0,
+          23
+        ]
+      ]
+    },
+    "thresholds": [
+      {
+        "threshold": 0.5,
+        "coverage": 0.9633867276887872,
+        "accepted_accuracy": 0.8717339667458432,
+        "flagged_accuracy": 0.3125
+      },
+      {
+        "threshold": 0.55,
+        "coverage": 0.9427917620137299,
+        "accepted_accuracy": 0.8810679611650486,
+        "flagged_accuracy": 0.36
+      },
+      {
+        "threshold": 0.6,
+        "coverage": 0.8993135011441648,
+        "accepted_accuracy": 0.8854961832061069,
+        "flagged_accuracy": 0.5454545454545454
+      },
+      {
+        "threshold": 0.65,
+        "coverage": 0.8718535469107551,
+        "accepted_accuracy": 0.8923884514435696,
+        "flagged_accuracy": 0.5714285714285714
+      },
+      {
+        "threshold": 0.7,
+        "coverage": 0.8215102974828375,
+        "accepted_accuracy": 0.9052924791086351,
+        "flagged_accuracy": 0.6025641025641025
+      },
+      {
+        "threshold": 0.75,
+        "coverage": 0.7848970251716247,
+        "accepted_accuracy": 0.9125364431486881,
+        "flagged_accuracy": 0.6276595744680851
+      },
+      {
+        "threshold": 0.8,
+        "coverage": 0.7276887871853547,
+        "accepted_accuracy": 0.9276729559748428,
+        "flagged_accuracy": 0.6470588235294118
+      },
+      {
+        "threshold": 0.85,
+        "coverage": 0.6910755148741419,
+        "accepted_accuracy": 0.9337748344370861,
+        "flagged_accuracy": 0.6666666666666666
+      },
+      {
+        "threshold": 0.9,
+        "coverage": 0.5995423340961098,
+        "accepted_accuracy": 0.9389312977099237,
+        "flagged_accuracy": 0.72
+      }
+    ],
+    "selected_threshold": {
+      "threshold": 0.5,
+      "coverage": 0.9633867276887872,
+      "accepted_accuracy": 0.8717339667458432,
+      "flagged_accuracy": 0.3125,
+      "selection_rule": "lowest threshold with val accepted_accuracy >= 85% and coverage >= 50%"
+    }
+  },
+  "split_report": {
+    "curation_manifest": "C:\\smart-waste-segregation\\Smart-Garbage-Segregation\\Data\\curation_manifest.json",
+    "curated_exclusions": [
+      {
+        "pair_id": "pair_2",
+        "relative_path": "Data/Train/glass/glass176.jpg",
+        "original_label": "glass",
+        "reason": "Exact MD5 duplicate of plastic152.jpg mislabeled under glass."
+      },
+      {
+        "pair_id": "pair_1",
+        "relative_path": "Data/Train/metal/metal91.jpg",
+        "original_label": "metal",
+        "reason": "Exact MD5 duplicate of glass115.jpg mislabeled under metal."
+      },
+      {
+        "pair_id": "pair_3",
+        "relative_path": "Data/Train/plastic/plastic332.jpg",
+        "original_label": "plastic",
+        "reason": "Exact MD5 duplicate of glass389.jpg mislabeled under plastic."
+      }
+    ],
+    "curated_retained": [
+      {
+        "pair_id": "pair_1",
+        "relative_path": "Data/Train/glass/glass115.jpg",
+        "label": "glass"
+      },
+      {
+        "pair_id": "pair_3",
+        "relative_path": "Data/Train/glass/glass389.jpg",
+        "label": "glass"
+      },
+      {
+        "pair_id": "pair_2",
+        "relative_path": "Data/Train/plastic/plastic152.jpg",
+        "label": "plastic"
+      }
+    ],
+    "excluded_cross_class_conflicts": [],
+    "excluded_file_count": 3,
+    "trashnet_near_duplicate_groups": 13,
+    "realwaste_train_count": 0,
+    "realwaste_val_count": 0,
+    "train_count": 1746,
+    "val_count": 437,
+    "per_class_counts": {
+      "cardboard": {
+        "train": 282,
+        "val": 70
+      },
+      "glass": {
+        "train": 332,
+        "val": 83
+      },
+      "metal": {
+        "train": 287,
+        "val": 72
+      },
+      "paper": {
+        "train": 403,
+        "val": 101
+      },
+      "plastic": {
+        "train": 340,
+        "val": 85
+      },
+      "trash": {
+        "train": 102,
+        "val": 26
+      }
+    },
+    "path_overlap_count": 0,
+    "md5_overlap_count": 0
+  },
+  "config": {
+    "data": "trashnet",
+    "seed": 42,
+    "optimizer": "Adam",
+    "stage1_learning_rate": 0.001,
+    "stage2_learning_rate": 1e-05,
+    "stage1_max_epochs": 12,
+    "stage1_epochs_run": 12,
+    "stage2_max_epochs": 8,
+    "stage2_epochs_run": 8,
+    "fine_tune_at_layer": 124,
+    "total_backbone_layers": 154,
+    "batchnorm_frozen_in_stage2": true,
+    "image_size": [
+      224,
+      224
+    ],
+    "batch_size": 32,
+    "labels": [
+      "cardboard",
+      "glass",
+      "metal",
+      "paper",
+      "plastic",
+      "trash"
+    ],
+    "train_images": 1746,
+    "validation_images": 437,
+    "class_weights": {
+      "0": 1.0319148936170213,
+      "1": 0.8765060240963856,
+      "2": 1.0139372822299653,
+      "3": 0.7220843672456576,
+      "4": 0.8558823529411764,
+      "5": 2.8529411764705883
+    }
+  }
+}

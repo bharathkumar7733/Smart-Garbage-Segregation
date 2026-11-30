@@ -1,0 +1,5 @@
+# Training, evaluation and tests
+-r Deployment/requirements.txt
+scikit-learn
+matplotlib
+pytest

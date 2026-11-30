@@ -1,8 +1,7 @@
 import os
-import sys
 from pathlib import Path
 import numpy as np
-from PIL import Image
+from PIL import Image, ImageOps
 
 # Enable OneDNN optimizations
 os.environ['TF_ENABLE_ONEDNN_OPTS'] = '1'
@@ -15,6 +14,7 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 LABELS_PATH = REPO_ROOT / "Labels.txt"
 TRAIN_DATA_PATH = REPO_ROOT / "Data" / "Train"
 DEFAULT_WEIGHTS_PATH = REPO_ROOT / "weights" / "modelnew.h5"
+
 
 def gen_labels():
     """
@@ -29,7 +29,7 @@ def gen_labels():
 
     if TRAIN_DATA_PATH.exists():
         from tensorflow.keras.preprocessing.image import ImageDataGenerator
-        train_gen = ImageDataGenerator(rescale=1/255)
+        train_gen = ImageDataGenerator(rescale=1 / 255)
         flow = train_gen.flow_from_directory(
             str(TRAIN_DATA_PATH),
             target_size=(300, 300),
@@ -38,29 +38,29 @@ def gen_labels():
         )
         return {v: k for k, v in flow.class_indices.items()}
 
-    # Default fallback matching the canonical 6 categories
     return {0: "cardboard", 1: "glass", 2: "metal", 3: "paper", 4: "plastic", 5: "trash"}
+
 
 def preprocess(image: Image.Image) -> np.ndarray:
     """
     Preprocesses PIL image to normalized (300, 300, 3) float32 numpy array.
-    Compatible with Pillow >= 10.0 (uses LANCZOS resampling).
-    Ensures RGB channels (converts RGBA/grayscale).
+    Applies EXIF orientation transpose, RGB conversion, and LANCZOS resampling.
     """
+    image = ImageOps.exif_transpose(image)
     if image.mode != "RGB":
         image = image.convert("RGB")
-    
+
     resample_filter = getattr(Image, "Resampling", Image).LANCZOS
     resized = image.resize((300, 300), resample=resample_filter)
     arr = np.array(resized, dtype=np.float32) / 255.0
     return arr
+
 
 def model_arc() -> Sequential:
     """
     Builds the original baseline Sequential CNN architecture.
     """
     model = Sequential([
-        # Convolution blocks
         Conv2D(32, kernel_size=(3, 3), padding='same', input_shape=(300, 300, 3), activation='relu'),
         MaxPooling2D(pool_size=2),
 
@@ -70,7 +70,6 @@ def model_arc() -> Sequential:
         Conv2D(32, kernel_size=(3, 3), padding='same', activation='relu'),
         MaxPooling2D(pool_size=2),
 
-        # Classification layers
         Flatten(),
         Dense(64, activation='relu'),
         Dropout(0.2),
@@ -82,6 +81,7 @@ def model_arc() -> Sequential:
     model.compile(optimizer='adam', loss='sparse_categorical_crossentropy', metrics=['accuracy'])
     return model
 
+
 def load_baseline_model(weights_path=None) -> Sequential:
     """
     Instantiates baseline CNN and loads pre-trained weights.
@@ -89,8 +89,7 @@ def load_baseline_model(weights_path=None) -> Sequential:
     target_weights = Path(weights_path) if weights_path else DEFAULT_WEIGHTS_PATH
     if not target_weights.exists():
         raise FileNotFoundError(f"Weights file not found at: {target_weights}")
-    
+
     model = model_arc()
     model.load_weights(str(target_weights))
     return model
-
