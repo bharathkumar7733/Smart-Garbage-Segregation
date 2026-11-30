@@ -1,0 +1,538 @@
+file,true,predicted,confidence
+Data\RealWaste\test\cardboard\Cardboard_108.jpg,cardboard,cardboard,0.864694
+Data\RealWaste\test\cardboard\Cardboard_117.jpg,cardboard,glass,0.612444
+Data\RealWaste\test\cardboard\Cardboard_122.jpg,cardboard,paper,0.993438
+Data\RealWaste\test\cardboard\Cardboard_127.jpg,cardboard,metal,0.931650
+Data\RealWaste\test\cardboard\Cardboard_13.jpg,cardboard,plastic,0.601465
+Data\RealWaste\test\cardboard\Cardboard_133.jpg,cardboard,glass,0.448165
+Data\RealWaste\test\cardboard\Cardboard_144.jpg,cardboard,cardboard,0.467010
+Data\RealWaste\test\cardboard\Cardboard_147.jpg,cardboard,metal,0.925804
+Data\RealWaste\test\cardboard\Cardboard_159.jpg,cardboard,glass,0.459612
+Data\RealWaste\test\cardboard\Cardboard_160.jpg,cardboard,plastic,0.358396
+Data\RealWaste\test\cardboard\Cardboard_161.jpg,cardboard,glass,0.544153
+Data\RealWaste\test\cardboard\Cardboard_164.jpg,cardboard,glass,0.749246
+Data\RealWaste\test\cardboard\Cardboard_166.jpg,cardboard,paper,0.550214
+Data\RealWaste\test\cardboard\Cardboard_176.jpg,cardboard,plastic,0.844814
+Data\RealWaste\test\cardboard\Cardboard_179.jpg,cardboard,metal,0.683350
+Data\RealWaste\test\cardboard\Cardboard_184.jpg,cardboard,cardboard,0.515931
+Data\RealWaste\test\cardboard\Cardboard_186.jpg,cardboard,metal,0.610343
+Data\RealWaste\test\cardboard\Cardboard_207.jpg,cardboard,metal,0.878466
+Data\RealWaste\test\cardboard\Cardboard_213.jpg,cardboard,paper,0.954804
+Data\RealWaste\test\cardboard\Cardboard_216.jpg,cardboard,metal,0.986145
+Data\RealWaste\test\cardboard\Cardboard_219.jpg,cardboard,cardboard,0.708213
+Data\RealWaste\test\cardboard\Cardboard_224.jpg,cardboard,paper,0.856660
+Data\RealWaste\test\cardboard\Cardboard_228.jpg,cardboard,paper,0.995236
+Data\RealWaste\test\cardboard\Cardboard_23.jpg,cardboard,glass,0.503784
+Data\RealWaste\test\cardboard\Cardboard_24.jpg,cardboard,plastic,0.999834
+Data\RealWaste\test\cardboard\Cardboard_251.jpg,cardboard,paper,0.995973
+Data\RealWaste\test\cardboard\Cardboard_26.jpg,cardboard,paper,0.932427
+Data\RealWaste\test\cardboard\Cardboard_260.jpg,cardboard,paper,0.858027
+Data\RealWaste\test\cardboard\Cardboard_261.jpg,cardboard,paper,0.780539
+Data\RealWaste\test\cardboard\Cardboard_263.jpg,cardboard,paper,0.648834
+Data\RealWaste\test\cardboard\Cardboard_269.jpg,cardboard,metal,0.838768
+Data\RealWaste\test\cardboard\Cardboard_272.jpg,cardboard,metal,0.818837
+Data\RealWaste\test\cardboard\Cardboard_279.jpg,cardboard,glass,0.414475
+Data\RealWaste\test\cardboard\Cardboard_280.jpg,cardboard,paper,0.999692
+Data\RealWaste\test\cardboard\Cardboard_282.jpg,cardboard,cardboard,0.274241
+Data\RealWaste\test\cardboard\Cardboard_296.jpg,cardboard,metal,0.896057
+Data\RealWaste\test\cardboard\Cardboard_299.jpg,cardboard,metal,0.995178
+Data\RealWaste\test\cardboard\Cardboard_301.jpg,cardboard,plastic,0.478858
+Data\RealWaste\test\cardboard\Cardboard_304.jpg,cardboard,cardboard,0.919758
+Data\RealWaste\test\cardboard\Cardboard_313.jpg,cardboard,glass,0.543539
+Data\RealWaste\test\cardboard\Cardboard_315.jpg,cardboard,plastic,0.774215
+Data\RealWaste\test\cardboard\Cardboard_316.jpg,cardboard,metal,0.638070
+Data\RealWaste\test\cardboard\Cardboard_325.jpg,cardboard,metal,0.575236
+Data\RealWaste\test\cardboard\Cardboard_328.jpg,cardboard,metal,0.530621
+Data\RealWaste\test\cardboard\Cardboard_339.jpg,cardboard,metal,0.866792
+Data\RealWaste\test\cardboard\Cardboard_340.jpg,cardboard,paper,0.696219
+Data\RealWaste\test\cardboard\Cardboard_349.jpg,cardboard,metal,0.944302
+Data\RealWaste\test\cardboard\Cardboard_361.jpg,cardboard,metal,0.976433
+Data\RealWaste\test\cardboard\Cardboard_363.jpg,cardboard,paper,0.997043
+Data\RealWaste\test\cardboard\Cardboard_379.jpg,cardboard,cardboard,0.525213
+Data\RealWaste\test\cardboard\Cardboard_388.jpg,cardboard,paper,0.928808
+Data\RealWaste\test\cardboard\Cardboard_39.jpg,cardboard,plastic,0.781225
+Data\RealWaste\test\cardboard\Cardboard_401.jpg,cardboard,paper,0.864504
+Data\RealWaste\test\cardboard\Cardboard_417.jpg,cardboard,plastic,0.813177
+Data\RealWaste\test\cardboard\Cardboard_419.jpg,cardboard,plastic,0.921165
+Data\RealWaste\test\cardboard\Cardboard_424.jpg,cardboard,glass,0.738036
+Data\RealWaste\test\cardboard\Cardboard_425.jpg,cardboard,metal,0.846555
+Data\RealWaste\test\cardboard\Cardboard_43.jpg,cardboard,cardboard,0.414475
+Data\RealWaste\test\cardboard\Cardboard_452.jpg,cardboard,cardboard,0.585887
+Data\RealWaste\test\cardboard\Cardboard_461.jpg,cardboard,metal,0.780154
+Data\RealWaste\test\cardboard\Cardboard_47.jpg,cardboard,cardboard,0.688871
+Data\RealWaste\test\cardboard\Cardboard_5.jpg,cardboard,paper,0.982667
+Data\RealWaste\test\cardboard\Cardboard_54.jpg,cardboard,paper,0.997171
+Data\RealWaste\test\cardboard\Cardboard_59.jpg,cardboard,plastic,0.809276
+Data\RealWaste\test\cardboard\Cardboard_69.jpg,cardboard,plastic,0.913726
+Data\RealWaste\test\cardboard\Cardboard_71.jpg,cardboard,paper,0.406067
+Data\RealWaste\test\cardboard\Cardboard_8.jpg,cardboard,glass,0.646970
+Data\RealWaste\test\cardboard\Cardboard_81.jpg,cardboard,glass,0.982748
+Data\RealWaste\test\cardboard\Cardboard_87.jpg,cardboard,metal,0.570546
+Data\RealWaste\test\glass\Glass_1.jpg,glass,paper,0.866224
+Data\RealWaste\test\glass\Glass_108.jpg,glass,metal,0.851067
+Data\RealWaste\test\glass\Glass_120.jpg,glass,plastic,0.550926
+Data\RealWaste\test\glass\Glass_14.jpg,glass,plastic,0.820863
+Data\RealWaste\test\glass\Glass_16.jpg,glass,plastic,0.544789
+Data\RealWaste\test\glass\Glass_163.jpg,glass,plastic,0.758716
+Data\RealWaste\test\glass\Glass_179.jpg,glass,plastic,0.656088
+Data\RealWaste\test\glass\Glass_184.jpg,glass,plastic,0.947410
+Data\RealWaste\test\glass\Glass_191.jpg,glass,plastic,0.822845
+Data\RealWaste\test\glass\Glass_203.jpg,glass,plastic,0.649315
+Data\RealWaste\test\glass\Glass_207.jpg,glass,plastic,0.521311
+Data\RealWaste\test\glass\Glass_212.jpg,glass,plastic,0.567727
+Data\RealWaste\test\glass\Glass_214.jpg,glass,plastic,0.620346
+Data\RealWaste\test\glass\Glass_215.jpg,glass,plastic,0.467507
+Data\RealWaste\test\glass\Glass_217.jpg,glass,plastic,0.709256
+Data\RealWaste\test\glass\Glass_220.jpg,glass,plastic,0.771617
+Data\RealWaste\test\glass\Glass_233.jpg,glass,glass,0.553191
+Data\RealWaste\test\glass\Glass_234.jpg,glass,plastic,0.462609
+Data\RealWaste\test\glass\Glass_243.jpg,glass,plastic,0.592737
+Data\RealWaste\test\glass\Glass_245.jpg,glass,plastic,0.510135
+Data\RealWaste\test\glass\Glass_247.jpg,glass,glass,0.377856
+Data\RealWaste\test\glass\Glass_249.jpg,glass,glass,0.470868
+Data\RealWaste\test\glass\Glass_250.jpg,glass,glass,0.552698
+Data\RealWaste\test\glass\Glass_275.jpg,glass,glass,0.610839
+Data\RealWaste\test\glass\Glass_29.jpg,glass,plastic,0.572191
+Data\RealWaste\test\glass\Glass_290.jpg,glass,plastic,0.814890
+Data\RealWaste\test\glass\Glass_299.jpg,glass,plastic,0.445985
+Data\RealWaste\test\glass\Glass_302.jpg,glass,plastic,0.610240
+Data\RealWaste\test\glass\Glass_305.jpg,glass,plastic,0.625518
+Data\RealWaste\test\glass\Glass_311.jpg,glass,plastic,0.620524
+Data\RealWaste\test\glass\Glass_315.jpg,glass,plastic,0.504028
+Data\RealWaste\test\glass\Glass_319.jpg,glass,plastic,0.840278
+Data\RealWaste\test\glass\Glass_321.jpg,glass,plastic,0.684718
+Data\RealWaste\test\glass\Glass_326.jpg,glass,plastic,0.904167
+Data\RealWaste\test\glass\Glass_33.jpg,glass,glass,0.552554
+Data\RealWaste\test\glass\Glass_335.jpg,glass,metal,0.285512
+Data\RealWaste\test\glass\Glass_34.jpg,glass,plastic,0.880235
+Data\RealWaste\test\glass\Glass_342.jpg,glass,plastic,0.778599
+Data\RealWaste\test\glass\Glass_345.jpg,glass,plastic,0.580033
+Data\RealWaste\test\glass\Glass_347.jpg,glass,glass,0.376173
+Data\RealWaste\test\glass\Glass_35.jpg,glass,glass,0.484849
+Data\RealWaste\test\glass\Glass_354.jpg,glass,metal,0.523039
+Data\RealWaste\test\glass\Glass_364.jpg,glass,plastic,0.995493
+Data\RealWaste\test\glass\Glass_378.jpg,glass,glass,0.471145
+Data\RealWaste\test\glass\Glass_384.jpg,glass,metal,0.893085
+Data\RealWaste\test\glass\Glass_385.jpg,glass,paper,0.811542
+Data\RealWaste\test\glass\Glass_387.jpg,glass,paper,0.793537
+Data\RealWaste\test\glass\Glass_394.jpg,glass,plastic,0.597780
+Data\RealWaste\test\glass\Glass_397.jpg,glass,glass,0.465311
+Data\RealWaste\test\glass\Glass_400.jpg,glass,glass,0.442216
+Data\RealWaste\test\glass\Glass_402.jpg,glass,metal,0.693224
+Data\RealWaste\test\glass\Glass_403.jpg,glass,metal,0.384849
+Data\RealWaste\test\glass\Glass_405.jpg,glass,paper,0.960519
+Data\RealWaste\test\glass\Glass_414.jpg,glass,glass,0.972688
+Data\RealWaste\test\glass\Glass_417.jpg,glass,metal,0.573294
+Data\RealWaste\test\glass\Glass_419.jpg,glass,glass,0.420652
+Data\RealWaste\test\glass\Glass_5.jpg,glass,plastic,0.298535
+Data\RealWaste\test\glass\Glass_50.jpg,glass,plastic,0.788867
+Data\RealWaste\test\glass\Glass_6.jpg,glass,metal,0.970767
+Data\RealWaste\test\glass\Glass_8.jpg,glass,metal,0.971151
+Data\RealWaste\test\glass\Glass_81.jpg,glass,glass,0.469133
+Data\RealWaste\test\glass\Glass_85.jpg,glass,metal,0.447317
+Data\RealWaste\test\glass\Glass_94.jpg,glass,paper,0.480402
+Data\RealWaste\test\metal\Metal_11.jpg,metal,metal,0.636577
+Data\RealWaste\test\metal\Metal_121.jpg,metal,metal,0.981091
+Data\RealWaste\test\metal\Metal_128.jpg,metal,paper,0.626144
+Data\RealWaste\test\metal\Metal_131.jpg,metal,metal,0.787289
+Data\RealWaste\test\metal\Metal_141.jpg,metal,plastic,0.383453
+Data\RealWaste\test\metal\Metal_147.jpg,metal,paper,0.781529
+Data\RealWaste\test\metal\Metal_151.jpg,metal,glass,0.475535
+Data\RealWaste\test\metal\Metal_158.jpg,metal,plastic,0.842247
+Data\RealWaste\test\metal\Metal_161.jpg,metal,metal,0.792738
+Data\RealWaste\test\metal\Metal_164.jpg,metal,paper,0.998542
+Data\RealWaste\test\metal\Metal_176.jpg,metal,metal,0.999992
+Data\RealWaste\test\metal\Metal_178.jpg,metal,paper,0.845897
+Data\RealWaste\test\metal\Metal_180.jpg,metal,glass,0.886565
+Data\RealWaste\test\metal\Metal_182.jpg,metal,metal,0.809908
+Data\RealWaste\test\metal\Metal_183.jpg,metal,paper,0.802374
+Data\RealWaste\test\metal\Metal_190.jpg,metal,paper,0.812848
+Data\RealWaste\test\metal\Metal_193.jpg,metal,glass,0.318774
+Data\RealWaste\test\metal\Metal_2.jpg,metal,trash,0.280051
+Data\RealWaste\test\metal\Metal_223.jpg,metal,glass,0.524392
+Data\RealWaste\test\metal\Metal_227.jpg,metal,glass,0.562508
+Data\RealWaste\test\metal\Metal_243.jpg,metal,plastic,0.953636
+Data\RealWaste\test\metal\Metal_248.jpg,metal,plastic,0.440459
+Data\RealWaste\test\metal\Metal_255.jpg,metal,plastic,0.998187
+Data\RealWaste\test\metal\Metal_268.jpg,metal,metal,0.714502
+Data\RealWaste\test\metal\Metal_272.jpg,metal,metal,0.962470
+Data\RealWaste\test\metal\Metal_286.jpg,metal,metal,0.673474
+Data\RealWaste\test\metal\Metal_287.jpg,metal,metal,0.349795
+Data\RealWaste\test\metal\Metal_288.jpg,metal,metal,0.932668
+Data\RealWaste\test\metal\Metal_290.jpg,metal,metal,0.317645
+Data\RealWaste\test\metal\Metal_293.jpg,metal,plastic,0.395926
+Data\RealWaste\test\metal\Metal_299.jpg,metal,glass,0.606372
+Data\RealWaste\test\metal\Metal_300.jpg,metal,metal,0.925690
+Data\RealWaste\test\metal\Metal_310.jpg,metal,metal,0.916064
+Data\RealWaste\test\metal\Metal_318.jpg,metal,metal,0.883983
+Data\RealWaste\test\metal\Metal_319.jpg,metal,metal,0.945953
+Data\RealWaste\test\metal\Metal_378.jpg,metal,metal,0.319977
+Data\RealWaste\test\metal\Metal_389.jpg,metal,paper,0.999999
+Data\RealWaste\test\metal\Metal_395.jpg,metal,plastic,0.445054
+Data\RealWaste\test\metal\Metal_396.jpg,metal,paper,0.991367
+Data\RealWaste\test\metal\Metal_398.jpg,metal,metal,0.526842
+Data\RealWaste\test\metal\Metal_4.jpg,metal,paper,0.622408
+Data\RealWaste\test\metal\Metal_404.jpg,metal,metal,0.947901
+Data\RealWaste\test\metal\Metal_405.jpg,metal,trash,0.588747
+Data\RealWaste\test\metal\Metal_414.jpg,metal,plastic,0.356173
+Data\RealWaste\test\metal\Metal_421.jpg,metal,metal,0.994993
+Data\RealWaste\test\metal\Metal_425.jpg,metal,paper,0.961513
+Data\RealWaste\test\metal\Metal_428.jpg,metal,paper,0.743781
+Data\RealWaste\test\metal\Metal_443.jpg,metal,paper,0.691499
+Data\RealWaste\test\metal\Metal_444.jpg,metal,trash,0.612953
+Data\RealWaste\test\metal\Metal_447.jpg,metal,metal,0.626536
+Data\RealWaste\test\metal\Metal_450.jpg,metal,metal,0.451520
+Data\RealWaste\test\metal\Metal_459.jpg,metal,paper,0.988624
+Data\RealWaste\test\metal\Metal_46.jpg,metal,metal,0.999821
+Data\RealWaste\test\metal\Metal_462.jpg,metal,glass,0.271202
+Data\RealWaste\test\metal\Metal_475.jpg,metal,paper,0.838205
+Data\RealWaste\test\metal\Metal_479.jpg,metal,paper,0.945873
+Data\RealWaste\test\metal\Metal_486.jpg,metal,metal,0.635503
+Data\RealWaste\test\metal\Metal_487.jpg,metal,paper,0.971603
+Data\RealWaste\test\metal\Metal_49.jpg,metal,paper,0.950216
+Data\RealWaste\test\metal\Metal_492.jpg,metal,metal,0.523733
+Data\RealWaste\test\metal\Metal_505.jpg,metal,trash,0.743062
+Data\RealWaste\test\metal\Metal_519.jpg,metal,metal,0.587073
+Data\RealWaste\test\metal\Metal_520.jpg,metal,metal,0.521271
+Data\RealWaste\test\metal\Metal_522.jpg,metal,paper,0.576511
+Data\RealWaste\test\metal\Metal_523.jpg,metal,metal,0.882836
+Data\RealWaste\test\metal\Metal_524.jpg,metal,paper,0.635747
+Data\RealWaste\test\metal\Metal_527.jpg,metal,metal,0.780754
+Data\RealWaste\test\metal\Metal_529.jpg,metal,metal,0.411285
+Data\RealWaste\test\metal\Metal_53.jpg,metal,glass,0.953738
+Data\RealWaste\test\metal\Metal_540.jpg,metal,metal,0.999946
+Data\RealWaste\test\metal\Metal_547.jpg,metal,plastic,0.399047
+Data\RealWaste\test\metal\Metal_549.jpg,metal,metal,0.596015
+Data\RealWaste\test\metal\Metal_550.jpg,metal,metal,0.712522
+Data\RealWaste\test\metal\Metal_551.jpg,metal,metal,0.944027
+Data\RealWaste\test\metal\Metal_561.jpg,metal,metal,0.804678
+Data\RealWaste\test\metal\Metal_575.jpg,metal,paper,0.465772
+Data\RealWaste\test\metal\Metal_582.jpg,metal,metal,0.614109
+Data\RealWaste\test\metal\Metal_584.jpg,metal,metal,0.809185
+Data\RealWaste\test\metal\Metal_59.jpg,metal,glass,0.772564
+Data\RealWaste\test\metal\Metal_597.jpg,metal,metal,0.510572
+Data\RealWaste\test\metal\Metal_60.jpg,metal,plastic,0.469738
+Data\RealWaste\test\metal\Metal_601.jpg,metal,metal,0.993342
+Data\RealWaste\test\metal\Metal_602.jpg,metal,plastic,0.417208
+Data\RealWaste\test\metal\Metal_615.jpg,metal,plastic,0.957037
+Data\RealWaste\test\metal\Metal_617.jpg,metal,metal,0.352810
+Data\RealWaste\test\metal\Metal_618.jpg,metal,paper,0.999784
+Data\RealWaste\test\metal\Metal_620.jpg,metal,metal,0.461090
+Data\RealWaste\test\metal\Metal_627.jpg,metal,metal,0.746032
+Data\RealWaste\test\metal\Metal_631.jpg,metal,trash,0.610374
+Data\RealWaste\test\metal\Metal_635.jpg,metal,paper,0.663458
+Data\RealWaste\test\metal\Metal_638.jpg,metal,metal,0.663578
+Data\RealWaste\test\metal\Metal_64.jpg,metal,paper,0.956199
+Data\RealWaste\test\metal\Metal_640.jpg,metal,trash,0.800312
+Data\RealWaste\test\metal\Metal_654.jpg,metal,glass,0.422124
+Data\RealWaste\test\metal\Metal_660.jpg,metal,metal,0.899839
+Data\RealWaste\test\metal\Metal_666.jpg,metal,plastic,0.747907
+Data\RealWaste\test\metal\Metal_667.jpg,metal,metal,0.971987
+Data\RealWaste\test\metal\Metal_670.jpg,metal,glass,0.966374
+Data\RealWaste\test\metal\Metal_676.jpg,metal,plastic,0.550113
+Data\RealWaste\test\metal\Metal_683.jpg,metal,plastic,0.990062
+Data\RealWaste\test\metal\Metal_688.jpg,metal,paper,0.872639
+Data\RealWaste\test\metal\Metal_694.jpg,metal,trash,0.697458
+Data\RealWaste\test\metal\Metal_698.jpg,metal,plastic,0.563965
+Data\RealWaste\test\metal\Metal_72.jpg,metal,metal,0.609747
+Data\RealWaste\test\metal\Metal_725.jpg,metal,metal,0.971941
+Data\RealWaste\test\metal\Metal_743.jpg,metal,paper,0.834648
+Data\RealWaste\test\metal\Metal_75.jpg,metal,cardboard,0.606467
+Data\RealWaste\test\metal\Metal_751.jpg,metal,plastic,0.991955
+Data\RealWaste\test\metal\Metal_756.jpg,metal,metal,0.904716
+Data\RealWaste\test\metal\Metal_757.jpg,metal,glass,0.521990
+Data\RealWaste\test\metal\Metal_76.jpg,metal,glass,0.779429
+Data\RealWaste\test\metal\Metal_772.jpg,metal,glass,0.692898
+Data\RealWaste\test\metal\Metal_774.jpg,metal,metal,0.754165
+Data\RealWaste\test\metal\Metal_785.jpg,metal,metal,0.373460
+Data\RealWaste\test\metal\Metal_8.jpg,metal,glass,0.494805
+Data\RealWaste\test\metal\Metal_84.jpg,metal,metal,0.747378
+Data\RealWaste\test\metal\Metal_86.jpg,metal,paper,0.914428
+Data\RealWaste\test\metal\Metal_88.jpg,metal,paper,0.784183
+Data\RealWaste\test\paper\Paper_100.jpg,paper,glass,0.615314
+Data\RealWaste\test\paper\Paper_105.jpg,paper,plastic,0.995988
+Data\RealWaste\test\paper\Paper_118.jpg,paper,paper,0.992393
+Data\RealWaste\test\paper\Paper_124.jpg,paper,paper,0.993601
+Data\RealWaste\test\paper\Paper_130.jpg,paper,plastic,0.833237
+Data\RealWaste\test\paper\Paper_141.jpg,paper,metal,0.889199
+Data\RealWaste\test\paper\Paper_147.jpg,paper,metal,0.849977
+Data\RealWaste\test\paper\Paper_149.jpg,paper,metal,0.416026
+Data\RealWaste\test\paper\Paper_150.jpg,paper,metal,0.435594
+Data\RealWaste\test\paper\Paper_152.jpg,paper,metal,0.964814
+Data\RealWaste\test\paper\Paper_156.jpg,paper,plastic,0.430249
+Data\RealWaste\test\paper\Paper_157.jpg,paper,paper,0.971021
+Data\RealWaste\test\paper\Paper_172.jpg,paper,metal,0.856411
+Data\RealWaste\test\paper\Paper_173.jpg,paper,metal,0.904555
+Data\RealWaste\test\paper\Paper_184.jpg,paper,metal,0.985129
+Data\RealWaste\test\paper\Paper_187.jpg,paper,metal,0.886114
+Data\RealWaste\test\paper\Paper_189.jpg,paper,paper,0.996838
+Data\RealWaste\test\paper\Paper_190.jpg,paper,metal,0.478998
+Data\RealWaste\test\paper\Paper_2.jpg,paper,metal,0.863383
+Data\RealWaste\test\paper\Paper_201.jpg,paper,paper,0.995637
+Data\RealWaste\test\paper\Paper_207.jpg,paper,paper,0.999992
+Data\RealWaste\test\paper\Paper_222.jpg,paper,metal,0.854229
+Data\RealWaste\test\paper\Paper_225.jpg,paper,trash,0.451988
+Data\RealWaste\test\paper\Paper_249.jpg,paper,glass,0.895006
+Data\RealWaste\test\paper\Paper_252.jpg,paper,metal,0.716227
+Data\RealWaste\test\paper\Paper_261.jpg,paper,trash,0.692574
+Data\RealWaste\test\paper\Paper_262.jpg,paper,trash,0.675456
+Data\RealWaste\test\paper\Paper_264.jpg,paper,metal,0.692387
+Data\RealWaste\test\paper\Paper_265.jpg,paper,paper,0.418081
+Data\RealWaste\test\paper\Paper_280.jpg,paper,paper,0.716715
+Data\RealWaste\test\paper\Paper_281.jpg,paper,paper,0.996375
+Data\RealWaste\test\paper\Paper_282.jpg,paper,paper,0.999239
+Data\RealWaste\test\paper\Paper_285.jpg,paper,trash,0.636415
+Data\RealWaste\test\paper\Paper_30.jpg,paper,plastic,0.915931
+Data\RealWaste\test\paper\Paper_301.jpg,paper,metal,0.880883
+Data\RealWaste\test\paper\Paper_302.jpg,paper,paper,0.939088
+Data\RealWaste\test\paper\Paper_303.jpg,paper,paper,0.832781
+Data\RealWaste\test\paper\Paper_31.jpg,paper,paper,0.999800
+Data\RealWaste\test\paper\Paper_310.jpg,paper,glass,0.399633
+Data\RealWaste\test\paper\Paper_317.jpg,paper,trash,0.327821
+Data\RealWaste\test\paper\Paper_318.jpg,paper,trash,0.494525
+Data\RealWaste\test\paper\Paper_319.jpg,paper,metal,0.987558
+Data\RealWaste\test\paper\Paper_327.jpg,paper,metal,0.589086
+Data\RealWaste\test\paper\Paper_345.jpg,paper,paper,0.838431
+Data\RealWaste\test\paper\Paper_348.jpg,paper,metal,0.332521
+Data\RealWaste\test\paper\Paper_350.jpg,paper,paper,0.659787
+Data\RealWaste\test\paper\Paper_384.jpg,paper,paper,0.729076
+Data\RealWaste\test\paper\Paper_392.jpg,paper,paper,0.954791
+Data\RealWaste\test\paper\Paper_393.jpg,paper,paper,0.656130
+Data\RealWaste\test\paper\Paper_394.jpg,paper,cardboard,0.702665
+Data\RealWaste\test\paper\Paper_401.jpg,paper,paper,0.988411
+Data\RealWaste\test\paper\Paper_418.jpg,paper,metal,0.989287
+Data\RealWaste\test\paper\Paper_425.jpg,paper,plastic,0.580154
+Data\RealWaste\test\paper\Paper_426.jpg,paper,plastic,0.931968
+Data\RealWaste\test\paper\Paper_444.jpg,paper,metal,0.686782
+Data\RealWaste\test\paper\Paper_447.jpg,paper,metal,0.486717
+Data\RealWaste\test\paper\Paper_476.jpg,paper,metal,0.986497
+Data\RealWaste\test\paper\Paper_481.jpg,paper,paper,0.983850
+Data\RealWaste\test\paper\Paper_487.jpg,paper,plastic,0.998663
+Data\RealWaste\test\paper\Paper_488.jpg,paper,metal,0.923002
+Data\RealWaste\test\paper\Paper_496.jpg,paper,glass,0.535809
+Data\RealWaste\test\paper\Paper_497.jpg,paper,glass,0.945127
+Data\RealWaste\test\paper\Paper_499.jpg,paper,trash,0.428173
+Data\RealWaste\test\paper\Paper_5.jpg,paper,paper,0.299817
+Data\RealWaste\test\paper\Paper_57.jpg,paper,paper,0.821035
+Data\RealWaste\test\paper\Paper_62.jpg,paper,glass,0.347293
+Data\RealWaste\test\paper\Paper_68.jpg,paper,plastic,0.991432
+Data\RealWaste\test\paper\Paper_71.jpg,paper,paper,0.985067
+Data\RealWaste\test\paper\Paper_73.jpg,paper,glass,0.530993
+Data\RealWaste\test\paper\Paper_81.jpg,paper,paper,0.988807
+Data\RealWaste\test\paper\Paper_89.jpg,paper,paper,0.900768
+Data\RealWaste\test\paper\Paper_93.jpg,paper,paper,0.854229
+Data\RealWaste\test\paper\Paper_96.jpg,paper,metal,0.781272
+Data\RealWaste\test\paper\Paper_97.jpg,paper,plastic,0.956314
+Data\RealWaste\test\paper\Paper_98.jpg,paper,paper,0.716295
+Data\RealWaste\test\plastic\Plastic_1.jpg,plastic,plastic,0.904430
+Data\RealWaste\test\plastic\Plastic_105.jpg,plastic,paper,0.928793
+Data\RealWaste\test\plastic\Plastic_106.jpg,plastic,paper,0.898502
+Data\RealWaste\test\plastic\Plastic_109.jpg,plastic,glass,0.807521
+Data\RealWaste\test\plastic\Plastic_121.jpg,plastic,glass,0.877126
+Data\RealWaste\test\plastic\Plastic_138.jpg,plastic,paper,0.345478
+Data\RealWaste\test\plastic\Plastic_142.jpg,plastic,plastic,0.347052
+Data\RealWaste\test\plastic\Plastic_144.jpg,plastic,metal,0.436712
+Data\RealWaste\test\plastic\Plastic_147.jpg,plastic,glass,0.363348
+Data\RealWaste\test\plastic\Plastic_154.jpg,plastic,paper,0.633360
+Data\RealWaste\test\plastic\Plastic_156.jpg,plastic,paper,0.989797
+Data\RealWaste\test\plastic\Plastic_166.jpg,plastic,glass,0.807319
+Data\RealWaste\test\plastic\Plastic_171.jpg,plastic,paper,0.756172
+Data\RealWaste\test\plastic\Plastic_172.jpg,plastic,paper,0.520213
+Data\RealWaste\test\plastic\Plastic_179.jpg,plastic,plastic,0.440457
+Data\RealWaste\test\plastic\Plastic_187.jpg,plastic,paper,0.381045
+Data\RealWaste\test\plastic\Plastic_188.jpg,plastic,metal,0.593897
+Data\RealWaste\test\plastic\Plastic_19.jpg,plastic,plastic,0.981142
+Data\RealWaste\test\plastic\Plastic_213.jpg,plastic,metal,0.395901
+Data\RealWaste\test\plastic\Plastic_215.jpg,plastic,paper,0.965186
+Data\RealWaste\test\plastic\Plastic_216.jpg,plastic,plastic,0.395425
+Data\RealWaste\test\plastic\Plastic_22.jpg,plastic,glass,0.358462
+Data\RealWaste\test\plastic\Plastic_225.jpg,plastic,glass,0.367986
+Data\RealWaste\test\plastic\Plastic_227.jpg,plastic,paper,0.635426
+Data\RealWaste\test\plastic\Plastic_229.jpg,plastic,plastic,0.661326
+Data\RealWaste\test\plastic\Plastic_233.jpg,plastic,paper,0.549418
+Data\RealWaste\test\plastic\Plastic_245.jpg,plastic,paper,0.861459
+Data\RealWaste\test\plastic\Plastic_248.jpg,plastic,trash,0.679261
+Data\RealWaste\test\plastic\Plastic_249.jpg,plastic,paper,0.988376
+Data\RealWaste\test\plastic\Plastic_275.jpg,plastic,paper,0.998245
+Data\RealWaste\test\plastic\Plastic_276.jpg,plastic,metal,0.964005
+Data\RealWaste\test\plastic\Plastic_279.jpg,plastic,plastic,0.680802
+Data\RealWaste\test\plastic\Plastic_286.jpg,plastic,plastic,0.338937
+Data\RealWaste\test\plastic\Plastic_294.jpg,plastic,cardboard,0.628165
+Data\RealWaste\test\plastic\Plastic_303.jpg,plastic,plastic,0.535895
+Data\RealWaste\test\plastic\Plastic_306.jpg,plastic,plastic,0.726921
+Data\RealWaste\test\plastic\Plastic_308.jpg,plastic,plastic,0.771136
+Data\RealWaste\test\plastic\Plastic_311.jpg,plastic,metal,0.342931
+Data\RealWaste\test\plastic\Plastic_337.jpg,plastic,plastic,0.881336
+Data\RealWaste\test\plastic\Plastic_338.jpg,plastic,glass,0.718400
+Data\RealWaste\test\plastic\Plastic_344.jpg,plastic,metal,0.632010
+Data\RealWaste\test\plastic\Plastic_348.jpg,plastic,metal,0.632987
+Data\RealWaste\test\plastic\Plastic_350.jpg,plastic,metal,0.925353
+Data\RealWaste\test\plastic\Plastic_355.jpg,plastic,plastic,0.366854
+Data\RealWaste\test\plastic\Plastic_368.jpg,plastic,plastic,0.768336
+Data\RealWaste\test\plastic\Plastic_369.jpg,plastic,plastic,0.791620
+Data\RealWaste\test\plastic\Plastic_372.jpg,plastic,plastic,0.450670
+Data\RealWaste\test\plastic\Plastic_375.jpg,plastic,plastic,0.532747
+Data\RealWaste\test\plastic\Plastic_380.jpg,plastic,plastic,0.824723
+Data\RealWaste\test\plastic\Plastic_385.jpg,plastic,metal,0.742598
+Data\RealWaste\test\plastic\Plastic_388.jpg,plastic,glass,0.492697
+Data\RealWaste\test\plastic\Plastic_391.jpg,plastic,plastic,0.521992
+Data\RealWaste\test\plastic\Plastic_4.jpg,plastic,metal,0.708153
+Data\RealWaste\test\plastic\Plastic_411.jpg,plastic,plastic,0.327713
+Data\RealWaste\test\plastic\Plastic_416.jpg,plastic,plastic,0.961836
+Data\RealWaste\test\plastic\Plastic_42.jpg,plastic,plastic,0.964988
+Data\RealWaste\test\plastic\Plastic_423.jpg,plastic,plastic,0.656791
+Data\RealWaste\test\plastic\Plastic_424.jpg,plastic,paper,0.571289
+Data\RealWaste\test\plastic\Plastic_434.jpg,plastic,glass,0.573950
+Data\RealWaste\test\plastic\Plastic_440.jpg,plastic,paper,0.427359
+Data\RealWaste\test\plastic\Plastic_451.jpg,plastic,metal,0.287265
+Data\RealWaste\test\plastic\Plastic_470.jpg,plastic,paper,0.531467
+Data\RealWaste\test\plastic\Plastic_475.jpg,plastic,paper,0.858321
+Data\RealWaste\test\plastic\Plastic_477.jpg,plastic,paper,0.602701
+Data\RealWaste\test\plastic\Plastic_48.jpg,plastic,glass,0.538499
+Data\RealWaste\test\plastic\Plastic_480.jpg,plastic,paper,0.325363
+Data\RealWaste\test\plastic\Plastic_481.jpg,plastic,paper,0.647076
+Data\RealWaste\test\plastic\Plastic_489.jpg,plastic,glass,0.515042
+Data\RealWaste\test\plastic\Plastic_49.jpg,plastic,glass,0.866236
+Data\RealWaste\test\plastic\Plastic_494.jpg,plastic,glass,0.427649
+Data\RealWaste\test\plastic\Plastic_5.jpg,plastic,glass,0.520915
+Data\RealWaste\test\plastic\Plastic_500.jpg,plastic,glass,0.422347
+Data\RealWaste\test\plastic\Plastic_503.jpg,plastic,paper,0.787368
+Data\RealWaste\test\plastic\Plastic_506.jpg,plastic,plastic,0.526945
+Data\RealWaste\test\plastic\Plastic_514.jpg,plastic,plastic,0.608767
+Data\RealWaste\test\plastic\Plastic_524.jpg,plastic,glass,0.588333
+Data\RealWaste\test\plastic\Plastic_536.jpg,plastic,metal,0.987223
+Data\RealWaste\test\plastic\Plastic_539.jpg,plastic,plastic,0.970460
+Data\RealWaste\test\plastic\Plastic_545.jpg,plastic,metal,0.986644
+Data\RealWaste\test\plastic\Plastic_561.jpg,plastic,plastic,0.618785
+Data\RealWaste\test\plastic\Plastic_565.jpg,plastic,plastic,0.405729
+Data\RealWaste\test\plastic\Plastic_568.jpg,plastic,plastic,0.508378
+Data\RealWaste\test\plastic\Plastic_570.jpg,plastic,metal,0.608990
+Data\RealWaste\test\plastic\Plastic_573.jpg,plastic,plastic,0.999641
+Data\RealWaste\test\plastic\Plastic_578.jpg,plastic,plastic,0.634198
+Data\RealWaste\test\plastic\Plastic_581.jpg,plastic,glass,0.515134
+Data\RealWaste\test\plastic\Plastic_582.jpg,plastic,plastic,0.977918
+Data\RealWaste\test\plastic\Plastic_59.jpg,plastic,metal,0.346732
+Data\RealWaste\test\plastic\Plastic_592.jpg,plastic,glass,0.497951
+Data\RealWaste\test\plastic\Plastic_597.jpg,plastic,glass,0.665908
+Data\RealWaste\test\plastic\Plastic_609.jpg,plastic,glass,0.505214
+Data\RealWaste\test\plastic\Plastic_618.jpg,plastic,plastic,0.513475
+Data\RealWaste\test\plastic\Plastic_620.jpg,plastic,metal,0.563500
+Data\RealWaste\test\plastic\Plastic_628.jpg,plastic,plastic,0.941927
+Data\RealWaste\test\plastic\Plastic_63.jpg,plastic,glass,0.744616
+Data\RealWaste\test\plastic\Plastic_634.jpg,plastic,plastic,0.614438
+Data\RealWaste\test\plastic\Plastic_643.jpg,plastic,metal,0.978266
+Data\RealWaste\test\plastic\Plastic_654.jpg,plastic,metal,0.721509
+Data\RealWaste\test\plastic\Plastic_658.jpg,plastic,metal,0.921007
+Data\RealWaste\test\plastic\Plastic_659.jpg,plastic,plastic,0.724792
+Data\RealWaste\test\plastic\Plastic_680.jpg,plastic,glass,0.571337
+Data\RealWaste\test\plastic\Plastic_683.jpg,plastic,glass,0.665201
+Data\RealWaste\test\plastic\Plastic_685.jpg,plastic,glass,0.755387
+Data\RealWaste\test\plastic\Plastic_686.jpg,plastic,plastic,0.658530
+Data\RealWaste\test\plastic\Plastic_688.jpg,plastic,glass,0.519998
+Data\RealWaste\test\plastic\Plastic_698.jpg,plastic,glass,0.708818
+Data\RealWaste\test\plastic\Plastic_70.jpg,plastic,paper,0.921326
+Data\RealWaste\test\plastic\Plastic_710.jpg,plastic,glass,0.650146
+Data\RealWaste\test\plastic\Plastic_715.jpg,plastic,glass,0.516312
+Data\RealWaste\test\plastic\Plastic_717.jpg,plastic,glass,0.600453
+Data\RealWaste\test\plastic\Plastic_718.jpg,plastic,glass,0.540674
+Data\RealWaste\test\plastic\Plastic_733.jpg,plastic,glass,0.535089
+Data\RealWaste\test\plastic\Plastic_74.jpg,plastic,glass,0.331693
+Data\RealWaste\test\plastic\Plastic_744.jpg,plastic,plastic,0.509703
+Data\RealWaste\test\plastic\Plastic_745.jpg,plastic,metal,0.790196
+Data\RealWaste\test\plastic\Plastic_772.jpg,plastic,plastic,0.999631
+Data\RealWaste\test\plastic\Plastic_776.jpg,plastic,paper,0.698296
+Data\RealWaste\test\plastic\Plastic_778.jpg,plastic,plastic,0.787350
+Data\RealWaste\test\plastic\Plastic_798.jpg,plastic,plastic,0.620653
+Data\RealWaste\test\plastic\Plastic_799.jpg,plastic,plastic,0.456840
+Data\RealWaste\test\plastic\Plastic_8.jpg,plastic,plastic,0.879140
+Data\RealWaste\test\plastic\Plastic_800.jpg,plastic,paper,0.721998
+Data\RealWaste\test\plastic\Plastic_807.jpg,plastic,plastic,0.664421
+Data\RealWaste\test\plastic\Plastic_808.jpg,plastic,plastic,0.274474
+Data\RealWaste\test\plastic\Plastic_815.jpg,plastic,paper,0.495569
+Data\RealWaste\test\plastic\Plastic_818.jpg,plastic,plastic,0.592591
+Data\RealWaste\test\plastic\Plastic_840.jpg,plastic,plastic,0.385830
+Data\RealWaste\test\plastic\Plastic_854.jpg,plastic,metal,0.440506
+Data\RealWaste\test\plastic\Plastic_862.jpg,plastic,paper,0.445337
+Data\RealWaste\test\plastic\Plastic_864.jpg,plastic,paper,0.958699
+Data\RealWaste\test\plastic\Plastic_871.jpg,plastic,glass,0.372085
+Data\RealWaste\test\plastic\Plastic_886.jpg,plastic,paper,0.970636
+Data\RealWaste\test\plastic\Plastic_899.jpg,plastic,glass,0.655103
+Data\RealWaste\test\plastic\Plastic_904.jpg,plastic,paper,0.798156
+Data\RealWaste\test\plastic\Plastic_906.jpg,plastic,paper,0.399004
+Data\RealWaste\test\plastic\Plastic_914.jpg,plastic,plastic,0.307005
+Data\RealWaste\test\plastic\Plastic_916.jpg,plastic,metal,0.995165
+Data\RealWaste\test\plastic\Plastic_919.jpg,plastic,plastic,0.937921
+Data\RealWaste\test\trash\Miscellaneous Trash_10.jpg,trash,glass,0.592743
+Data\RealWaste\test\trash\Miscellaneous Trash_101.jpg,trash,glass,0.658110
+Data\RealWaste\test\trash\Miscellaneous Trash_110.jpg,trash,glass,0.409807
+Data\RealWaste\test\trash\Miscellaneous Trash_119.jpg,trash,plastic,0.507286
+Data\RealWaste\test\trash\Miscellaneous Trash_121.jpg,trash,paper,0.631484
+Data\RealWaste\test\trash\Miscellaneous Trash_124.jpg,trash,paper,0.302409
+Data\RealWaste\test\trash\Miscellaneous Trash_126.jpg,trash,paper,0.406675
+Data\RealWaste\test\trash\Miscellaneous Trash_131.jpg,trash,metal,0.386371
+Data\RealWaste\test\trash\Miscellaneous Trash_135.jpg,trash,paper,0.996330
+Data\RealWaste\test\trash\Miscellaneous Trash_150.jpg,trash,paper,0.828236
+Data\RealWaste\test\trash\Miscellaneous Trash_159.jpg,trash,paper,0.501795
+Data\RealWaste\test\trash\Miscellaneous Trash_173.jpg,trash,paper,0.986258
+Data\RealWaste\test\trash\Miscellaneous Trash_174.jpg,trash,glass,0.997990
+Data\RealWaste\test\trash\Miscellaneous Trash_181.jpg,trash,glass,0.461498
+Data\RealWaste\test\trash\Miscellaneous Trash_185.jpg,trash,metal,0.314364
+Data\RealWaste\test\trash\Miscellaneous Trash_188.jpg,trash,paper,0.367111
+Data\RealWaste\test\trash\Miscellaneous Trash_189.jpg,trash,paper,0.996973
+Data\RealWaste\test\trash\Miscellaneous Trash_196.jpg,trash,paper,0.462919
+Data\RealWaste\test\trash\Miscellaneous Trash_202.jpg,trash,plastic,0.474344
+Data\RealWaste\test\trash\Miscellaneous Trash_216.jpg,trash,plastic,0.386633
+Data\RealWaste\test\trash\Miscellaneous Trash_223.jpg,trash,glass,0.941896
+Data\RealWaste\test\trash\Miscellaneous Trash_229.jpg,trash,metal,0.528348
+Data\RealWaste\test\trash\Miscellaneous Trash_24.jpg,trash,metal,0.998784
+Data\RealWaste\test\trash\Miscellaneous Trash_243.jpg,trash,paper,0.439948
+Data\RealWaste\test\trash\Miscellaneous Trash_247.jpg,trash,plastic,0.434994
+Data\RealWaste\test\trash\Miscellaneous Trash_260.jpg,trash,glass,0.636777
+Data\RealWaste\test\trash\Miscellaneous Trash_267.jpg,trash,plastic,0.526848
+Data\RealWaste\test\trash\Miscellaneous Trash_278.jpg,trash,metal,0.823028
+Data\RealWaste\test\trash\Miscellaneous Trash_279.jpg,trash,glass,0.558263
+Data\RealWaste\test\trash\Miscellaneous Trash_294.jpg,trash,glass,0.462884
+Data\RealWaste\test\trash\Miscellaneous Trash_297.jpg,trash,metal,0.769333
+Data\RealWaste\test\trash\Miscellaneous Trash_300.jpg,trash,metal,0.592964
+Data\RealWaste\test\trash\Miscellaneous Trash_312.jpg,trash,glass,0.574548
+Data\RealWaste\test\trash\Miscellaneous Trash_323.jpg,trash,glass,0.538796
+Data\RealWaste\test\trash\Miscellaneous Trash_329.jpg,trash,glass,0.401481
+Data\RealWaste\test\trash\Miscellaneous Trash_339.jpg,trash,paper,0.914080
+Data\RealWaste\test\trash\Miscellaneous Trash_343.jpg,trash,metal,0.738517
+Data\RealWaste\test\trash\Miscellaneous Trash_357.jpg,trash,metal,0.332286
+Data\RealWaste\test\trash\Miscellaneous Trash_368.jpg,trash,metal,0.662608
+Data\RealWaste\test\trash\Miscellaneous Trash_370.jpg,trash,plastic,0.498667
+Data\RealWaste\test\trash\Miscellaneous Trash_380.jpg,trash,paper,0.862800
+Data\RealWaste\test\trash\Miscellaneous Trash_381.jpg,trash,paper,0.769375
+Data\RealWaste\test\trash\Miscellaneous Trash_385.jpg,trash,metal,0.789234
+Data\RealWaste\test\trash\Miscellaneous Trash_395.jpg,trash,glass,0.545134
+Data\RealWaste\test\trash\Miscellaneous Trash_401.jpg,trash,plastic,0.862566
+Data\RealWaste\test\trash\Miscellaneous Trash_404.jpg,trash,glass,0.482842
+Data\RealWaste\test\trash\Miscellaneous Trash_405.jpg,trash,paper,0.768605
+Data\RealWaste\test\trash\Miscellaneous Trash_408.jpg,trash,plastic,0.872180
+Data\RealWaste\test\trash\Miscellaneous Trash_409.jpg,trash,metal,0.806631
+Data\RealWaste\test\trash\Miscellaneous Trash_412.jpg,trash,glass,0.933927
+Data\RealWaste\test\trash\Miscellaneous Trash_417.jpg,trash,plastic,0.438793
+Data\RealWaste\test\trash\Miscellaneous Trash_424.jpg,trash,metal,0.832077
+Data\RealWaste\test\trash\Miscellaneous Trash_43.jpg,trash,metal,0.984530
+Data\RealWaste\test\trash\Miscellaneous Trash_44.jpg,trash,paper,0.567768
+Data\RealWaste\test\trash\Miscellaneous Trash_443.jpg,trash,paper,0.714390
+Data\RealWaste\test\trash\Miscellaneous Trash_45.jpg,trash,paper,0.703274
+Data\RealWaste\test\trash\Miscellaneous Trash_451.jpg,trash,paper,0.983545
+Data\RealWaste\test\trash\Miscellaneous Trash_453.jpg,trash,paper,0.861079
+Data\RealWaste\test\trash\Miscellaneous Trash_454.jpg,trash,paper,0.997381
+Data\RealWaste\test\trash\Miscellaneous Trash_46.jpg,trash,metal,0.650769
+Data\RealWaste\test\trash\Miscellaneous Trash_468.jpg,trash,metal,0.781419
+Data\RealWaste\test\trash\Miscellaneous Trash_479.jpg,trash,plastic,0.624224
+Data\RealWaste\test\trash\Miscellaneous Trash_482.jpg,trash,plastic,0.344786
+Data\RealWaste\test\trash\Miscellaneous Trash_484.jpg,trash,paper,0.874899
+Data\RealWaste\test\trash\Miscellaneous Trash_494.jpg,trash,plastic,0.991896
+Data\RealWaste\test\trash\Miscellaneous Trash_495.jpg,trash,plastic,0.999720
+Data\RealWaste\test\trash\Miscellaneous Trash_5.jpg,trash,metal,0.649829
+Data\RealWaste\test\trash\Miscellaneous Trash_55.jpg,trash,paper,0.395894
+Data\RealWaste\test\trash\Miscellaneous Trash_56.jpg,trash,metal,0.397264
+Data\RealWaste\test\trash\Miscellaneous Trash_59.jpg,trash,glass,0.611548
+Data\RealWaste\test\trash\Miscellaneous Trash_60.jpg,trash,metal,0.637814
+Data\RealWaste\test\trash\Miscellaneous Trash_62.jpg,trash,glass,0.455521
+Data\RealWaste\test\trash\Miscellaneous Trash_65.jpg,trash,metal,0.647830
+Data\RealWaste\test\trash\Miscellaneous Trash_66.jpg,trash,plastic,0.335152

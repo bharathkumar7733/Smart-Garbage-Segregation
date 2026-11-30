@@ -1,0 +1,50 @@
+{
+  "dataset": "TrashNet Data/Train",
+  "curation_policy": "Exclude mislabeled copies of exact cross-class duplicates from training and validation splits without deleting, renaming, or modifying original files on disk.",
+  "approved_by_user": true,
+  "approved_date": "2026-11-30",
+  "resolutions": [
+    {
+      "pair_id": "pair_1",
+      "md5": "70df08c3ce6d55e25df4edbbe45e5fe3",
+      "retain": {
+        "relative_path": "Data/Train/glass/glass115.jpg",
+        "label": "glass",
+        "reason": "Visual inspection confirmed top-down clear glass bottle/jar mouth."
+      },
+      "exclude": {
+        "relative_path": "Data/Train/metal/metal91.jpg",
+        "original_label": "metal",
+        "reason": "Exact MD5 duplicate of glass115.jpg mislabeled under metal."
+      }
+    },
+    {
+      "pair_id": "pair_2",
+      "md5": "a2236bc6f8eae80bf7d6c5f259df8760",
+      "retain": {
+        "relative_path": "Data/Train/plastic/plastic152.jpg",
+        "label": "plastic",
+        "reason": "Visual inspection confirmed horizontally ridged clear plastic bottle."
+      },
+      "exclude": {
+        "relative_path": "Data/Train/glass/glass176.jpg",
+        "original_label": "glass",
+        "reason": "Exact MD5 duplicate of plastic152.jpg mislabeled under glass."
+      }
+    },
+    {
+      "pair_id": "pair_3",
+      "md5": "e52ec9a8f6089b5780728b148c9f795e",
+      "retain": {
+        "relative_path": "Data/Train/glass/glass389.jpg",
+        "label": "glass",
+        "reason": "Visual inspection confirmed clear glass bottle body/base with thick punt."
+      },
+      "exclude": {
+        "relative_path": "Data/Train/plastic/plastic332.jpg",
+        "original_label": "plastic",
+        "reason": "Exact MD5 duplicate of glass389.jpg mislabeled under plastic."
+      }
+    }
+  ]
+}

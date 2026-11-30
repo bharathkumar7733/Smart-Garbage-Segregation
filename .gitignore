@@ -46,5 +46,12 @@ env/
 .DS_Store
 Thumbs.db
 
-# Evaluation temporary scratch
+# Evaluation temporary scratch & raw training logs
 scratch/
+.pytest_cache/
+*.log
+
+# Downloaded dataset and local app history
+Data/RealWaste/
+realwaste*.zip
+history/
