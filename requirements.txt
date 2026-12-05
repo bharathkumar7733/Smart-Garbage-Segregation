@@ -1,0 +1,8 @@
+tensorflow==2.21.0
+keras==3.15.1
+streamlit==1.65.0
+numpy
+pillow
+scikit-learn
+matplotlib
+pytest
